@@ -94,6 +94,46 @@ Let $g(x) = \begin{cases}e^{-x/2} & x \geq 0\\ 0 & \text{otherwise}\end{cases}$.
   <li>Solve $F(p_{95}) = 0.95$ for $p_{95}$. We call $p_{95}$ the 95th percentile of $X$. </li>
 </ol>
 
+<details>
+<summary>Solution</summary>
+
+a. The area under $g$ is $\ds \int_0^\infty e^{-x/2} dx = 2$, so $k = \frac{1}{2}$ and
+$f(x) = \begin{cases}\frac{1}{2}e^{-x/2} & x \geq 0\\ 0 & \text{otherwise}\end{cases}$.
+
+b. $\ds E[X] = \int_0^\infty x \left(\tfrac{1}{2}e^{-x/2}\right) dx = 2$ and
+$\ds Var[X] = \int_0^\infty (x-2)^2 \left(\tfrac{1}{2}e^{-x/2}\right) dx = 4$.
+
+c. $\ds P(X\leq 1) = \int_0^1 \tfrac{1}{2}e^{-x/2} dx = 1 - e^{-1/2} \approx 0.3935$ and
+$\ds P(X\leq 2) = \int_0^2 \tfrac{1}{2}e^{-x/2} dx = 1 - e^{-1} \approx 0.6321$.
+
+d. $\ds F(x) = \int_0^x \tfrac{1}{2}e^{-t/2} dt = 1 - e^{-x/2}$ for $x \geq 0$ (and $F(x) = 0$ for $x < 0$).
+
+e. $\ds P(X = 2) = \int_2^2 \tfrac{1}{2}e^{-x/2} dx = 0$. For a continuous random variable, the probability of any single value is 0.
+
+f. $F'(x) = -e^{-x/2}\cdot\left(-\tfrac{1}{2}\right) = \tfrac{1}{2}e^{-x/2} = f(x)$. The derivative of the CDF is the PDF.
+
+g. $1 - e^{-m/2} = 0.5$ gives $e^{-m/2} = 0.5$, so $m = 2\ln 2 \approx 1.386$.
+
+h. $1 - e^{-p_{95}/2} = 0.95$ gives $e^{-p_{95}/2} = 0.05$, so $p_{95} = 2\ln 20 \approx 5.991$.
+
+```mathematica
+g = Exp[-x/2];
+bounds = {x, 0, Infinity};
+A = Integrate[g, bounds]
+k = 1/A
+f = k g
+EV = Integrate[x f, bounds]
+Var = Integrate[(x - EV)^2 f, bounds]
+Integrate[f, {x, 0, 1}] // N
+Integrate[f, {x, 0, 2}] // N
+F = Integrate[f /. x -> t, {t, 0, x}]
+D[F, x]
+Solve[(F /. x -> m) == 1/2, m]
+NSolve[(F /. x -> p) == 0.95, p, Reals]
+```
+
+</details>
+
 ## Group Meeting
 
 ### Continuation from last time - More Practice with finding PDFs, Expected Value, Variance, and CDF
