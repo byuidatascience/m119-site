@@ -67,6 +67,18 @@ f <- function(x){5-x}
 draw_target(f,2,5)
 ```
 
+<details>
+<summary>Solution</summary>
+
+A PDF must be (1) nonnegative everywhere and (2) have total area $1$. The first property holds, since $5 - x \geq 0$ for $2 \leq x \leq 5$. The second fails: the target is a triangle with base $3$ and height $3$, so $\int_2^5 (5-x)\,dx = \frac{1}{2}(3)(3) = 4.5 \neq 1$. So $f$ is **not** a PDF. (Dividing by $4.5$ would make it one.)
+
+```r
+integrate(f, 2, 5)
+# 4.5 with absolute error < 5e-14
+```
+
+</details>
+
 - Consider the target with top defined by $f$. When a dart hits the point $(x , y )$, we'll record the $x$-coordinate and let $X$ represent this random variable. A PDF for this random variable is $$f(x) = 
 \begin{cases}
 kx - k & \quad 1 \leq x \leq 3 \\ \\
@@ -77,6 +89,21 @@ kx - k & \quad 1 \leq x \leq 3 \\ \\
 f <- function(x){x-1}
 draw_target(f,1,3)
 ```
+
+<details>
+<summary>Solution</summary>
+
+Write $kx - k = k(x-1)$. The area under $x - 1$ from $1$ to $3$ is a triangle with base $2$ and height $2$, so its area is $2$. For the total area to be $1$ we need $2k = 1$, so $k = \frac{1}{2}$.
+
+```r
+A <- integrate(f, 1, 3)$value
+A
+# 2
+1/A
+# 0.5
+```
+
+</details>
 
 ## Discussion
 
