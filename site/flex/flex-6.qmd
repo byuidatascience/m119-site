@@ -226,7 +226,7 @@ barplot(f1(x,n,p),ylim=c(0,1),width=rep(1,length(x)),space=1)
 #f2 has discrete inputs
 p <- 0.2
 x <- 1:50
-barplot(f2(x,n,p),ylim=c(0,1),width=rep(1,length(x)),space=1)
+barplot(f2(x,p),ylim=c(0,1),width=rep(1,length(x)),space=1)
 
 #f3 has discrete inputs
 lambda <- 12

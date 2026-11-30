@@ -428,7 +428,7 @@ n <- 20
 x <- seq(0,n)
 p <- lambda^x *exp(-lambda)/factorial(x)
 
-p(7)
+p[8]  # P(X = 7): x starts at 0, so x = 7 is the 8th entry
 
 data.frame(outcome = x, prob = p, cdf = cumsum(p))
 sum(p[1:8])

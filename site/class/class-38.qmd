@@ -37,6 +37,21 @@ kx - k &  1 \leq x \leq 3 \\
     - Draw the target diagram for this PDF.
 
 <details>
+<summary>draw_target Code</summary>
+
+```r
+draw_target <- function(f,a,b,num_points=100){
+  x <- c(a,seq(a,b,(b-a)/num_points),b,a)
+  y <- c(0,f(seq(a,b,(b-a)/num_points)),0,0)
+  par(mar=c(2.5,2.5,0.25,0.25))
+  plot(x,y,type = "l")
+  polygon(x,y,col="gray")
+}
+```
+
+</details>
+
+<details>
 <summary>Answer</summary>
 
 ```r
@@ -354,6 +369,44 @@ Consider the random variable $X$ with the PDF $$f(x) =
 
 Let's approximate the area under $f$ using rectangles (so a Riemann sum).
 
+<details>
+<summary>draw_rect_approx() code</summary>
+
+```r
+draw_rect_approx <- function(f,a,b,num_rectangles, method = "mid"){
+  n <- num_rectangles
+  dx <- (b-a)/n
+  x <- c(a,seq(a,b,dx/100),b,a)
+  y <- c(0,f(seq(a,b,dx/100)),0,0)
+  par(mar=c(2.5,2.5,0.25,0.25))
+  plot(x,y,type = "l")
+
+  if(method == "left"){
+    xi <- seq(a+0*dx/2,b-dx/2,dx)
+    lines(xi,f(xi),type = "h")
+    lines(xi,f(xi),type = "s")
+    lines(c(xi[n],xi[n]+dx),f(c(xi[n],xi[n])),type = "l")
+    lines(c(xi[n],xi[n]+dx),f(c(xi[n],xi[n])),type = "h")
+  }
+  else if(method == "right"){
+    xi <- seq(a+dx,b+dx/2,dx)
+    lines(xi-dx,f(xi),type = "h")
+    lines(xi-dx,f(xi),type = "s")
+    lines(c(xi[n]-dx,xi[n]),f(c(xi[n],xi[n])),type = "l")
+    lines(c(xi[n]-dx,xi[n]),f(c(xi[n],xi[n])),type = "h")
+  } 
+  else{#Use midpoint
+    xi <- seq(a+dx/2,b,dx)
+    lines(xi-dx/2,f(xi),type = "h")
+    lines(xi-dx/2,f(xi),type = "s")
+    lines(c(xi[n]-dx/2,xi[n]+dx/2),f(c(xi[n],xi[n])),type = "l")
+    lines(c(xi[n]-dx/2,xi[n]+dx/2),f(c(xi[n],xi[n])),type = "h")
+  }
+}
+```
+
+</details>
+
 ```r
 f <- function(x){5*exp(-5*x)}
 
@@ -380,7 +433,7 @@ Var <- sum((xi-EV)^2*f(xi)*dx)
 Var
 ```
 
-The "target" seems to have more weight on the left, so $E[X]\approx 0.2003749$ seems like a reasonable approximation for $E[X]$. This shape is not on any of our list of centroids so we don't have a formula find the exact value for our expected value of $E[X]$. But the exact expected value can be computed using a definite integral with Mathematica. 
+The "target" seems to have more weight on the left, so $E[X]\approx 0.2001871$ seems like a reasonable approximation for $E[X]$. This shape is not on any of our list of centroids so we don't have a formula find the exact value for our expected value of $E[X]$. But the exact expected value can be computed using a definite integral with Mathematica. 
 
 We now compute $A=\int_0^{\infty}f(x) dx$, $E[X]=\int_0^{\infty}xf(x) dx$, and $\text{Var}[X]=\int_0^{\infty}(x-E[X])^2f(x) dx$ with Mathematica.
 
@@ -397,6 +450,8 @@ Var = Integrate[(x - EV)^2*f, {x, 0, Infinity}]
 ```r
 f0 <- function(x,a=0,b=1){1/(b-a)+0*x}
 
+a <- 0   # example values; use your Project 3 parameters
+b <- 1
 x0 <- seq(a,b,0.1)
 y0 <- f0(x0,a,b)
 
@@ -406,6 +461,8 @@ plot(x0,y0,type='l')
 ```r
 f1 <- function(x,m=0,s=1){1/(sqrt(2*pi*s^2))*exp(-0.5*((x-m)/s)^2)}
 
+m <- 0   # example values; use your Project 3 parameters
+s <- 1
 x1 <- seq(-20,20,0.1)
 y1 <- f1(x1,m,s)
 
@@ -415,6 +472,8 @@ plot(x1,y1,type='l')
 ```r
 f2 <- function(x,a=1,b=1){b^a/gamma(a)*(x)^(a-1)*exp(-b*x)}
 
+a <- 2   # example values; use your Project 3 parameters
+b <- 1
 x2 <- seq(0,20,0.1)
 y2 <- f2(x2,a,b)
 
@@ -424,6 +483,7 @@ plot(x2,y2,type='l')
 ```r
 f3 <- function(x,lambda=1){lambda*exp(-lambda*x)}
 
+lambda <- 1   # example value; use your Project 3 parameter
 x3 <- seq(0,20,0.1)
 y3 <- f3(x3,lambda)
 
@@ -437,7 +497,7 @@ plot(x3,y3,type='l')
 ```r
 y <- dnorm(x1,mean=m,sd=s)
  
-plot(x1,y1,type='l,lwd=5,col='gray')
+plot(x1,y1,type='l',lwd=5,col='gray')
 lines(x1,y,col=4)
 ```
 

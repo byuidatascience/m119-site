@@ -161,7 +161,7 @@ $$\prod_{n=1}^4 n = 1 \cdot 2 \cdot 3 \cdot 4 = 24$$
 prod(1:4)
 ```
 
-Since $4! = \prod_{n=1}^4 n$, you can also use the factorial command in R to commute this product.
+Since $4! = \prod_{n=1}^4 n$, you can also use the factorial command in R to compute this product.
 
 ```r
 factorial(4)

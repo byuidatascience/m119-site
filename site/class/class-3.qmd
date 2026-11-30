@@ -385,8 +385,8 @@ f_p1b <- function(x){
 }
 
 X <- -10:10
-Y1 <- f.p1a(X)
-Y2 <- f.p1b(X)
+Y1 <- f_p1a(X)
+Y2 <- f_p1b(X)
 
 plot(X,Y1,type='l')
 plot(X,Y2,type='l')

@@ -197,6 +197,8 @@ plot(x,y,type='l',xlim=c(-2,3),ylim=c(0,0.5))
 Then simulate a sample of 25000 random measurements from this distribution (use the seed 123) and calculate the probability that a measurement in our sample will be less than 1.2.
 
 ```r
+a <- -1
+b <- 2
 set.seed(123)
 tmp <- runif(25000,a,b)
 ```

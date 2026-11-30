@@ -159,6 +159,8 @@ f(1)  # log(3*1 - 2) = log(1) = 0 ✓
 <summary>Show Fix</summary>
 
 ```r
+f <- function(x){ 3*x - 5 - exp(-x) }
+
 # BAD: Misspelled
 uniRoot(f, c(0, 5))  # Error
 

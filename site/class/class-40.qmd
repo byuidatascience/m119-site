@@ -67,14 +67,14 @@ StDev = Sqrt[Var]
 The general formulas are 
 $\ds E[X] = \int_{-\infty}^\infty x f(x) dx$ 
 and 
-$\ds Var[X] = \int_{-\infty}^\infty (x-E[X]])^2 f(x) dx$. 
+$\ds Var[X] = \int_{-\infty}^\infty (x-E[X])^2 f(x) dx$. 
 We update the bounds 
 $0\leq x<\infty$ 
 and function 
 $f(x) =  \lambda e^{-\lambda x}$ to obtain
 
 - $\ds E[X] = \int_0^\infty x (\lambda e^{-\lambda x}) dx$ 
-- $\ds Var[X] = \int_{0}^\infty (x-E[X]])^2 (\lambda e^{-\lambda x}) dx$.
+- $\ds Var[X] = \int_{0}^\infty (x-E[X])^2 (\lambda e^{-\lambda x}) dx$.
 
 </details>
 
@@ -110,7 +110,7 @@ and function
 $f(x) = \frac{1}{b-a}$ to obtain 
 
 - $\ds E[X] = \int_a^b x (\frac{1}{b-a}) dx$ 
-- $\ds Var[X] = \int_a^b (x-E[X]])^2 (\frac{1}{b-a}) dx$. 
+- $\ds Var[X] = \int_a^b (x-E[X])^2 (\frac{1}{b-a}) dx$. 
 
 The code chunk below computes these values, with some "%//Simplify" commands after the results to make them easier to work with later.
 
