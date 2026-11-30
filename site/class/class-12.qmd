@@ -89,6 +89,13 @@ All algebraic functions can be built using only **power functions** and **the 4 
    g <- function(t){log2(3*t - 2) - 2}
    uniroot(g, c(1, 5))$root  # Returns 2
    ```
+   - Plot in R. The curve crosses the red line $y=2$ at $t=2$:
+   ```r
+   tt <- seq(0.7, 6, by = 0.01)  # stay in the domain t > 2/3
+   plot(tt, f(tt), type = "l", xlab = "t", ylab = "f(t)")
+   abline(h = 2, col = "red")
+   points(2, f(2), pch = 16)
+   ```
 
 **Note**: Be careful with domain - need $3t-2 > 0$, so $t > \frac{2}{3}$.
 </details>
