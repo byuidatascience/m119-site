@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Write|Edit|Read|Grep|Glob",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh -c 'f=\"$CLAUDE_PROJECT_DIR/canvas-toolbox/lib/tools/grade_guardian.py\"; if [ ! -f \"$f\" ]; then exit 0; fi; for py in python3 python py; do if \"$py\" -c \"\"; then exec \"$py\" \"$f\"; fi; done; if [ -n \"$(command -v uv)\" ]; then if uv run --no-project python -c \"\"; then exec uv run --no-project python \"$f\"; fi; fi; echo \"grade_guardian: no working Python found (tried python3, python, py, uv)\"; exit 1'"
+          }
+        ]
+      }
+    ]
+  }
+}
