@@ -93,9 +93,19 @@ Solve for $x$ in each of the following.
 
 2. Because $2^3=8$, we know $x=3$.
 3. Because $2^{-4}=\frac{1}{16}$, we know $x=-4$.
-4. This one isn't guessable.  We know $2^4=16$ and $2^5=32$, so we know $4<x<5$. How do we get the solution?  This is what logarithms are for.  We'll discuss a guessing approach in class, and then define logarithms as the way to tell the computer to preform this guessing approach.  We can rewrite the exponential form $2^x = 17$  in the log form $x = \log_2(17)$, which is the solution.
+4. This one isn't guessable.  We know $2^4=16$ and $2^5=32$, so we know $4<x<5$. How do we get the solution?  This is what logarithms are for.  We'll discuss a guessing approach in class, and then define logarithms as the way to tell the computer to preform this guessing approach.  We can rewrite the exponential form $2^x = 17$  in the log form $x = \log_2(17)$, which is the solution. In R:
+   ```r
+   log2(17)     # same as log(17, base = 2)
+   # 4.087463
+   2^log2(17)   # check: gives back 17
+   ```
 5. Anything nonzero, raised to the zero, is 1, so the solution is $x=0$.
-6. Rewriting in log form gives us $\log_e(2)=x$.  We use $\ln$ as shorthand for $\log_e$.
+6. Rewriting in log form gives us $\log_e(2)=x$.  We use $\ln$ as shorthand for $\log_e$. In R, `log()` is the natural log:
+   ```r
+   log(2)
+   # 0.6931472
+   exp(log(2))  # check: gives back 2
+   ```
 
 In general, we rewrite $a^\text{input} = \text{output}$ in log form as $\log_a\text{output} = \text{input}$.  Exponential and logarithmic functions are inverses of each other.  They undo what the other function did, which is why the inputs and outputs swap spots. 
 

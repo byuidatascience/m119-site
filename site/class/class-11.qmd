@@ -153,6 +153,12 @@ uniroot(f.new,c(a,b))$root
 4. Solve $(-13 + 2x)e^{-0.05x} = 0$:
    - Since $e^{-0.05x} > 0$ always, need $-13 + 2x = 0$
    - $x = 6.5$ (exact)
+   - In R:
+   ```r
+   k <- function(x){(-13 + 2*x)*exp(-0.05*x)}
+   uniroot(k, c(0, 10))$root
+   # Returns approximately 6.5
+   ```
    - Solve $(-13 + 2x)e^{-0.05x} = 5$:
    ```r
    g <- function(x){(-13 + 2*x)*exp(-0.05*x) - 5}
@@ -161,6 +167,7 @@ uniroot(f.new,c(a,b))$root
    uniroot(g, c(10, 15))$root
    # Returns approximately 10.79
    ```
+   - There is no way to solve this one exactly with algebra, which is why we use uniroot. The function rises to a maximum near $x = 26.5$ and then decays toward 0, so it crosses 5 a second time, near $x \approx 62$ (`uniroot(g, c(20, 100))$root`).
 
 **Common mistake**: Forgetting that $e^{kx} > 0$ for all real $x$.
 </details>
