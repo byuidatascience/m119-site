@@ -46,7 +46,20 @@ Compute $\frac{df}{dx}$ for $f(x) = 5x^8+3e^x-7\ln x-4\sqrt{x}+\frac{5}{x^3}$
 <details>
 <summary>Answer</summary>
 
+First rewrite the roots and fractions as powers: $f(x) = 5x^8+3e^x-7\ln x-4x^{1/2}+5x^{-3}$. Then differentiate term by term (sum rule and constant multiple rule):
+
+- $\frac{d}{dx}\left(5x^8\right) = 5\cdot 8x^7 = 40x^7$ (power rule)
+- $\frac{d}{dx}\left(3e^x\right) = 3e^x$
+- $\frac{d}{dx}\left(-7\ln x\right) = -7\cdot\frac{1}{x} = -\frac{7}{x}$
+- $\frac{d}{dx}\left(-4x^{1/2}\right) = -4\cdot\frac{1}{2}x^{-1/2} = -\frac{2}{\sqrt{x}}$ (power rule)
+- $\frac{d}{dx}\left(5x^{-3}\right) = 5\cdot(-3)x^{-4} = -\frac{15}{x^4}$ (power rule)
+
 $$f'(x) = 40x^7 + 3e^x - \frac{7}{x} - \frac{2}{\sqrt{x}} - \frac{15}{x^4}$$
+
+```r
+D(quote(5*x^8 + 3*exp(x) - 7*log(x) - 4*sqrt(x) + 5/x^3), "x")
+# 5 * (8 * x^7) + 3 * exp(x) - 7 * (1/x) - 4 * (0.5 * x^-0.5) - 5 * (3 * x^2)/(x^3)^2
+```
 
 </details>
 
@@ -56,7 +69,17 @@ Compute $g'(x)$ for $g(x) = (e^x)(x^3)$
 <details>
 <summary>Answer</summary>
 
+This is a product, so use the product rule $(uv)' = u'v + uv'$ with $u = e^x$ and $v = x^3$, so $u' = e^x$ and $v' = 3x^2$:
+$$\frac{dg}{dx} = (e^x)(x^3) + (e^x)(3x^2)$$
+
 $$\frac{dg}{dx} = 3x^2 e^x + x^3 e^x$$
+
+This can also be factored as $x^2e^x(x+3)$.
+
+```r
+D(quote(exp(x)*x^3), "x")
+# exp(x) * x^3 + exp(x) * (3 * x^2)
+```
 
 </details>
 
@@ -66,7 +89,16 @@ Compute $h'(x)$ for $h(x) = \dfrac{3x^2}{2\ln x}$
 <details>
 <summary>Answer</summary>
 
+This is a quotient, so use the quotient rule $\left(\frac{u}{v}\right)' = \frac{u'v - uv'}{v^2}$ with $u = 3x^2$ and $v = 2\ln x$, so $u' = 6x$ and $v' = \frac{2}{x}$:
+$$h'(x) = \frac{(6x)(2\ln x) - (3x^2)\left(\frac{2}{x}\right)}{(2\ln x)^2} = \frac{12x\ln x - 6x}{4(\ln x)^2}.$$
+Splitting the fraction into two pieces and simplifying each:
+
 $$D_x h(x) = \frac{3x}{\ln x} - \frac{3x}{2(\ln x)^2}$$
+
+```r
+D(quote(3*x^2/(2*log(x))), "x")
+# 3 * (2 * x)/(2 * log(x)) - 3 * x^2 * (2 * (1/x))/(2 * log(x))^2
+```
 
 </details>
 
