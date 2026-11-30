@@ -149,8 +149,8 @@ When the PDF is complicated, sometimes we'll need to employ alternate tools in M
 ```mathematica
 Solve[Integrate[1/Sqrt[37.5352*\[Pi]]*Exp[-(1/37.5352)*(x-3.2)^2], {x, -Infinity, xp}] == 0.6, xp, Reals]
 
-NSolve[Integrate[1/Sqrt[37.5352*\[Pi]]*Exp[-(1/37.5352)*(x-3.2)^2], {x, -Infinity, xp}] == 0.6, xp, Reals]
-NSolve[Integrate[1/Sqrt[37.5352*\[Pi]]*Exp[-(1/37.5352)*(x-3.2)^2], {x, -Infinity, xp}] == 0.99, xp, Reals]
+NSolve[Integrate[1/Sqrt[37.5352*\[Pi]]*Exp[-(1/37.5352)*(x-3.2)^2], {x, -Infinity, xp}, Assumptions -> xp \[Element] Reals] == 0.6, xp, Reals]
+NSolve[Integrate[1/Sqrt[37.5352*\[Pi]]*Exp[-(1/37.5352)*(x-3.2)^2], {x, -Infinity, xp}, Assumptions -> xp \[Element] Reals] == 0.99, xp, Reals]
 ```
 
 ## Group Discussion
@@ -180,11 +180,11 @@ Using $f(x) = \frac{1}{\sqrt{2\pi \cdot 25}}e^{-\frac{1}{50}(x-21)^2}$:
 ```mathematica
 (* Score 22 *)
 NIntegrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2], {x, -Infinity, 22}]
-(* Approximately 0.5398 = 54th percentile *)
+(* Approximately 0.5793 = 58th percentile *)
 
 (* Score 23 *)
 NIntegrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2], {x, -Infinity, 23}]
-(* Approximately 0.5793 = 58th percentile *)
+(* Approximately 0.6554 = 66th percentile *)
 
 (* Score 32 *)
 NIntegrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2], {x, -Infinity, 32}]
@@ -198,21 +198,21 @@ NIntegrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2], {x, -Infinity, 12}]
 **Scores (given percentile, find score):**
 ```mathematica
 (* 80th percentile *)
-NSolve[NIntegrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2], {x, -Infinity, xp}] == 0.80, xp]
+NSolve[Integrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2], {x, -Infinity, xp}] == 0.80, xp, Reals]
 (* Approximately 25.2 *)
 
 (* 5th percentile *)
-NSolve[NIntegrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2], {x, -Infinity, xp}] == 0.05, xp]
+NSolve[Integrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2], {x, -Infinity, xp}] == 0.05, xp, Reals]
 (* Approximately 12.8 *)
 
 (* 90th percentile *)
-NSolve[NIntegrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2], {x, -Infinity, xp}] == 0.90, xp]
+NSolve[Integrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2], {x, -Infinity, xp}] == 0.90, xp, Reals]
 (* Approximately 27.4 *)
 ```
 
 **Probabilities:**
 - P(16 < X < 26): Integrate from 16 to 26 ≈ 0.6827 (68%)
-- P(11 < X < 23): Integrate from 11 to 23 ≈ 0.6554 (66%)
+- P(11 < X < 23): Integrate from 11 to 23 ≈ 0.6327 (63%)
 
 **Common mistake**: Confusing "score to percentile" vs "percentile to score" - check which direction you're solving!
 </details>
