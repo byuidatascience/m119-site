@@ -982,8 +982,11 @@ Solution
 <span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">2</span><span class="op">}]</span> <span class="sc">//</span> <span class="fu">N</span></span>
 <span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="fu">F</span> <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">f</span> <span class="ot">/.</span> <span class="fu">x</span> <span class="ot">-&gt;</span> <span class="fu">t</span><span class="op">,</span> <span class="op">{</span><span class="fu">t</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="fu">x</span><span class="op">}]</span></span>
 <span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span><span class="op">[</span><span class="fu">F</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span>
-<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="fu">Solve</span><span class="op">[</span>(<span class="fu">F</span> <span class="ot">/.</span> <span class="fu">x</span> <span class="ot">-&gt;</span> <span class="fu">m</span>) <span class="ex">==</span> <span class="dv">1</span><span class="sc">/</span><span class="dv">2</span><span class="op">,</span> <span class="fu">m</span><span class="op">]</span></span>
-<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="fu">NSolve</span><span class="op">[</span>(<span class="fu">F</span> <span class="ot">/.</span> <span class="fu">x</span> <span class="ot">-&gt;</span> <span class="fu">p</span>) <span class="ex">==</span> <span class="fl">0.95</span><span class="op">,</span> <span class="fu">p</span><span class="op">,</span> <span class="bu">Reals</span><span class="op">]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a><span class="fu">Solve</span><span class="op">[</span>(<span class="fu">F</span> <span class="ot">/.</span> <span class="fu">x</span> <span class="ot">-&gt;</span> <span class="fu">m</span>) <span class="ex">==</span> <span class="dv">1</span><span class="sc">/</span><span class="dv">2</span><span class="op">,</span> <span class="fu">m</span><span class="op">,</span> <span class="bu">Reals</span><span class="op">]</span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="co">(* m = 2 Log[2] *)</span></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a><span class="fu">N</span><span class="op">[</span><span class="dv">2</span> <span class="fu">Log</span><span class="op">[</span><span class="dv">2</span><span class="op">]]</span></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a><span class="co">(* 1.386 *)</span></span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a><span class="fu">NSolve</span><span class="op">[</span>(<span class="fu">F</span> <span class="ot">/.</span> <span class="fu">x</span> <span class="ot">-&gt;</span> <span class="fu">p</span>) <span class="ex">==</span> <span class="fl">0.95</span><span class="op">,</span> <span class="fu">p</span><span class="op">,</span> <span class="bu">Reals</span><span class="op">]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </section>
 <section id="group-meeting" class="level2">
@@ -1000,54 +1003,134 @@ Solution
 <li>
 Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>. We call this an exponential random variable.
 </li>
+<li>
+Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.
+</li>
+<li>
+Write down the definite integral that gives <span class="math inline">\(F(x)\)</span>, the cumulative distribution function for <span class="math inline">\(X\)</span>. Then use Mathematica to compute <span class="math inline">\(F(x)\)</span> for <span class="math inline">\(x\geq 0\)</span>.
+</li>
+<li>
+By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.
+</li>
 </ol>
-<ol type="1">
-<li><p>Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.</p></li>
-<li><p>Write down the definite integral that gives <span class="math inline">\(F(x)\)</span>, the cumulative distribution function for <span class="math inline">\(X\)</span>. Then use Mathematica to compute <span class="math inline">\(F(x)\)</span> for <span class="math inline">\(x\geq 0\)</span>.</p></li>
-<li><p>By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.</p></li>
-<li><p>Let <span class="math inline">\(g(x) = \begin{cases}1 &amp; -3\leq x\leq 5\\ 0 &amp; \text{otherwise}\end{cases}\)</span>.</p>
+<details>
+<summary>
+Solution
+</summary>
+<ol type="a">
+<li><p><span class="math inline">\(\displaystyle\int_0^\infty e^{-\lambda x}\,dx = \frac{1}{\lambda}\)</span>, so <span class="math inline">\(k = \lambda\)</span> and <span class="math inline">\(f(x) = \lambda e^{-\lambda x}\)</span> for <span class="math inline">\(x \geq 0\)</span> (and <span class="math inline">\(0\)</span> otherwise).</p></li>
+<li><p><span class="math inline">\(\displaystyle E[X] = \int_0^\infty x\,\lambda e^{-\lambda x}\,dx = \frac{1}{\lambda}\)</span> and <span class="math inline">\(\displaystyle \text{Var}[X] = \int_0^\infty \left(x - \tfrac{1}{\lambda}\right)^2 \lambda e^{-\lambda x}\,dx = \frac{1}{\lambda^2}\)</span>.</p></li>
+<li><p><span class="math inline">\(\displaystyle F(x) = \int_0^x \lambda e^{-\lambda t}\,dt = 1 - e^{-\lambda x}\)</span> for <span class="math inline">\(x \geq 0\)</span> (and <span class="math inline">\(F(x) = 0\)</span> for <span class="math inline">\(x &lt; 0\)</span>).</p></li>
+<li><p><span class="math inline">\(F'(x) = -e^{-\lambda x}\cdot(-\lambda) = \lambda e^{-\lambda x} = f(x)\)</span>.</p></li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="va">$Assumptions</span> <span class="ex">=</span> <span class="sc">\</span><span class="op">[</span>Lambda<span class="op">]</span> &gt; <span class="dv">0</span>;</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">g</span> <span class="ex">=</span> <span class="fu">Exp</span><span class="op">[</span><span class="sc">-\</span><span class="op">[</span>Lambda<span class="op">]</span> <span class="fu">x</span><span class="op">]</span>;</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="fu">A</span> <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">g</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="co">(* 1/λ *)</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="fu">k</span> <span class="ex">=</span> <span class="dv">1</span><span class="sc">/</span><span class="fu">A</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="co">(* λ *)</span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="fu">f</span> <span class="ex">=</span> <span class="fu">k</span> <span class="fu">g</span>;</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>EV <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">x</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a><span class="co">(* 1/λ *)</span></span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>Var <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span>(<span class="fu">x</span> <span class="sc">-</span> EV)<span class="sc">^</span><span class="dv">2</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span> <span class="sc">//</span> <span class="fu">Simplify</span></span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="co">(* 1/λ^2 *)</span></span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a><span class="fu">F</span> <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">f</span> <span class="ot">/.</span> <span class="fu">x</span> <span class="ot">-&gt;</span> <span class="fu">t</span><span class="op">,</span> <span class="op">{</span><span class="fu">t</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="fu">x</span><span class="op">},</span> <span class="fu">Assumptions</span> <span class="ot">-&gt;</span> <span class="fu">x</span> &gt; <span class="dv">0</span><span class="op">]</span></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a><span class="co">(* 1 - E^(-x λ) *)</span></span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span><span class="op">[</span><span class="fu">F</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span> <span class="ex">==</span> <span class="fu">f</span> <span class="sc">//</span> <span class="fu">Simplify</span></span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a><span class="co">(* True *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<ol start="3" type="1">
+<li>Let <span class="math inline">\(g(x) = \begin{cases}1 &amp; -3\leq x\leq 5\\ 0 &amp; \text{otherwise}\end{cases}\)</span>.
 <ol type="a">
 <li>
-<p>Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>.</p>
+Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>.
 </li>
 <li>
-<p>Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.</p>
+Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.
 </li>
 <li>
-<p>Write down the definite integral that gives <span class="math inline">\(F(x)\)</span>, the cumulative distribution function for <span class="math inline">\(X\)</span>. Then use Mathematica to compute <span class="math inline">\(F(x)\)</span> for <span class="math inline">\(-3\leq x\leq 5\)</span>. For <span class="math inline">\(x&lt;-3\)</span>, what is <span class="math inline">\(F(x)\)</span>? For <span class="math inline">\(x&gt;5\)</span>, what is <span class="math inline">\(F(x)\)</span>?</p>
+Write down the definite integral that gives <span class="math inline">\(F(x)\)</span>, the cumulative distribution function for <span class="math inline">\(X\)</span>. Then use Mathematica to compute <span class="math inline">\(F(x)\)</span> for <span class="math inline">\(-3\leq x\leq 5\)</span>. For <span class="math inline">\(x&lt;-3\)</span>, what is <span class="math inline">\(F(x)\)</span>? For <span class="math inline">\(x&gt;5\)</span>, what is <span class="math inline">\(F(x)\)</span>?
 </li>
 <li>
-<p>By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.</p>
+By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.
 </li>
 </ol></li>
-<li><p>Let <span class="math inline">\(g(x) = \begin{cases}1 &amp; a\leq x\leq b\\ 0 &amp; \text{otherwise}\end{cases}\)</span> where <span class="math inline">\(a&lt;x&lt;b\)</span>.</p>
+</ol>
+<details>
+<summary>
+Solution
+</summary>
+<ol type="a">
+<li><p>The area under <span class="math inline">\(g\)</span> is a rectangle with base <span class="math inline">\(8\)</span> and height <span class="math inline">\(1\)</span>, so <span class="math inline">\(k = \frac{1}{8}\)</span> and <span class="math inline">\(f(x) = \frac{1}{8}\)</span> for <span class="math inline">\(-3 \leq x \leq 5\)</span>.</p></li>
+<li><p><span class="math inline">\(\displaystyle E[X] = \int_{-3}^5 \frac{x}{8}\,dx = 1\)</span> and <span class="math inline">\(\displaystyle \text{Var}[X] = \int_{-3}^5 (x-1)^2\,\frac{1}{8}\,dx = \frac{16}{3} \approx 5.333\)</span>.</p></li>
+<li><p><span class="math inline">\(\displaystyle F(x) = \int_{-3}^x \frac{1}{8}\,dt = \frac{x+3}{8}\)</span> for <span class="math inline">\(-3 \leq x \leq 5\)</span>. For <span class="math inline">\(x &lt; -3\)</span>, <span class="math inline">\(F(x) = 0\)</span> (no probability yet), and for <span class="math inline">\(x &gt; 5\)</span>, <span class="math inline">\(F(x) = 1\)</span> (all of it).</p></li>
+<li><p><span class="math inline">\(F'(x) = \frac{1}{8} = f(x)\)</span> for <span class="math inline">\(-3 &lt; x &lt; 5\)</span>.</p></li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="va">$Assumptions</span> <span class="ex">=</span> <span class="cn">True</span>;</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="fu">f</span> <span class="ex">=</span> <span class="dv">1</span><span class="sc">/</span><span class="dv">8</span>;</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="dv">3</span><span class="op">,</span> <span class="dv">5</span><span class="op">}]</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="co">(* 1 *)</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>EV <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">x</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="dv">3</span><span class="op">,</span> <span class="dv">5</span><span class="op">}]</span></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a><span class="co">(* 1 *)</span></span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>Var <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span>(<span class="fu">x</span> <span class="sc">-</span> EV)<span class="sc">^</span><span class="dv">2</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="dv">3</span><span class="op">,</span> <span class="dv">5</span><span class="op">}]</span></span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a><span class="co">(* 16/3 *)</span></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="fu">F</span> <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">t</span><span class="op">,</span> <span class="sc">-</span><span class="dv">3</span><span class="op">,</span> <span class="fu">x</span><span class="op">}]</span></span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a><span class="co">(* (3 + x)/8 *)</span></span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span><span class="op">[</span><span class="fu">F</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span>
+<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a><span class="co">(* 1/8 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<ol start="4" type="1">
+<li>Let <span class="math inline">\(g(x) = \begin{cases}1 &amp; a\leq x\leq b\\ 0 &amp; \text{otherwise}\end{cases}\)</span> where <span class="math inline">\(a&lt;b\)</span>.
 <ol type="a">
 <li>
-<p>Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>. We call this a uniform random variable.</p>
+Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>. We call this a uniform random variable.
 </li>
 <li>
-<p>Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.</p>
+Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.
 </li>
 <li>
-<p>Write down the definite integral that gives <span class="math inline">\(F(x)\)</span>, the cumulative distribution function for <span class="math inline">\(X\)</span>. Then use Mathematica to compute <span class="math inline">\(F(x)\)</span> for <span class="math inline">\(a\leq x\leq b\)</span>. For <span class="math inline">\(x&lt;a\)</span>, what is <span class="math inline">\(F(x)\)</span>? For <span class="math inline">\(x&gt;b\)</span>, what is <span class="math inline">\(F(x)\)</span>?</p>
+Write down the definite integral that gives <span class="math inline">\(F(x)\)</span>, the cumulative distribution function for <span class="math inline">\(X\)</span>. Then use Mathematica to compute <span class="math inline">\(F(x)\)</span> for <span class="math inline">\(a\leq x\leq b\)</span>. For <span class="math inline">\(x&lt;a\)</span>, what is <span class="math inline">\(F(x)\)</span>? For <span class="math inline">\(x&gt;b\)</span>, what is <span class="math inline">\(F(x)\)</span>?
 </li>
 <li>
-<p>By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.</p>
+By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.
 </li>
 </ol></li>
-<li><p>Let <span class="math inline">\(g(x) = \begin{cases}3 &amp; -2 \leq x &lt; 1\\ 5 &amp; 1 \leq x \leq 5\\ 0 &amp; \text{otherwise}\end{cases}\)</span>.</p>
+</ol>
+<details>
+<summary>
+Solution
+</summary>
+<ol type="a">
+<li><p>The area under <span class="math inline">\(g\)</span> is <span class="math inline">\(b - a\)</span>, so <span class="math inline">\(k = \frac{1}{b-a}\)</span> and <span class="math inline">\(f(x) = \frac{1}{b-a}\)</span> for <span class="math inline">\(a \leq x \leq b\)</span>.</p></li>
+<li><p><span class="math inline">\(\displaystyle E[X] = \int_a^b \frac{x}{b-a}\,dx = \frac{a+b}{2}\)</span> (the midpoint) and <span class="math inline">\(\displaystyle \text{Var}[X] = \int_a^b \left(x - \tfrac{a+b}{2}\right)^2 \frac{1}{b-a}\,dx = \frac{(b-a)^2}{12}\)</span>.</p></li>
+<li><p><span class="math inline">\(\displaystyle F(x) = \int_a^x \frac{1}{b-a}\,dt = \frac{x-a}{b-a}\)</span> for <span class="math inline">\(a \leq x \leq b\)</span>, with <span class="math inline">\(F(x) = 0\)</span> for <span class="math inline">\(x &lt; a\)</span> and <span class="math inline">\(F(x) = 1\)</span> for <span class="math inline">\(x &gt; b\)</span>.</p></li>
+<li><p><span class="math inline">\(F'(x) = \frac{1}{b-a} = f(x)\)</span> for <span class="math inline">\(a &lt; x &lt; b\)</span>. Problem 3 is the case <span class="math inline">\(a = -3\)</span>, <span class="math inline">\(b = 5\)</span>.</p></li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="va">$Assumptions</span> <span class="ex">=</span> <span class="fu">a</span> &lt; <span class="fu">b</span>;</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="fu">f</span> <span class="ex">=</span> <span class="dv">1</span><span class="sc">/</span>(<span class="fu">b</span> <span class="sc">-</span> <span class="fu">a</span>);</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>EV <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">x</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="fu">a</span><span class="op">,</span> <span class="fu">b</span><span class="op">}]</span> <span class="sc">//</span> <span class="fu">Simplify</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="co">(* (a + b)/2 *)</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>Var <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span>(<span class="fu">x</span> <span class="sc">-</span> EV)<span class="sc">^</span><span class="dv">2</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="fu">a</span><span class="op">,</span> <span class="fu">b</span><span class="op">}]</span> <span class="sc">//</span> <span class="fu">Simplify</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="co">(* (a - b)^2/12 *)</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="fu">F</span> <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">t</span><span class="op">,</span> <span class="fu">a</span><span class="op">,</span> <span class="fu">x</span><span class="op">}]</span></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="co">(* (-a + x)/(-a + b) *)</span></span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span><span class="op">[</span><span class="fu">F</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a><span class="co">(* 1/(-a + b) *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<ol start="5" type="1">
+<li>Let <span class="math inline">\(g(x) = \begin{cases}3 &amp; -2 \leq x &lt; 1\\ 5 &amp; 1 \leq x \leq 5\\ 0 &amp; \text{otherwise}\end{cases}\)</span>.
 <ol type="a">
 <li>
-<p>Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>.</p>
+Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>.
 </li>
 <li>
-<p>Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.</p>
+Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.
 </li>
 <li>
-<p>Compute <span class="math inline">\(F(x)\)</span>.</p>
+Compute <span class="math inline">\(F(x)\)</span>.
 </li>
 <li>
-<p>By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.</p>
+By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.
 </li>
 </ol></li>
 </ol>
@@ -1056,17 +1139,18 @@ Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(
 Solution
 </summary>
 <p>We can use piecewise function notation in Mathematica. Here is an example. We need the assumptions command that <span class="math inline">\(x\)</span> is a real number to compute the CDF <span class="math inline">\(F\)</span> and actually have Mathematica do the integral.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="va">$Assumptions</span> <span class="ex">=</span> <span class="fu">x</span> <span class="sc">\</span><span class="op">[</span><span class="fu">Element</span><span class="op">]</span> <span class="bu">Reals</span></span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">g</span> <span class="ex">=</span> <span class="fu">Piecewise</span><span class="op">[{{</span><span class="dv">3</span><span class="op">,</span> <span class="sc">-</span><span class="dv">2</span> &lt;<span class="ex">=</span> <span class="fu">x</span> &amp;&amp; <span class="fu">x</span> &lt; <span class="dv">1</span><span class="op">},</span> <span class="op">{</span><span class="dv">5</span><span class="op">,</span> <span class="dv">1</span> &lt;<span class="ex">=</span> <span class="fu">x</span> &lt;<span class="ex">=</span> <span class="dv">5</span><span class="op">},</span> <span class="op">{</span><span class="dv">0</span><span class="op">,</span> <span class="cn">True</span><span class="op">}}]</span></span>
-<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="fu">Plot</span><span class="op">[</span><span class="fu">g</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="dv">5</span><span class="op">,</span> <span class="dv">10</span><span class="op">}]</span></span>
-<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="fu">A</span> <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">g</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
-<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="fu">k</span> <span class="ex">=</span> <span class="dv">1</span><span class="sc">/</span><span class="fu">A</span></span>
-<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="fu">f</span> <span class="ex">=</span> <span class="fu">k</span> <span class="fu">g</span></span>
-<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="dv">1</span> <span class="ex">==</span> <span class="fu">Integrate</span><span class="op">[</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
-<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>EV <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">x</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
-<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>Var <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span>(<span class="fu">x</span> <span class="sc">-</span> EV)<span class="sc">^</span><span class="dv">2</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
-<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a><span class="fu">F</span> <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> <span class="fu">x</span><span class="op">}]</span></span>
-<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span><span class="op">[</span><span class="fu">F</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="va">$Assumptions</span> <span class="ex">=</span> <span class="fu">x</span> <span class="sc">\</span><span class="op">[</span><span class="fu">Element</span><span class="op">]</span> <span class="bu">Reals</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="fu">g</span> <span class="ex">=</span> <span class="fu">Piecewise</span><span class="op">[{{</span><span class="dv">3</span><span class="op">,</span> <span class="sc">-</span><span class="dv">2</span> &lt;<span class="ex">=</span> <span class="fu">x</span> &amp;&amp; <span class="fu">x</span> &lt; <span class="dv">1</span><span class="op">},</span> <span class="op">{</span><span class="dv">5</span><span class="op">,</span> <span class="dv">1</span> &lt;<span class="ex">=</span> <span class="fu">x</span> &lt;<span class="ex">=</span> <span class="dv">5</span><span class="op">},</span> <span class="op">{</span><span class="dv">0</span><span class="op">,</span> <span class="cn">True</span><span class="op">}}]</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="fu">Plot</span><span class="op">[</span><span class="fu">g</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="dv">5</span><span class="op">,</span> <span class="dv">10</span><span class="op">}]</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="fu">A</span> <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">g</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="fu">k</span> <span class="ex">=</span> <span class="dv">1</span><span class="sc">/</span><span class="fu">A</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a><span class="fu">f</span> <span class="ex">=</span> <span class="fu">k</span> <span class="fu">g</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a><span class="dv">1</span> <span class="ex">==</span> <span class="fu">Integrate</span><span class="op">[</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>EV <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">x</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>Var <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span>(<span class="fu">x</span> <span class="sc">-</span> EV)<span class="sc">^</span><span class="dv">2</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a><span class="fu">F</span> <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span> <span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> <span class="fu">x</span><span class="op">}]</span></span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span><span class="op">[</span><span class="fu">F</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The code gives <span class="math inline">\(A = 29\)</span>, so <span class="math inline">\(k = \frac{1}{29}\)</span>; <span class="math inline">\(E[X] = \frac{111}{58} \approx 1.914\)</span>; <span class="math inline">\(\text{Var}[X] = \frac{38089}{10092} \approx 3.774\)</span>; and <span class="math display">\[F(x) = \begin{cases}0 &amp; x &lt; -2\\ \frac{3(x+2)}{29} &amp; -2 \leq x \leq 1\\ \frac{5x+4}{29} &amp; 1 &lt; x \leq 5\\ 1 &amp; x &gt; 5\end{cases}\]</span> Both pieces give <span class="math inline">\(F(1) = \frac{9}{29}\)</span>, so <span class="math inline">\(F\)</span> is continuous, and <span class="math inline">\(F'(x)\)</span> is <span class="math inline">\(\frac{3}{29}\)</span> on <span class="math inline">\((-2,1)\)</span> and <span class="math inline">\(\frac{5}{29}\)</span> on <span class="math inline">\((1,5)\)</span>, which is <span class="math inline">\(f(x)\)</span>.</p>
 </details>
 </section>
 <section id="practice-definite-integrals-and-geometric-arguments" class="level3">
@@ -1081,6 +1165,14 @@ Hint
 </summary>
 <p>This is a rectangle. What is the base? What is the height?</p>
 </details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The region is a rectangle with base <span class="math inline">\(5-2=3\)</span> and height <span class="math inline">\(7\)</span>, so <span class="math inline">\(\displaystyle\int_2^5 7\, dx = 3\cdot 7 = 21\)</span>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="dv">7</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">2</span><span class="op">,</span> <span class="dv">5</span><span class="op">}]</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="co">(* 21 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <ol start="2" type="1">
 <li><span class="math inline">\(\displaystyle\int_0^4 f(x) dx\)</span> where <span class="math inline">\(f(x) = \begin{cases}3x &amp; 0\leq x\leq 1 \\ 4-x &amp; 1\leq x \leq 4\end{cases}\)</span></li>
 </ol>
@@ -1089,6 +1181,15 @@ Hint
 Hint
 </summary>
 <p>This is a triangle. What is the base? What is the height?</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The region is a triangle with base from <span class="math inline">\(x=0\)</span> to <span class="math inline">\(x=4\)</span> (so base <span class="math inline">\(4\)</span>) and peak height <span class="math inline">\(f(1)=3\)</span>, so <span class="math inline">\(\displaystyle\int_0^4 f(x)\, dx = \frac{1}{2}\cdot 4\cdot 3 = 6\)</span>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">f</span> <span class="ex">=</span> <span class="fu">Piecewise</span><span class="op">[{{</span><span class="dv">3</span> <span class="fu">x</span><span class="op">,</span> <span class="dv">0</span> &lt;<span class="ex">=</span> <span class="fu">x</span> &lt;<span class="ex">=</span> <span class="dv">1</span><span class="op">},</span> <span class="op">{</span><span class="dv">4</span> <span class="sc">-</span> <span class="fu">x</span><span class="op">,</span> <span class="dv">1</span> &lt;<span class="ex">=</span> <span class="fu">x</span> &lt;<span class="ex">=</span> <span class="dv">4</span><span class="op">}}]</span>;</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">4</span><span class="op">}]</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="co">(* 6 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <ol start="3" type="1">
 <li><span class="math inline">\(\displaystyle\int_0^4 \sqrt{16-x^2} dx\)</span></li>
@@ -1099,6 +1200,16 @@ Hint
 </summary>
 <p>This is one fourth of a circle centered at (0,0) with radius 4. Note that <span class="math inline">\(y=\sqrt{16-x^2}\)</span> means <span class="math inline">\(y^2 = 16-x^2\)</span> or <span class="math inline">\(x^2+y^2=16\)</span>. You’ll encounter functions like this one when working on Knewton Alta homework.</p>
 </details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The region is a quarter of a circle with radius <span class="math inline">\(4\)</span>, so <span class="math inline">\(\displaystyle\int_0^4 \sqrt{16-x^2}\, dx = \frac{1}{4}\pi (4)^2 = 4\pi \approx 12.57\)</span>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">Sqrt</span><span class="op">[</span><span class="dv">16</span> <span class="sc">-</span> <span class="fu">x</span><span class="sc">^</span><span class="dv">2</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">4</span><span class="op">}]</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="co">(* 4 Pi *)</span></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="fu">N</span><span class="op">[</span><span class="sc">%</span><span class="op">]</span></span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a><span class="co">(* 12.57 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <ol start="4" type="1">
 <li><span class="math inline">\(\displaystyle\int_0^{10} \sqrt{25-(x-5)^2} dx\)</span></li>
 </ol>
@@ -1107,6 +1218,17 @@ Hint
 Hint
 </summary>
 <p>This is one half of a circle centered at (5,0) with radius 5. Use software to draw the region if needed. You’ll encounter functions like this one when working on Knewton Alta homework.</p>
+</details>
+<details>
+<summary>
+Solution
+</summary>
+<p>The region is half of a circle with radius <span class="math inline">\(5\)</span>, so <span class="math inline">\(\displaystyle\int_0^{10} \sqrt{25-(x-5)^2}\, dx = \frac{1}{2}\pi (5)^2 = \frac{25\pi}{2} \approx 39.27\)</span>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Plot</span><span class="op">[</span><span class="fu">Sqrt</span><span class="op">[</span><span class="dv">25</span> <span class="sc">-</span> (<span class="fu">x</span> <span class="sc">-</span> <span class="dv">5</span>)<span class="sc">^</span><span class="dv">2</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">10</span><span class="op">},</span> <span class="fu">AspectRatio</span> <span class="ot">-&gt;</span> <span class="cn">Automatic</span><span class="op">,</span> <span class="fu">Filling</span> <span class="ot">-&gt;</span> <span class="fu">Axis</span><span class="op">]</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">Sqrt</span><span class="op">[</span><span class="dv">25</span> <span class="sc">-</span> (<span class="fu">x</span> <span class="sc">-</span> <span class="dv">5</span>)<span class="sc">^</span><span class="dv">2</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">10</span><span class="op">}]</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="co">(* 25 Pi/2 *)</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="fu">N</span><span class="op">[</span><span class="sc">%</span><span class="op">]</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a><span class="co">(* 39.27 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </section>
 <section id="work-on-project-3-task-2" class="level3">
