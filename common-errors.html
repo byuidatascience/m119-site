@@ -499,7 +499,7 @@ window.Quarto = {
   <li><a href="#syntax-cannot-be-followed-by" id="toc-syntax-cannot-be-followed-by" class="nav-link" data-scroll-target="#syntax-cannot-be-followed-by">“Syntax: … cannot be followed by …”</a></li>
   <li><a href="#part-specification-is-longer-than-depth-of-object" id="toc-part-specification-is-longer-than-depth-of-object" class="nav-link" data-scroll-target="#part-specification-is-longer-than-depth-of-object">“Part specification is longer than depth of object”</a></li>
   <li><a href="#nintegrate-failed-to-converge" id="toc-nintegrate-failed-to-converge" class="nav-link" data-scroll-target="#nintegrate-failed-to-converge">“NIntegrate failed to converge”</a></li>
-  <li><a href="#setsetraw-cannot-assign-to-raw-object" id="toc-setsetraw-cannot-assign-to-raw-object" class="nav-link" data-scroll-target="#setsetraw-cannot-assign-to-raw-object">“Set::setraw: Cannot assign to raw object”</a></li>
+  <li><a href="#setwrite-tag-power-in-x2-is-protected-or-setsetraw-cannot-assign-to-raw-object" id="toc-setwrite-tag-power-in-x2-is-protected-or-setsetraw-cannot-assign-to-raw-object" class="nav-link" data-scroll-target="#setwrite-tag-power-in-x2-is-protected-or-setsetraw-cannot-assign-to-raw-object">“Set::write: Tag Power in x^2 is Protected” or “Set::setraw: Cannot assign to raw object”</a></li>
   </ul></li>
   <li><a href="#mathalgebra-errors" id="toc-mathalgebra-errors" class="nav-link" data-scroll-target="#mathalgebra-errors">Math/Algebra Errors</a>
   <ul class="collapse">
@@ -699,11 +699,11 @@ Show Fix
 <span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="co">(* GOOD: Use [] for functions *)</span></span>
 <span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">x</span><span class="sc">^</span><span class="dv">2</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">5</span><span class="op">}]</span></span>
 <span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a><span class="co">(* BAD: Missing * for multiplication *)</span></span>
-<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="dv">2</span>x<span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">5</span><span class="op">}]</span>  <span class="co">(* Error *)</span></span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a><span class="co">(* BAD: No space or * between two variables *)</span></span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span>xy<span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">5</span><span class="op">}]</span>  <span class="co">(* xy is ONE variable named "xy", so this returns 5 xy *)</span></span>
 <span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a><span class="co">(* GOOD: Use * explicitly *)</span></span>
-<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="dv">2</span><span class="sc">*</span><span class="fu">x</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">5</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a><span class="co">(* GOOD: Use * (or a space) between variables *)</span></span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">x</span><span class="sc">*</span><span class="fu">y</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">5</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <hr>
 </section>
@@ -744,8 +744,8 @@ Show Fix
 </details>
 <hr>
 </section>
-<section id="setsetraw-cannot-assign-to-raw-object" class="level3">
-<h3 class="anchored" data-anchor-id="setsetraw-cannot-assign-to-raw-object">“Set::setraw: Cannot assign to raw object”</h3>
+<section id="setwrite-tag-power-in-x2-is-protected-or-setsetraw-cannot-assign-to-raw-object" class="level3">
+<h3 class="anchored" data-anchor-id="setwrite-tag-power-in-x2-is-protected-or-setsetraw-cannot-assign-to-raw-object">“Set::write: Tag Power in x^2 is Protected” or “Set::setraw: Cannot assign to raw object”</h3>
 <p><strong>What it means</strong>: You used <code>=</code> instead of <code>==</code> in an equation.</p>
 <p><strong>Fix</strong>: Use <code>==</code> for equations, <code>=</code> for assignment.</p>
 <details>
@@ -753,7 +753,7 @@ Show Fix
 Show Fix
 </summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co">(* BAD: Using = in equation *)</span></span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Solve</span><span class="op">[</span><span class="fu">x</span><span class="sc">^</span><span class="dv">2</span> <span class="ex">=</span> <span class="dv">4</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span>  <span class="co">(* Error *)</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Solve</span><span class="op">[</span><span class="fu">x</span><span class="sc">^</span><span class="dv">2</span> <span class="ex">=</span> <span class="dv">4</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span>  <span class="co">(* Error: Set::write *)</span></span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="co">(* GOOD: Use == for equations *)</span></span>
 <span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a><span class="fu">Solve</span><span class="op">[</span><span class="fu">x</span><span class="sc">^</span><span class="dv">2</span> <span class="ex">==</span> <span class="dv">4</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span>
@@ -886,12 +886,13 @@ Show Fix
 <p><strong>Type 1</strong>: Score → Percentile (you KNOW the score, FIND the percentile)</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="co">(* Given: Student scored 22 on ACT *)</span></span>
 <span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="co">(* Find: What percentile? *)</span></span>
-<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="fu">NIntegrate</span><span class="op">[</span><span class="fu">f</span><span class="op">[</span><span class="fu">x</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> <span class="dv">22</span><span class="op">}]</span>  <span class="co">(* Integrate UP TO the score *)</span></span>
-<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a><span class="co">(* Returns: 0.54 = 54th percentile *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="fu">f</span><span class="op">[</span><span class="at">x_</span><span class="op">]</span> <span class="ex">:=</span> <span class="dv">1</span><span class="sc">/</span><span class="fu">Sqrt</span><span class="op">[</span><span class="dv">50</span><span class="sc">*</span><span class="fu">Pi</span><span class="op">]</span><span class="sc">*</span><span class="fu">Exp</span><span class="op">[</span><span class="sc">-</span>(<span class="dv">1</span><span class="sc">/</span><span class="dv">50</span>)<span class="sc">*</span>(<span class="fu">x</span> <span class="sc">-</span> <span class="dv">21</span>)<span class="sc">^</span><span class="dv">2</span><span class="op">]</span>  <span class="co">(* ACT pdf: mean 21, SD 5 *)</span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a><span class="fu">NIntegrate</span><span class="op">[</span><span class="fu">f</span><span class="op">[</span><span class="fu">x</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> <span class="dv">22</span><span class="op">}]</span>  <span class="co">(* Integrate UP TO the score *)</span></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a><span class="co">(* Returns: 0.58 = 58th percentile *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>Type 2</strong>: Percentile → Score (you KNOW the percentile, FIND the score)</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co">(* Given: Student is at 80th percentile *)</span></span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="co">(* Find: What score? *)</span></span>
-<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="fu">NSolve</span><span class="op">[</span><span class="fu">NIntegrate</span><span class="op">[</span><span class="fu">f</span><span class="op">[</span><span class="fu">x</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> xp<span class="op">}]</span> <span class="ex">==</span> <span class="fl">0.80</span><span class="op">,</span> xp<span class="op">]</span></span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="fu">NSolve</span><span class="op">[</span><span class="fu">Integrate</span><span class="op">[</span><span class="fu">f</span><span class="op">[</span><span class="fu">x</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> xp<span class="op">}]</span> <span class="ex">==</span> <span class="fl">0.80</span><span class="op">,</span> xp<span class="op">,</span> <span class="bu">Reals</span><span class="op">]</span></span>
 <span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a><span class="co">(* Returns: xp ≈ 25.2 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>Common mistake</strong>: Using the wrong direction - check whether you’re given the score or the percentile!</p>
 </details>
