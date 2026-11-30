@@ -123,6 +123,24 @@ From the plot, the maximum volume is around $1.4$ cubic feet at a side length ne
 
 3. Compute the derivative of the function above, and use it to find the maximum possible volume.
 
+<details>
+<summary>Solution</summary>
+
+Simplify first: $V(x) = \frac{1}{4}x(6 - x^2) = \frac{6x - x^3}{4}$, so $V'(x) = \frac{6 - 3x^2}{4}$. Setting $V'(x) = 0$ gives $x^2 = 2$, so $x = \sqrt{2} \approx 1.414$ feet (the negative root is not a length). The height is $h = \frac{6 - 2}{4\sqrt{2}} = \frac{1}{\sqrt{2}} \approx 0.707$ feet, and the maximum volume is $V(\sqrt{2}) = \frac{\sqrt{2}(6-2)}{4} = \sqrt{2} \approx 1.414$ cubic feet. The derivative changes from positive to negative at $x = \sqrt{2}$, so this is a maximum.
+
+```r
+dV <- function(x){(6 - 3*x^2)/4}
+xmax <- uniroot(dV, c(0.5, 2))$root
+xmax
+# 1.414222 (sqrt(2) = 1.414214)
+V(sqrt(2))
+# 1.414214
+(6 - 2)/(4*sqrt(2))   # height
+# 0.7071068
+```
+
+</details>
+
 ## Group Meeting 
 Start by giving each person a moment to share what they chose to prepare for class. Help each other address any questions.  When each person has had a chance to share, move on the other activities.
 
