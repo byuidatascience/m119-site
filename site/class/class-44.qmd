@@ -66,11 +66,51 @@ For each function below, do the following.
     1. Use Mathematica to compute the cumulative distribution function $\int_0^x g(x)dx$. 
     1. Compute $P(1\leq X\leq 2)$ using the function $G(x)$. 
 
+<details>
+<summary>Solution</summary>
+
+1. $G(x) = \frac{x^2}{9}$, $G(x) = \frac{x^2}{9} + 1$, $G(x) = \frac{x^2}{9} - 4$, ... Any $\frac{x^2}{9} + C$ works, so there are infinitely many.
+1. $G(x) - G(0) = \frac{x^2}{9} + C - (0 + C) = \frac{x^2}{9}$. The constant cancels.
+1. $F(x) = \displaystyle\int_0^x \frac{2t}{9}\, dt = \frac{x^2}{9}$ for $0 \leq x \leq 3$, the same as $G(x) - G(0)$.
+1. $P(1\leq X\leq 2) = G(2) - G(1) = \frac{4}{9} - \frac{1}{9} = \frac{1}{3}$.
+
+```mathematica
+Integrate[2 x/9, x]
+(* x^2/9 *)
+F = Integrate[2 t/9, {t, 0, x}]
+(* x^2/9 *)
+Integrate[2 x/9, {x, 1, 2}]
+(* 1/3 *)
+```
+
+</details>
+
+
 2. Consider a random variable $X$ with probability density function $g(x) = \frac{3x^2}{64}$ for $0\leq x\leq 4$. 
     1.  State a function $G(x)$ whose derivative is $g(x)$. Then state another. Then state another.  How many such functions are there?
     1. Compute $G(x)-G(0)$. 
     1. Use Mathematica to compute the cumulative distribution function $\int_0^x g(x)dx$. 
     1. Compute $P(1\leq X\leq 3)$ using the function $G(x)$. 
+
+<details>
+<summary>Solution</summary>
+
+1. $G(x) = \frac{x^3}{64}$, $G(x) = \frac{x^3}{64} + 2$, $G(x) = \frac{x^3}{64} - 10$, ... Any $\frac{x^3}{64} + C$ works, so there are infinitely many.
+1. $G(x) - G(0) = \frac{x^3}{64}$.
+1. $F(x) = \displaystyle\int_0^x \frac{3t^2}{64}\, dt = \frac{x^3}{64}$ for $0 \leq x \leq 4$.
+1. $P(1\leq X\leq 3) = G(3) - G(1) = \frac{27}{64} - \frac{1}{64} = \frac{26}{64} = \frac{13}{32}$.
+
+```mathematica
+Integrate[3 x^2/64, x]
+(* x^3/64 *)
+F = Integrate[3 t^2/64, {t, 0, x}]
+(* x^3/64 *)
+Integrate[3 x^2/64, {x, 1, 3}]
+(* 13/32 *)
+```
+
+</details>
+
 
 ## Group Meeting 
 
