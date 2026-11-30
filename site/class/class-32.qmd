@@ -148,15 +148,15 @@ When solving this by hand, here's what we obtained.
 
 The solutions are the same, though you'll have to distribute the negative into the denominator of the Mathematica solution to get the same solution as we got by hand. 
 
-As reminder, here's the R code we've been using to get the solution.  
+As reminder, here's the R code we've been using to get the solution, filled in for the example $2x + 3y = 4$ and $5x + 6y = 7$.  
 
 ```r
-c11 <- 
-c12 <- 
-b1 <- 
-c21 <- 
-c22 <- 
-b2 <- 
+c11 <- 2
+c12 <- 3
+b1 <- 4
+c21 <- 5
+c22 <- 6
+b2 <- 7
 
 solvesystem <- function(c11, c12,b1,c21,c22,b2){ 
   c((b1*c22 - c12*b2)/(c11*c22 - c21*c12),
@@ -165,6 +165,7 @@ solvesystem <- function(c11, c12,b1,c21,c22,b2){
 
 sol <- solvesystem(c11, c12, b1, c21, c22, b2)
 sol
+# -1  2   (x = -1, y = 2)
 ```
 
 In Mathematica, sometimes we will have to make assumptions before we compute something (like assuming a parameter is positive). Here's an example that assumes the denominator is not zero.
