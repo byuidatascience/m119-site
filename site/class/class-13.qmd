@@ -115,6 +115,34 @@ plot(t,y,xlab="Hour ", ylab="Intensity(%) ", pch=16, xlim = c(-10,80000),ylim = 
 lines(x,y4,col=2)
 ```
 
+<details>
+<summary>Solutions</summary>
+
+- Building functions from power functions (one of many correct ways each):
+    1. $f(x) = 2\sqrt{3-x} + 7$: start with the power function $\sqrt{u} = u^{1/2}$, use the input $u = 3-x$ (a reflection and a shift of $x$), multiply the output by $2$, then add $7$.
+    1. $h(x) = -5x^2 - 10x - 5$: it is a sum of constant multiples of the power functions $x^2$, $x^1$ and $x^0$. Or factor it as $h(x) = -5(x+1)^2$: start with $x^2$, shift left by $1$, then multiply by $-5$.
+- Compositions $h(x) = f(g(x))$ (one of many correct ways each):
+    1. $h(x) = -5(x+1)^2$: $g(x) = x+1$ and $f(x) = -5x^2$.
+    1. $h(x) = \sqrt{2x+6}$: $g(x) = 2x+6$ and $f(x) = \sqrt{x}$.
+    1. $h(x) = \frac{3}{x-2}$: $g(x) = x-2$ and $f(x) = \frac{3}{x}$.
+- Solve $f_4(t) = 80$ by finding the root of $f_4(t) - 80$. The model starts at $100$ and stays above $80$ until well past $80{,}000$ hours, so search a wide interval:
+
+```r
+g4 <- function(x){f4(x) - 80}
+uniroot(g4, c(0, 200000))$root
+# about 140563 hours
+
+# Widen the plot to see the model cross 80%
+x <- seq(-10, 160000, 10)
+plot(t, y, xlab = "Hour", ylab = "Intensity(%)", pch = 16, xlim = c(-10, 160000), ylim = c(-10, 120))
+lines(x, f4(x), col = 2)
+abline(h = 80, lty = 2)
+```
+
+The model predicts the bulb hits 80% of its original intensity after about $140{,}563$ hours.
+
+</details>
+
 ## Group Meeting 
 Start by giving each person a moment to share what they chose to prepare for class. Help each other address any questions.  When each person has had a chance to share, move on the other activities.
 
