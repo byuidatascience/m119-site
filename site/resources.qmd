@@ -178,8 +178,8 @@ NSolve[equation, variable]
 
 **Example**: Find 80th percentile
 ```mathematica
-NSolve[NIntegrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2],
-                  {x, -Infinity, xp}] == 0.80, xp]
+NSolve[Integrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2],
+                 {x, -Infinity, xp}] == 0.80, xp, Reals]
 ```
 
 ### Expected Value and Variance

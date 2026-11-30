@@ -188,11 +188,11 @@ Integrate(x^2, {x, 0, 5})  (* Error *)
 (* GOOD: Use [] for functions *)
 Integrate[x^2, {x, 0, 5}]
 
-(* BAD: Missing * for multiplication *)
-Integrate[2x, {x, 0, 5}]  (* Error *)
+(* BAD: No space or * between two variables *)
+Integrate[xy, {x, 0, 5}]  (* xy is ONE variable named "xy", so this returns 5 xy *)
 
-(* GOOD: Use * explicitly *)
-Integrate[2*x, {x, 0, 5}]
+(* GOOD: Use * (or a space) between variables *)
+Integrate[x*y, {x, 0, 5}]
 ```
 
 </details>
@@ -246,7 +246,7 @@ NIntegrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2],
 
 ---
 
-### "Set::setraw: Cannot assign to raw object"
+### "Set::write: Tag Power in x^2 is Protected" or "Set::setraw: Cannot assign to raw object"
 
 **What it means**: You used `=` instead of `==` in an equation.
 
@@ -257,7 +257,7 @@ NIntegrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2],
 
 ```mathematica
 (* BAD: Using = in equation *)
-Solve[x^2 = 4, x]  (* Error *)
+Solve[x^2 = 4, x]  (* Error: Set::write *)
 
 (* GOOD: Use == for equations *)
 Solve[x^2 == 4, x]
@@ -431,15 +431,16 @@ f_second(0.0005253)
 ```mathematica
 (* Given: Student scored 22 on ACT *)
 (* Find: What percentile? *)
+f[x_] := 1/Sqrt[50*Pi]*Exp[-(1/50)*(x - 21)^2]  (* ACT pdf: mean 21, SD 5 *)
 NIntegrate[f[x], {x, -Infinity, 22}]  (* Integrate UP TO the score *)
-(* Returns: 0.54 = 54th percentile *)
+(* Returns: 0.58 = 58th percentile *)
 ```
 
 **Type 2**: Percentile → Score (you KNOW the percentile, FIND the score)
 ```mathematica
 (* Given: Student is at 80th percentile *)
 (* Find: What score? *)
-NSolve[NIntegrate[f[x], {x, -Infinity, xp}] == 0.80, xp]
+NSolve[Integrate[f[x], {x, -Infinity, xp}] == 0.80, xp, Reals]
 (* Returns: xp ≈ 25.2 *)
 ```
 
