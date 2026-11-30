@@ -31,6 +31,8 @@ There are lots of ways to obtain the solution. Here's a possible answer.
 - $y = \frac{c_{1,1}b_2 - c_{2,1}b_1}{c_{1,1}c_{2,2} - c_{2,1}c_{1,2}}$
 - $x = \frac{b_1 - c_{1,2}y}{c_{1,1}} = \frac{b_{1}c_{2,2} - b_{2}c_{1,2}}{c_{1,1}c_{2,2} - c_{2,1}c_{1,2}}$
 
+<!-- check-r: skip -->
+
 ```r
 c.11 <- 
 c.12 <- 
@@ -289,6 +291,8 @@ The loglikelihood function is given by
 1. 
 We can rewrite 
 $$\begin{align*}\ell(\lambda; \mathbf{x}) &= \left(\sum_{i=1}^{21} x_i \right) \ln\lambda - \sum_{i=1}^{21}\ln(x_i!) - 21\lambda\\ &= a\ln\lambda - b-21\lambda\end{align*}$$ for with $a=\sum_{i=1}^{21} x_i$ and $b=\sum_{i=1}^{21}\ln(x_i!)$ being just constants. Use R to compute these constants.
+
+<!-- check-r: skip -->
 
 ```r
 # Florida Tropical Storm Data (2000-2020) from Wikipedia

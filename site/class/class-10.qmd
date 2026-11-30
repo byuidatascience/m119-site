@@ -226,6 +226,8 @@ abline(h=0, col = "lightgray")
 
 - Solve $h(x) = 4$ given $h(x) = 3x - 15$
 
+<!-- check-r: expect-error -->
+
 ```r
 h.shift <- function(x){
   h(x) - 4
@@ -237,6 +239,8 @@ uniroot(h.shift,c(0,10))$root
 ```
 
 - Let's solve $3x - 15 = e^{-x+6}$ using uniroot. Note that this function doesn't have a by-hand solution technique. We'll have to update the bounds in uniroot below, using the graph. 
+
+<!-- check-r: expect-error -->
 
 ```r
 g <- function(x){
@@ -251,6 +255,8 @@ abline(h=0, col = "lightgray")
 ```
 
 - What happens when we try to solve something impossible, such as $\frac{1}{x} = 0$.
+
+<!-- check-r: expect-error -->
 
 ```r
 f <- function(x){

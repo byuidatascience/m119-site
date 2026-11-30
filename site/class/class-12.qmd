@@ -146,6 +146,8 @@ Remember that one key to using uniroot is to pick two $x$-values where you know 
 
 - Let's solve $3x - 15 = e^{-x+6}$ using uniroot. Note that this function doesn't have a by-hand solution technique. We'll have to update the bounds in uniroot below, using the graph. You will obtain an error on the second line of the code below. Use the last 3 lines to create a plot, and then update the bounds in uniroot. 
 
+<!-- check-r: expect-error -->
+
 ```r
 g <- function(x){ 3*x-15-exp(-x+6) }
 uniroot(g,c(0,5))$root
@@ -170,6 +172,8 @@ If needed, make a plot first to figure out an interval where the zero should app
 1. $x^2-8x+12=0$.  There are two different solutions. See if you can capture both by choosing different lower and upper limits. 
 
 - What happens when we try to solve something impossible, such as $\frac{1}{x} = 0$.
+
+<!-- check-r: expect-error -->
 
 ```r
 f <- function(x){

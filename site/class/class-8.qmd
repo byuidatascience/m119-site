@@ -256,6 +256,8 @@ Let's look at the first model $f_0$.
 Let's summarize our observations with a few plots.
 Run this code in your Console to plot representative curves for the parameter $a$ in function $f_0$.
 
+<!-- check-r: skip -->
+
 ```r
 rm(list=ls())
 f0 <- function(L,a=0,b=1){
@@ -292,6 +294,8 @@ Now let's look at the second model $f_1$.
 Let's summarize our observations with a few plots.
 Run this code in your Console to plot representative curves for the parameter $h$ in function $f_1$.
 
+<!-- check-r: skip -->
+
 ```r
 rm(list=ls())
 f1 <- function(L,h=0,a=1){
@@ -316,6 +320,8 @@ mtext('change h=, keep a=', side = 3, line = 0)
 ```
 
 Run this code in your Console to plot representative curves for the parameter $a$ in function $f_1$.
+
+<!-- check-r: skip -->
 
 ```r
 h <- [your selected value]
@@ -342,6 +348,8 @@ mtext('change h=, keep a=', side = 3, line = 0)
 Let's summarize our observations with a few plots.
 
 Run this code in your Console to plot representative curves for the parameter $h$ in function $f_2$.
+
+<!-- check-r: skip -->
 
 ```r
 rm(list=ls())
@@ -374,6 +382,8 @@ mtext('Changing h in f2', side = 3, line = 0, outer = TRUE)
 
 Run this code in your Console to plot representative curves for the parameter $a$ in function $f_2$.
 
+<!-- check-r: skip -->
+
 ```r
 h <- [your selected value]
 b <- [your selected value]
@@ -392,6 +402,8 @@ mtext('Changing a in f2', side = 3, line = 0, outer = TRUE)
 ```
 
 Run this code in your Console to plot representative curves for the parameter $b$ in function $f_2$.
+
+<!-- check-r: skip -->
 
 ```r
 h <- [your selected value]

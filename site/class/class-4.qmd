@@ -158,6 +158,8 @@ plot(x,f(x), type = "l")
 
 Again there are many ways to do this. The following option, which tries to mimic the previous, will fail. 
 
+<!-- check-r: expect-error -->
+
 ```r
 f <- function(x){-2}
 x <- seq(-5,5,0.1)

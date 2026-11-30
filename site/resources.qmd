@@ -26,6 +26,8 @@ See the [Common Errors FAQ](common-errors.html) for copy-paste fixes to frequent
 ### Solving Equations with uniroot()
 
 **Basic pattern**:
+<!-- check-r: skip -->
+
 ```r
 # Define function (what you want to equal zero)
 f <- function(x){ ... - ... }
@@ -87,6 +89,8 @@ f <- function(x){
 ### Plotting
 
 **Basic plot**:
+<!-- check-r: skip -->
+
 ```r
 # Plot function f(x) from x=a to x=b
 x <- seq(a, b, 0.1)
@@ -94,6 +98,8 @@ plot(x, f(x), type="l")
 ```
 
 **Add elements**:
+<!-- check-r: skip -->
+
 ```r
 # Add horizontal line at y=0
 abline(h=0, col="red")
@@ -109,6 +115,8 @@ points(2, f(2), pch=16, col="red")
 ```
 
 **Multiple plots side-by-side**:
+<!-- check-r: skip -->
+
 ```r
 par(mfrow=c(1,2))  # 1 row, 2 columns
 plot(x, f(x), type="l")
