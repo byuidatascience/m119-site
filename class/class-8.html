@@ -1098,6 +1098,7 @@ Example
 </ul></li>
 </ul>
 <p>Let’s summarize our observations with a few plots. Run this code in your Console to plot representative curves for the parameter <span class="math inline">\(a\)</span> in function <span class="math inline">\(f_0\)</span>.</p>
+<!-- check-r: skip -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">rm</span>(<span class="at">list=</span><span class="fu">ls</span>())</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>f0 <span class="ot">&lt;-</span> <span class="cf">function</span>(L,<span class="at">a=</span><span class="dv">0</span>,<span class="at">b=</span><span class="dv">1</span>){</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Make sure a &lt; b when using this function.</span></span>
@@ -1131,6 +1132,7 @@ Example
 </ul></li>
 </ul>
 <p>Let’s summarize our observations with a few plots. Run this code in your Console to plot representative curves for the parameter <span class="math inline">\(h\)</span> in function <span class="math inline">\(f_1\)</span>.</p>
+<!-- check-r: skip -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">rm</span>(<span class="at">list=</span><span class="fu">ls</span>())</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>f1 <span class="ot">&lt;-</span> <span class="cf">function</span>(L,<span class="at">h=</span><span class="dv">0</span>,<span class="at">a=</span><span class="dv">1</span>){</span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="co">#Make sure h &gt; 0 and a &gt; 0.</span></span>
@@ -1152,6 +1154,7 @@ Example
 <span id="cb10-19"><a href="#cb10-19" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(L,y,<span class="at">type=</span><span class="st">'l'</span>,<span class="at">xlim=</span><span class="fu">c</span>(<span class="dv">80</span>,<span class="dv">120</span>))</span>
 <span id="cb10-20"><a href="#cb10-20" aria-hidden="true" tabindex="-1"></a><span class="fu">mtext</span>(<span class="st">'change h=, keep a='</span>, <span class="at">side =</span> <span class="dv">3</span>, <span class="at">line =</span> <span class="dv">0</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Run this code in your Console to plot representative curves for the parameter <span class="math inline">\(a\)</span> in function <span class="math inline">\(f_1\)</span>.</p>
+<!-- check-r: skip -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>h <span class="ot">&lt;-</span> [your selected value]</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>L <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="dv">80</span>,<span class="dv">120</span>,<span class="fl">0.1</span>)</span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>a1 <span class="ot">&lt;-</span> [your selected value]</span>
@@ -1176,6 +1179,7 @@ Example
 </ul>
 <p>Let’s summarize our observations with a few plots.</p>
 <p>Run this code in your Console to plot representative curves for the parameter <span class="math inline">\(h\)</span> in function <span class="math inline">\(f_2\)</span>.</p>
+<!-- check-r: skip -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">rm</span>(<span class="at">list=</span><span class="fu">ls</span>())</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>f2 <span class="ot">&lt;-</span> <span class="cf">function</span>(L,<span class="at">h=</span><span class="dv">0</span>,<span class="at">a=</span><span class="dv">1</span>,<span class="at">b=</span><span class="dv">5</span>){</span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Make sure a &gt; 0 and b &gt; 0.</span></span>
@@ -1203,6 +1207,7 @@ Example
 <span id="cb12-25"><a href="#cb12-25" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(L,y,<span class="at">type=</span><span class="st">'l'</span>,<span class="at">xlim=</span><span class="fu">c</span>(<span class="dv">80</span>,<span class="dv">120</span>))</span>
 <span id="cb12-26"><a href="#cb12-26" aria-hidden="true" tabindex="-1"></a><span class="fu">mtext</span>(<span class="st">'Changing h in f2'</span>, <span class="at">side =</span> <span class="dv">3</span>, <span class="at">line =</span> <span class="dv">0</span>, <span class="at">outer =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Run this code in your Console to plot representative curves for the parameter <span class="math inline">\(a\)</span> in function <span class="math inline">\(f_2\)</span>.</p>
+<!-- check-r: skip -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>h <span class="ot">&lt;-</span> [your selected value]</span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>b <span class="ot">&lt;-</span> [your selected value]</span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>L <span class="ot">&lt;-</span> <span class="fu">seq</span>(h,<span class="dv">120</span>,<span class="fl">0.1</span>)</span>
@@ -1218,6 +1223,7 @@ Example
 <span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(L,y,<span class="at">type=</span><span class="st">'l'</span>,<span class="at">xlim=</span><span class="fu">c</span>(<span class="dv">80</span>,<span class="dv">120</span>))</span>
 <span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a><span class="fu">mtext</span>(<span class="st">'Changing a in f2'</span>, <span class="at">side =</span> <span class="dv">3</span>, <span class="at">line =</span> <span class="dv">0</span>, <span class="at">outer =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Run this code in your Console to plot representative curves for the parameter <span class="math inline">\(b\)</span> in function <span class="math inline">\(f_2\)</span>.</p>
+<!-- check-r: skip -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>h <span class="ot">&lt;-</span> [your selected value]</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>a <span class="ot">&lt;-</span> [your selected value]</span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>L <span class="ot">&lt;-</span> <span class="fu">seq</span>(h,<span class="dv">120</span>,<span class="fl">0.1</span>)</span>

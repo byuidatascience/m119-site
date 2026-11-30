@@ -935,6 +935,7 @@ Possible Visually Fitted Models (click to expand)
 <span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(x, <span class="fu">f.tmp</span>(x), <span class="at">type=</span><span class="st">'l'</span>,<span class="at">col=</span><span class="st">'gray'</span>)</span>
 <span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">h=</span><span class="dv">5</span>,<span class="at">col=</span><span class="st">'gray'</span>,<span class="at">lty=</span><span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Adapt the code below to solve the desired equation numerically.</p>
+<!-- check-r: skip -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>f.new <span class="ot">&lt;-</span> <span class="cf">function</span>(x){<span class="fu">f.tmp</span>(x) <span class="sc">-</span> <span class="dv">5</span>}</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">uniroot</span>(f.new,<span class="fu">c</span>(a,b))<span class="sc">$</span>root</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><a id="PP"></a></p>

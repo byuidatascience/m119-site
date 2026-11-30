@@ -1009,6 +1009,7 @@ Possible Solutions
 <ul>
 <li>Let’s solve <span class="math inline">\(3x - 15 = e^{-x+6}\)</span> using uniroot. Note that this function doesn’t have a by-hand solution technique. We’ll have to update the bounds in uniroot below, using the graph. You will obtain an error on the second line of the code below. Use the last 3 lines to create a plot, and then update the bounds in uniroot.</li>
 </ul>
+<!-- check-r: expect-error -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>g <span class="ot">&lt;-</span> <span class="cf">function</span>(x){ <span class="dv">3</span><span class="sc">*</span>x<span class="dv">-15</span><span class="sc">-</span><span class="fu">exp</span>(<span class="sc">-</span>x<span class="sc">+</span><span class="dv">6</span>) }</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">uniroot</span>(g,<span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">5</span>))<span class="sc">$</span>root</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -1027,6 +1028,7 @@ Possible Solutions
 <ul>
 <li>What happens when we try to solve something impossible, such as <span class="math inline">\(\frac{1}{x} = 0\)</span>.</li>
 </ul>
+<!-- check-r: expect-error -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>f <span class="ot">&lt;-</span> <span class="cf">function</span>(x){</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="dv">1</span><span class="sc">/</span>x</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>}</span>

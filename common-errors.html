@@ -568,6 +568,7 @@ window.Quarto = {
 <summary>
 Show Fix
 </summary>
+<!-- check-r: expect-error -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># BAD: Using f before defining it</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">uniroot</span>(f, <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">5</span>))<span class="sc">$</span>root</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -608,6 +609,7 @@ Show Fix
 <summary>
 Show Fix
 </summary>
+<!-- check-r: expect-error -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># BAD: Missing opening brace</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>f <span class="ot">&lt;-</span> <span class="cf">function</span>(x) <span class="dv">3</span><span class="sc">*</span>x <span class="sc">-</span> <span class="dv">5</span> <span class="er">}</span></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -630,6 +632,7 @@ Show Fix
 <summary>
 Show Fix
 </summary>
+<!-- check-r: expect-error -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># BAD: x is undefined</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>f <span class="ot">&lt;-</span> <span class="cf">function</span>(x){ <span class="fu">exp</span>(x) }</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="fu">f</span>()  <span class="co"># Error: missing argument</span></span>
@@ -674,6 +677,7 @@ Show Fix
 <summary>
 Show Fix
 </summary>
+<!-- check-r: expect-error -->
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>f <span class="ot">&lt;-</span> <span class="cf">function</span>(x){ <span class="dv">3</span><span class="sc">*</span>x <span class="sc">-</span> <span class="dv">5</span> <span class="sc">-</span> <span class="fu">exp</span>(<span class="sc">-</span>x) }</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="co"># BAD: Misspelled</span></span>
