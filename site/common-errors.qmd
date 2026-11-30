@@ -181,6 +181,8 @@ uniroot(f, c(0, 5))
 <details>
 <summary>Show Fix</summary>
 
+<!-- check-mathematica: skip -->
+
 ```mathematica
 (* BAD: Using () instead of [] for function *)
 Integrate(x^2, {x, 0, 5})  (* Error *)
@@ -254,6 +256,8 @@ NIntegrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2],
 
 <details>
 <summary>Show Fix</summary>
+
+<!-- check-mathematica: allow Set::write Solve::naqs -->
 
 ```mathematica
 (* BAD: Using = in equation *)
