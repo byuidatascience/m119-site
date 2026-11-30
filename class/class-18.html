@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -51,9 +86,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-b348d5b559a602027a1f18095d1d555f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-0e17675272a535aa3c3bd6a0e2baa421.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -857,7 +892,17 @@ window.Quarto = {
 <summary>
 Answer
 </summary>
+<p>First rewrite the roots and fractions as powers: <span class="math inline">\(f(x) = 5x^8+3e^x-7\ln x-4x^{1/2}+5x^{-3}\)</span>. Then differentiate term by term (sum rule and constant multiple rule):</p>
+<ul>
+<li><span class="math inline">\(\frac{d}{dx}\left(5x^8\right) = 5\cdot 8x^7 = 40x^7\)</span> (power rule)</li>
+<li><span class="math inline">\(\frac{d}{dx}\left(3e^x\right) = 3e^x\)</span></li>
+<li><span class="math inline">\(\frac{d}{dx}\left(-7\ln x\right) = -7\cdot\frac{1}{x} = -\frac{7}{x}\)</span></li>
+<li><span class="math inline">\(\frac{d}{dx}\left(-4x^{1/2}\right) = -4\cdot\frac{1}{2}x^{-1/2} = -\frac{2}{\sqrt{x}}\)</span> (power rule)</li>
+<li><span class="math inline">\(\frac{d}{dx}\left(5x^{-3}\right) = 5\cdot(-3)x^{-4} = -\frac{15}{x^4}\)</span> (power rule)</li>
+</ul>
 <p><span class="math display">\[f'(x) = 40x^7 + 3e^x - \frac{7}{x} - \frac{2}{\sqrt{x}} - \frac{15}{x^4}\]</span></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span>(<span class="fu">quote</span>(<span class="dv">5</span><span class="sc">*</span>x<span class="sc">^</span><span class="dv">8</span> <span class="sc">+</span> <span class="dv">3</span><span class="sc">*</span><span class="fu">exp</span>(x) <span class="sc">-</span> <span class="dv">7</span><span class="sc">*</span><span class="fu">log</span>(x) <span class="sc">-</span> <span class="dv">4</span><span class="sc">*</span><span class="fu">sqrt</span>(x) <span class="sc">+</span> <span class="dv">5</span><span class="sc">/</span>x<span class="sc">^</span><span class="dv">3</span>), <span class="st">"x"</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co"># 5 * (8 * x^7) + 3 * exp(x) - 7 * (1/x) - 4 * (0.5 * x^-0.5) - 5 * (3 * x^2)/(x^3)^2</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <ol start="2" type="1">
 <li>Compute <span class="math inline">\(g'(x)\)</span> for <span class="math inline">\(g(x) = (e^x)(x^3)\)</span></li>
@@ -866,7 +911,11 @@ Answer
 <summary>
 Answer
 </summary>
+<p>This is a product, so use the product rule <span class="math inline">\((uv)' = u'v + uv'\)</span> with <span class="math inline">\(u = e^x\)</span> and <span class="math inline">\(v = x^3\)</span>, so <span class="math inline">\(u' = e^x\)</span> and <span class="math inline">\(v' = 3x^2\)</span>: <span class="math display">\[\frac{dg}{dx} = (e^x)(x^3) + (e^x)(3x^2)\]</span></p>
 <p><span class="math display">\[\frac{dg}{dx} = 3x^2 e^x + x^3 e^x\]</span></p>
+<p>This can also be factored as <span class="math inline">\(x^2e^x(x+3)\)</span>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span>(<span class="fu">quote</span>(<span class="fu">exp</span>(x)<span class="sc">*</span>x<span class="sc">^</span><span class="dv">3</span>), <span class="st">"x"</span>)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co"># exp(x) * x^3 + exp(x) * (3 * x^2)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <ol start="3" type="1">
 <li>Compute <span class="math inline">\(h'(x)\)</span> for <span class="math inline">\(h(x) = \dfrac{3x^2}{2\ln x}\)</span></li>
@@ -875,7 +924,10 @@ Answer
 <summary>
 Answer
 </summary>
+<p>This is a quotient, so use the quotient rule <span class="math inline">\(\left(\frac{u}{v}\right)' = \frac{u'v - uv'}{v^2}\)</span> with <span class="math inline">\(u = 3x^2\)</span> and <span class="math inline">\(v = 2\ln x\)</span>, so <span class="math inline">\(u' = 6x\)</span> and <span class="math inline">\(v' = \frac{2}{x}\)</span>: <span class="math display">\[h'(x) = \frac{(6x)(2\ln x) - (3x^2)\left(\frac{2}{x}\right)}{(2\ln x)^2} = \frac{12x\ln x - 6x}{4(\ln x)^2}.\]</span> Splitting the fraction into two pieces and simplifying each:</p>
 <p><span class="math display">\[D_x h(x) = \frac{3x}{\ln x} - \frac{3x}{2(\ln x)^2}\]</span></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span>(<span class="fu">quote</span>(<span class="dv">3</span><span class="sc">*</span>x<span class="sc">^</span><span class="dv">2</span><span class="sc">/</span>(<span class="dv">2</span><span class="sc">*</span><span class="fu">log</span>(x))), <span class="st">"x"</span>)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="co"># 3 * (2 * x)/(2 * log(x)) - 3 * x^2 * (2 * (1/x))/(2 * log(x))^2</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </section>
 <section id="more-likelihood-practice" class="level2">
