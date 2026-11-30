@@ -85,9 +85,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-b348d5b559a602027a1f18095d1d555f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-0e17675272a535aa3c3bd6a0e2baa421.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -908,18 +908,93 @@ window.Quarto = {
 <section id="brain-gains" class="level2">
 <h2 class="anchored" data-anchor-id="brain-gains">Brain Gains</h2>
 <ol type="1">
-<li><p>Calculate <span class="math inline">\(P(X&gt;10)\)</span> for the random variable <span class="math inline">\(X\)</span> with probability density function <span class="math display">\[f(x) =
+<li>Calculate <span class="math inline">\(P(X&gt;10)\)</span> for the random variable <span class="math inline">\(X\)</span> with probability density function <span class="math display">\[f(x) =
 \begin{cases}
 \frac{1}{6} &amp;  1 \leq x \leq 7\\
 0 &amp;  \text{otherwise}
-\end{cases}\]</span></p></li>
-<li><p>Use the Fundamental Theorem of Calculus to calculate the value of <span class="math inline">\(\int_{-1}^2t^2dt\)</span>. Use Mathematica to check your answer.</p></li>
-<li><p>Calculate <span class="math inline">\(\frac{d}{dx}( \int_{-1}^2t^2dt )\)</span>.</p></li>
-<li><p>Use the Fundamental Theorem of Calculus to calculate <span class="math inline">\(\frac{d}{dx} ( \int_{1}^x\frac{2}{t^3}dt )\)</span>.</p></li>
-<li><p>Use the Fundamental Theorem of Calculus to calculate <span class="math inline">\(\int_{1}^x\frac{2}{t^3}dt\)</span>. Use Mathematica to check your answer.</p></li>
-<li><p>Use your understanding of derivatives to find the indefinite integral <span class="math inline">\(\int (2x+5)^{11} dx\)</span>. Use Mathematica to check your answer.</p></li>
-<li><p>Use your understanding of derivatives to find the indefinite integral <span class="math inline">\(\int e^{3-4x} dx\)</span>. Use Mathematica to check your answer.</p></li>
-<li><p>Match the expressions, equations, or functions in column 1 with descriptions in column 2.</p></li>
+\end{cases}\]</span></li>
+</ol>
+<details>
+<summary>
+Solution
+</summary>
+<p><span class="math inline">\(P(X&gt;10) = 0\)</span>. The density is <span class="math inline">\(0\)</span> for every <span class="math inline">\(x &gt; 7\)</span>, so there is no area to the right of <span class="math inline">\(10\)</span>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">f</span> <span class="ex">=</span> <span class="fu">Piecewise</span><span class="op">[{{</span><span class="dv">1</span><span class="sc">/</span><span class="dv">6</span><span class="op">,</span> <span class="dv">1</span> &lt;<span class="ex">=</span> <span class="fu">x</span> &lt;<span class="ex">=</span> <span class="dv">7</span><span class="op">}}]</span>;</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">10</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co">(* 0 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<ol start="2" type="1">
+<li>Use the Fundamental Theorem of Calculus to calculate the value of <span class="math inline">\(\int_{-1}^2t^2dt\)</span>. Use Mathematica to check your answer.</li>
+</ol>
+<details>
+<summary>
+Solution
+</summary>
+<p>An antiderivative of <span class="math inline">\(t^2\)</span> is <span class="math inline">\(\frac{t^3}{3}\)</span>, so <span class="math inline">\(\displaystyle\int_{-1}^2 t^2\,dt = \frac{2^3}{3} - \frac{(-1)^3}{3} = \frac{8}{3} + \frac{1}{3} = 3\)</span>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">t</span><span class="sc">^</span><span class="dv">2</span><span class="op">,</span> <span class="op">{</span><span class="fu">t</span><span class="op">,</span> <span class="sc">-</span><span class="dv">1</span><span class="op">,</span> <span class="dv">2</span><span class="op">}]</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co">(* 3 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<ol start="3" type="1">
+<li>Calculate <span class="math inline">\(\frac{d}{dx}( \int_{-1}^2t^2dt )\)</span>.</li>
+</ol>
+<details>
+<summary>
+Solution
+</summary>
+<p><span class="math inline">\(0\)</span>. The integral is the number <span class="math inline">\(3\)</span> (from #2), and the derivative of a constant is <span class="math inline">\(0\)</span>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span><span class="op">[</span><span class="fu">Integrate</span><span class="op">[</span><span class="fu">t</span><span class="sc">^</span><span class="dv">2</span><span class="op">,</span> <span class="op">{</span><span class="fu">t</span><span class="op">,</span> <span class="sc">-</span><span class="dv">1</span><span class="op">,</span> <span class="dv">2</span><span class="op">}],</span> <span class="fu">x</span><span class="op">]</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="co">(* 0 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<ol start="4" type="1">
+<li>Use the Fundamental Theorem of Calculus to calculate <span class="math inline">\(\frac{d}{dx} ( \int_{1}^x\frac{2}{t^3}dt )\)</span>.</li>
+</ol>
+<details>
+<summary>
+Solution
+</summary>
+<p>By the Fundamental Theorem of Calculus, the derivative of an accumulation function is the integrand evaluated at <span class="math inline">\(x\)</span>: <span class="math inline">\(\displaystyle\frac{d}{dx}\left(\int_{1}^x\frac{2}{t^3}dt\right) = \frac{2}{x^3}\)</span>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span><span class="op">[</span><span class="fu">Integrate</span><span class="op">[</span><span class="dv">2</span><span class="sc">/</span><span class="fu">t</span><span class="sc">^</span><span class="dv">3</span><span class="op">,</span> <span class="op">{</span><span class="fu">t</span><span class="op">,</span> <span class="dv">1</span><span class="op">,</span> <span class="fu">x</span><span class="op">},</span> <span class="fu">Assumptions</span> <span class="ot">-&gt;</span> <span class="fu">x</span> &gt; <span class="dv">0</span><span class="op">],</span> <span class="fu">x</span><span class="op">]</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="co">(* 2/x^3 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<ol start="5" type="1">
+<li>Use the Fundamental Theorem of Calculus to calculate <span class="math inline">\(\int_{1}^x\frac{2}{t^3}dt\)</span>. Use Mathematica to check your answer.</li>
+</ol>
+<details>
+<summary>
+Solution
+</summary>
+<p>An antiderivative of <span class="math inline">\(\frac{2}{t^3} = 2t^{-3}\)</span> is <span class="math inline">\(-t^{-2} = -\frac{1}{t^2}\)</span>, so <span class="math inline">\(\displaystyle\int_{1}^x\frac{2}{t^3}dt = -\frac{1}{x^2} - \left(-\frac{1}{1^2}\right) = 1 - \frac{1}{x^2}\)</span> (for <span class="math inline">\(x &gt; 0\)</span>).</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="dv">2</span><span class="sc">/</span><span class="fu">t</span><span class="sc">^</span><span class="dv">3</span><span class="op">,</span> <span class="op">{</span><span class="fu">t</span><span class="op">,</span> <span class="dv">1</span><span class="op">,</span> <span class="fu">x</span><span class="op">},</span> <span class="fu">Assumptions</span> <span class="ot">-&gt;</span> <span class="fu">x</span> &gt; <span class="dv">0</span><span class="op">]</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co">(* 1 - 1/x^2 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<ol start="6" type="1">
+<li>Use your understanding of derivatives to find the indefinite integral <span class="math inline">\(\int (2x+5)^{11} dx\)</span>. Use Mathematica to check your answer.</li>
+</ol>
+<details>
+<summary>
+Solution
+</summary>
+<p>Guess <span class="math inline">\((2x+5)^{12}\)</span>: its derivative is <span class="math inline">\(12(2x+5)^{11}\cdot 2 = 24(2x+5)^{11}\)</span>, which is <span class="math inline">\(24\)</span> times too big. So <span class="math inline">\(\displaystyle\int (2x+5)^{11} dx = \frac{(2x+5)^{12}}{24} + C\)</span>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span>(<span class="dv">2</span> <span class="fu">x</span> <span class="sc">+</span> <span class="dv">5</span>)<span class="sc">^</span><span class="dv">11</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="co">(* (5 + 2 x)^12/24 *)</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span><span class="op">[</span>(<span class="dv">2</span> <span class="fu">x</span> <span class="sc">+</span> <span class="dv">5</span>)<span class="sc">^</span><span class="dv">12</span><span class="sc">/</span><span class="dv">24</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="co">(* (5 + 2 x)^11 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<ol start="7" type="1">
+<li>Use your understanding of derivatives to find the indefinite integral <span class="math inline">\(\int e^{3-4x} dx\)</span>. Use Mathematica to check your answer.</li>
+</ol>
+<details>
+<summary>
+Solution
+</summary>
+<p>Guess <span class="math inline">\(e^{3-4x}\)</span>: its derivative is <span class="math inline">\(e^{3-4x}\cdot(-4)\)</span>, which is <span class="math inline">\(-4\)</span> times too big. So <span class="math inline">\(\displaystyle\int e^{3-4x} dx = -\frac{1}{4}e^{3-4x} + C\)</span>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">Exp</span><span class="op">[</span><span class="dv">3</span> <span class="sc">-</span> <span class="dv">4</span> <span class="fu">x</span><span class="op">],</span> <span class="fu">x</span><span class="op">]</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="co">(* -E^(3 - 4 x)/4 *)</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span><span class="op">[</span><span class="sc">-</span><span class="fu">Exp</span><span class="op">[</span><span class="dv">3</span> <span class="sc">-</span> <span class="dv">4</span> <span class="fu">x</span><span class="op">]</span><span class="sc">/</span><span class="dv">4</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="co">(* E^(3 - 4 x) *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+<ol start="8" type="1">
+<li>Match the expressions, equations, or functions in column 1 with descriptions in column 2.</li>
 </ol>
 <table class="caption-top table">
 <colgroup>
@@ -971,7 +1046,7 @@ window.Quarto = {
 <summary>
 Answers (for matching exercise)
 </summary>
-<ol start="9" type="1">
+<ol type="1">
 <li>B<br></li>
 <li>E<br></li>
 <li>A<br></li>
@@ -1007,23 +1082,23 @@ Answers (for matching exercise)
 <li>Compute in Mathematica to obtain <span class="math inline">\(\int (7-x)^2 dx = \frac{1}{3}x^3 - 7x^2 + 49x +C\)</span>. Does Mathematica remember the <span class="math inline">\(+C\)</span>? Here are some code examples that can help you make comparisons in Mathematica.</li>
 </ul></li>
 </ul>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>MyAnswer <span class="ex">=</span> <span class="sc">-</span><span class="dv">1</span><span class="sc">/</span><span class="dv">3</span><span class="sc">*</span>(<span class="dv">7</span> <span class="sc">-</span> <span class="fu">x</span>)<span class="sc">^</span><span class="dv">3</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>MathmaticaAnswer <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span>(<span class="dv">7</span> <span class="sc">-</span> <span class="fu">x</span>)<span class="sc">^</span><span class="dv">2</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">Expand</span><span class="op">[</span>MyAnswer<span class="op">]</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>MyAnswer <span class="sc">-</span> MathmaticaAnswer</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="fu">Simplify</span><span class="op">[</span>MyAnswer <span class="sc">-</span> MathmaticaAnswer<span class="op">]</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="fu">FullSimplify</span><span class="op">[</span>MyAnswer <span class="sc">-</span> MathmaticaAnswer<span class="op">]</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="fu">Plot</span><span class="op">[{</span>MyAnswer<span class="op">,</span> MathmaticaAnswer<span class="op">},</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="dv">10</span><span class="op">,</span> <span class="dv">10</span><span class="op">}]</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="fu">Plot</span><span class="op">[</span>MyAnswer <span class="sc">-</span> MathmaticaAnswer<span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="dv">10</span><span class="op">,</span> <span class="dv">10</span><span class="op">}]</span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="fu">FullSimplify</span><span class="op">[</span><span class="fu">D</span><span class="op">[</span>MyAnswer <span class="sc">-</span> MathmaticaAnswer<span class="op">,</span> <span class="fu">x</span><span class="op">]</span> <span class="ex">==</span> <span class="dv">0</span><span class="op">]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>MyAnswer <span class="ex">=</span> <span class="sc">-</span><span class="dv">1</span><span class="sc">/</span><span class="dv">3</span><span class="sc">*</span>(<span class="dv">7</span> <span class="sc">-</span> <span class="fu">x</span>)<span class="sc">^</span><span class="dv">3</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>MathmaticaAnswer <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span>(<span class="dv">7</span> <span class="sc">-</span> <span class="fu">x</span>)<span class="sc">^</span><span class="dv">2</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="fu">Expand</span><span class="op">[</span>MyAnswer<span class="op">]</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>MyAnswer <span class="sc">-</span> MathmaticaAnswer</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="fu">Simplify</span><span class="op">[</span>MyAnswer <span class="sc">-</span> MathmaticaAnswer<span class="op">]</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="fu">FullSimplify</span><span class="op">[</span>MyAnswer <span class="sc">-</span> MathmaticaAnswer<span class="op">]</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="fu">Plot</span><span class="op">[{</span>MyAnswer<span class="op">,</span> MathmaticaAnswer<span class="op">},</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="dv">10</span><span class="op">,</span> <span class="dv">10</span><span class="op">}]</span></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="fu">Plot</span><span class="op">[</span>MyAnswer <span class="sc">-</span> MathmaticaAnswer<span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="dv">10</span><span class="op">,</span> <span class="dv">10</span><span class="op">}]</span></span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a><span class="fu">FullSimplify</span><span class="op">[</span><span class="fu">D</span><span class="op">[</span>MyAnswer <span class="sc">-</span> MathmaticaAnswer<span class="op">,</span> <span class="fu">x</span><span class="op">]</span> <span class="ex">==</span> <span class="dv">0</span><span class="op">]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><p>Consider <span class="math inline">\(\int x(x-1)^3 dx\)</span>. Compute the integral by hand, and then with Mathematica. Compare the solutions, and verify that their difference is a constant.</p></li>
 <li><p>Consider <span class="math inline">\(\int \frac{y}{(y+1)^4} dy\)</span>. Compute the integral by hand, and then with Mathematica. Compare the solutions, and verify that their difference is a constant.</p></li>
 <li><p>Consider <span class="math inline">\(\int \frac{1}{x^2 + 8} dx\)</span>. Computing the integral in Mathematica, and then plot the result. The ArcTan function may be new to many of us. The function <span class="math inline">\(f(x) = \tan^{-1}(x)\)</span> is called the arctangent function or inverse tangent function. The domain of the inverse tangent function is all real numbers. The range of the inverse tangent is <span class="math inline">\(( -\frac{\pi}{2}, \frac{\pi}{2} )\)</span>. We could use the following code to plot <span class="math inline">\(f(x) = \arctan(x)\)</span> in R.</p></li>
 </ul>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>inpt <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="sc">-</span><span class="dv">25</span>,<span class="dv">30</span>,<span class="fl">0.1</span>)</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">par</span>(<span class="at">mar=</span><span class="fu">c</span>(<span class="fl">2.5</span>,<span class="fl">2.5</span>,<span class="fl">0.25</span>,<span class="fl">0.25</span>))</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(inpt,<span class="fu">atan</span>(inpt),<span class="at">type=</span><span class="st">'l'</span>,<span class="at">ylim=</span><span class="fu">c</span>(<span class="sc">-</span><span class="dv">5</span>,<span class="dv">5</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>inpt <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="sc">-</span><span class="dv">25</span>,<span class="dv">30</span>,<span class="fl">0.1</span>)</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="fu">par</span>(<span class="at">mar=</span><span class="fu">c</span>(<span class="fl">2.5</span>,<span class="fl">2.5</span>,<span class="fl">0.25</span>,<span class="fl">0.25</span>))</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(inpt,<span class="fu">atan</span>(inpt),<span class="at">type=</span><span class="st">'l'</span>,<span class="at">ylim=</span><span class="fu">c</span>(<span class="sc">-</span><span class="dv">5</span>,<span class="dv">5</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
 <section id="group-meeting" class="level2">
