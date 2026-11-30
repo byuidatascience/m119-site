@@ -88,6 +88,32 @@ a. $m=3,b=-60$
 - Solve $2^x = 37$
 - Solve $\log(x)+\log(x-1) = \log(6)$ 
 
+<details>
+<summary>Solutions</summary>
+
+- Expanded form:
+    - $\sum_{i=5}^{10} 3i^2 = 3(5)^2 + 3(6)^2 + 3(7)^2 + 3(8)^2 + 3(9)^2 + 3(10)^2 = 75 + 108 + 147 + 192 + 243 + 300 = 1065$
+    - $\prod_{k=1}^{4}(100-k^2) = (100-1)(100-4)(100-9)(100-16) = 99\cdot 96\cdot 91\cdot 84 = 72{,}648{,}576$
+- The log of a product is the sum of the logs: $\ln\left(\prod_{k=1}^{4}(100-k^2)\right) = \sum_{k=1}^{4}\ln(100-k^2) = \ln 99 + \ln 96 + \ln 91 + \ln 84$.
+- $2^x = 37$ in log form is $x = \log_2(37) \approx 5.2095$.
+- Combine the logs: $\log(x(x-1)) = \log(6)$, so $x^2 - x = 6$, or $(x-3)(x+2) = 0$. That gives $x = 3$ or $x = -2$, but $\log(-2)$ is undefined, so the only solution is $x = 3$.
+
+```r
+sum(3*(5:10)^2)
+# 1065
+prod(100 - (1:4)^2)
+# 72648576
+all.equal(log(prod(100 - (1:4)^2)), sum(log(100 - (1:4)^2)))  # log of product = sum of logs
+# TRUE (both are 18.10114; use all.equal, since == can fail from rounding)
+log2(37)
+# 5.209453
+h <- function(x){log(x) + log(x - 1) - log(6)}
+uniroot(h, c(1.5, 10))$root
+# approximately 3
+```
+
+</details>
+
 ## Group Meeting 
 Start by giving each person a moment to share what they chose to prepare for class. Help each other address any questions.  When each person has had a chance to share, move on the other activities.
 
