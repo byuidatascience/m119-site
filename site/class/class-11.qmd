@@ -159,7 +159,7 @@ uniroot(f.new,c(a,b))$root
    plot(seq(0, 20, 0.1), g(seq(0, 20, 0.1)), type="l")
    abline(h=0, col="red")
    uniroot(g, c(10, 15))$root
-   # Returns approximately 12.64
+   # Returns approximately 10.79
    ```
 
 **Common mistake**: Forgetting that $e^{kx} > 0$ for all real $x$.
