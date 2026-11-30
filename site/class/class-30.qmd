@@ -143,6 +143,11 @@ $$
 \end{aligned}
 $$
 
+- **Normal with mean 0 and standard deviation 1:** each residual $r_i = y_i - (mx_i + b)$ gets the density $p(r_i) = \frac{1}{\sqrt{2\pi}}e^{-r_i^2/2}$.
+- **Independent:** lets us multiply the 50 densities together to get the likelihood (the product $\prod$).
+- **Log properties:** the log of a product is the sum of the logs, $\ln(AB) = \ln A + \ln B$, and $\ln(e^u) = u$.
+- **Sum properties:** $\sum_{i=1}^{50}(A + B_i) = \sum_{i=1}^{50} A + \sum_{i=1}^{50} B_i$, and adding a constant 50 times gives $\sum_{i=1}^{50} \ln\frac{1}{\sqrt{2\pi}} = 50\ln\frac{1}{\sqrt{2\pi}}$.
+
 </details>
 
 [Optimize] -- Find the first and second derivatives of $\ell$. (Project 2 Task 2)
@@ -160,6 +165,9 @@ $$
 - $\frac{\partial^2 \ell}{\partial b^2} = -50$
 - $\frac{\partial^2 \ell}{\partial m^2} = -\sum_{i=1}^{50} x_i^2$
 - $\frac{\partial^2 \ell}{\partial b \partial m} = -\sum_{i=1}^{50} x_i$
+
+- **Derivative rules:** the sum rule (differentiate each term of the sum), the constant multiple rule, and the chain rule on each $(y_i - mx_i - b)^2$.
+- **Sum rules:** split a sum of terms into separate sums, $\sum(A_i + B_i) = \sum A_i + \sum B_i$; pull constants out, $\sum cA_i = c\sum A_i$ (that is how $b$ and $m$ come outside the sums); and $\sum_{i=1}^{50} b = 50b$.
 
 </details>
 
@@ -215,7 +223,7 @@ and
 
 $$
 \begin{aligned}
-b &= \frac{b_1 - c_2m}{c_1} \\
+b &= \frac{b_1 - c_{12}m}{c_{11}} \\
   &= \frac{\sum_{i=1}^{50} y_i - \left(\sum_{i=1}^{50} x_i\right)m}{50} \\
   &= \overline{y} - m\overline{x}
 \end{aligned}
@@ -286,6 +294,22 @@ lines(x_in,h(x_in),col=3)
 abline(h=0,lty=3,col='gray')
 abline(v=0,lty=3,col='gray')
 ```
+
+<details>
+<summary>Check Your Answer</summary>
+
+Using `best_b` and `best_m` from the [Optimize] step, the fitted model is
+$$h(x) = -2.1215 - 0.5262x.$$
+The plotting code above draws this line through the data (it needs `best_b` and `best_m` to already exist). To make a prediction, evaluate the model, for example at $x = 10$:
+
+```r
+c(best_b, best_m)
+# -2.1215004 -0.5262325
+h(10)
+# -7.383825
+```
+
+</details>
 
 ## Discussion
 ### Activity - More Practice with Maximum Likelihood Method
