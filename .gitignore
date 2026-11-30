@@ -35,6 +35,7 @@ link_check_report.csv
 # branch; never served from main. See AGENTS.md ("site/_site/ is build output").
 site/_site/
 site/.quarto/
+site/_freeze/
 
 # R
 .Rhistory
