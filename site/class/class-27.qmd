@@ -283,6 +283,21 @@ $$x = \dfrac{ (7)(\sum_{i=1}^3(i-1)) - (\ln 2)(\sum_{i=1}^3 (i-i^2)) }{ (\pi)(\s
 \quad\text{and}\quad 
 y = \dfrac{ (\pi)(\sum_{i=1}^3 (i-i^2)) - (7)(\sum_{i=1}^3i^2) }{ (\pi)(\sum_{i=1}^3(i-1)) - (\ln 2)(\sum_{i=1}^3i^2) }$$
 
+The sums are $\sum_{i=1}^3 i^2 = 14$, $\sum_{i=1}^3 (i-1) = 3$ and $\sum_{i=1}^3 (i - i^2) = -8$, so the system is $\pi a_1 + (\ln 2)a_2 = 7$ and $14a_1 + 3a_2 = -8$. Using `solve_system` from #1:
+
+```r
+i <- 1:3
+sol <- solve_system(pi, log(2), 7, sum(i^2), sum(i - 1), sum(i - i^2))
+sol
+# -95.04774 440.88946
+pi*sol[1] + log(2)*sol[2]   # check the first equation
+# 7
+14*sol[1] + 3*sol[2]        # check the second equation
+# -8
+```
+
+So $a_1 \approx -95.048$ and $a_2 \approx 440.889$.
+
 </details>
 
 3. Solve $\sum_{n=1}^{44}(nx+3y-7)=0,\sum_{n=1}^{44}(n^2-5x-ny)=0$

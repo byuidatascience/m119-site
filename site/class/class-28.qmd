@@ -75,6 +75,17 @@ You might try the above code to check answers from your 1 -- Solving Linear Syst
 
 1. Solve the system of equations $ax+by=c$ and $dx+ey=f$ for $x$ and $y$.  Hint: Multiply both sides of the first equation by $d$ and both sides of the second equation by $a$, and then subtract the results to eliminate $x$.  
 
+<details>
+<summary>Solution</summary>
+
+Multiplying gives $adx + bdy = cd$ and $adx + aey = af$. Subtracting the first from the second eliminates $x$: $(ae - bd)y = af - cd$, so
+$$y = \frac{af - cd}{ae - bd}.$$
+Eliminating $y$ the same way (multiply the first equation by $e$ and the second by $b$, then subtract) gives
+$$x = \frac{ce - bf}{ae - bd}.$$
+Both need $ae - bd \neq 0$. Check with $2x + 3y = 4$, $5x + 6y = 7$: $x = \frac{(4)(6) - (3)(7)}{(2)(6) - (3)(5)} = \frac{3}{-3} = -1$ and $y = \frac{(2)(7) - (4)(5)}{-3} = \frac{-6}{-3} = 2$.
+
+</details>
+
 We'll use the lightbulb data, with seed 123, for the brain gain questions below. 
 
 ```r
@@ -165,7 +176,7 @@ whose solution we can quickly find using the results of our previous work. Solve
 <details>
 <summary>Solution</summary>
 
-We have to identify the coefficients and enter them into R.  We'll do that together in class, and fill in the code below. 
+We have to identify the coefficients and enter them into R. Matching the system to $c_{1,1}a_1 + c_{1,2}a_2 = b_1$ and $c_{2,1}a_1 + c_{2,2}a_2 = b_2$ gives $c_{1,1} = \sum t_i^2$, $c_{1,2} = \sum t_i^3$, $b_1 = \sum (y_i - 100)t_i$, $c_{2,1} = \sum t_i^3$, $c_{2,2} = \sum t_i^4$ and $b_2 = \sum (y_i - 100)t_i^2$.
 
 ```r
 ## Let's create a function to solve this system of equations. 
@@ -179,18 +190,21 @@ solvesystem <- function(c11, c12,b1,c21,c22,b2){
 solvesystem(2,3,4,5,6,7)
 
 ## Now we can solve the problem at hand. 
-c11 <- 
-c12 <- 
-b1 <- 
-c21 <- 
-c22 <- 
-b2 <- 
+c11 <- sum(t^2)
+c12 <- sum(t^3)
+b1 <- sum((y-100)*t)
+c21 <- sum(t^3)
+c22 <- sum(t^4)
+b2 <- sum((y-100)*t^2)
 
 sol <- solvesystem(c11,c12,b1,c21,c22,b2)
 sol
+# 1.190918e-03 -1.743522e-07
 a1 <- sol[1]
 a2 <- sol[2]
 ```
+
+So $a_1 \approx 0.001190918$ and $a_2 \approx -1.743522\times 10^{-7}$, and the fitted model is $f_2(t) = 100 + 0.001190918\,t - 0.0000001743522\,t^2$.
 
 </details>
 
