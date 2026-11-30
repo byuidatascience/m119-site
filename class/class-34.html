@@ -915,6 +915,25 @@ Solutions for 4 and 5
 <li><p>Compute <span class="math inline">\(E[X]\)</span>, the expected value of <span class="math inline">\(X\)</span>.</p></li>
 <li><p>Interpret the expected value by writing a sentence that explain what this value means.</p></li>
 </ol>
+<details>
+<summary>
+Solutions
+</summary>
+<ol type="1">
+<li>Above <span class="math inline">\(2.5\)</span>. Only <span class="math inline">\(10\%\)</span> of the area sits at <span class="math inline">\(x = 1\)</span>, and the other <span class="math inline">\(90\%\)</span> is spread evenly over <span class="math inline">\(2\)</span>, <span class="math inline">\(3\)</span> and <span class="math inline">\(4\)</span>, so the balance point is pulled to the right of <span class="math inline">\(2.5\)</span> (it is <span class="math inline">\(2.8\)</span>, from #2).</li>
+<li><span class="math inline">\(E[X] = \sum x f(x) = 1(0.1) + 2(0.3) + 3(0.3) + 4(0.3) = 0.1 + 0.6 + 0.9 + 1.2 = 2.8\)</span>.</li>
+<li>If we drew a strip, wrote down its number, put it back, and repeated this many times, the average of the numbers we wrote down would get close to <span class="math inline">\(2.8\)</span>. It is also the balance point (geometric center) of the target. No single strip has <span class="math inline">\(2.8\)</span> on it; it is a long-run average.</li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">c</span>(  <span class="dv">1</span>,  <span class="dv">2</span>,  <span class="dv">3</span>,  <span class="dv">4</span>)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>p <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">0.1</span>,<span class="fl">0.3</span>,<span class="fl">0.3</span>,<span class="fl">0.3</span>)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">sum</span>(x<span class="sc">*</span>p)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co"># 2.8</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Simulate many draws (with replacement) and average them</span></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">1</span>)</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(<span class="fu">sample</span>(x, <span class="dv">100000</span>, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> p))</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="co"># 2.79803</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </section>
 <section id="group-discussion" class="level2">
 <h2 class="anchored" data-anchor-id="group-discussion">Group Discussion</h2>
@@ -928,22 +947,22 @@ Solutions for 4 and 5
 <section id="a-rectangular-target" class="level4">
 <h4 class="anchored" data-anchor-id="a-rectangular-target">A Rectangular Target</h4>
 <p>Let’s suppose for a minute that we have a target, as shown using the code below.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co">#Shades a target diagram (shades area under) for a function f from a to b. </span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co">#Inputs: </span></span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="co">#  f - a function f(x)</span></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co">#  a - left end of the target</span></span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">#  b - right end of the target</span></span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co">#  num_points - how many point are sent into f for plotting. </span></span>
-<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>draw_target <span class="ot">&lt;-</span> <span class="cf">function</span>(f,a,b,<span class="at">num_points=</span><span class="dv">100</span>){</span>
-<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>  x <span class="ot">&lt;-</span> <span class="fu">c</span>(a,<span class="fu">seq</span>(a,b,(b<span class="sc">-</span>a)<span class="sc">/</span>num_points),b,a)</span>
-<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>  y <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">0</span>,<span class="fu">f</span>(<span class="fu">seq</span>(a,b,(b<span class="sc">-</span>a)<span class="sc">/</span>num_points)),<span class="dv">0</span>,<span class="dv">0</span>)</span>
-<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">par</span>(<span class="at">mar=</span><span class="fu">c</span>(<span class="fl">2.5</span>,<span class="fl">2.5</span>,<span class="fl">0.25</span>,<span class="fl">0.25</span>))</span>
-<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">plot</span>(x,y,<span class="at">type =</span> <span class="st">"l"</span>)</span>
-<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">polygon</span>(x,y,<span class="at">col=</span><span class="st">"gray"</span>)</span>
-<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>}</span>
-<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>g <span class="ot">&lt;-</span> <span class="cf">function</span>(x){<span class="dv">5</span><span class="sc">+</span>x<span class="sc">*</span><span class="dv">0</span>}</span>
-<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="fu">draw_target</span>(g,<span class="dv">0</span>,<span class="dv">6</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co">#Shades a target diagram (shades area under) for a function f from a to b. </span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="co">#Inputs: </span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co">#  f - a function f(x)</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="co">#  a - left end of the target</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="co">#  b - right end of the target</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="co">#  num_points - how many point are sent into f for plotting. </span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>draw_target <span class="ot">&lt;-</span> <span class="cf">function</span>(f,a,b,<span class="at">num_points=</span><span class="dv">100</span>){</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>  x <span class="ot">&lt;-</span> <span class="fu">c</span>(a,<span class="fu">seq</span>(a,b,(b<span class="sc">-</span>a)<span class="sc">/</span>num_points),b,a)</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>  y <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">0</span>,<span class="fu">f</span>(<span class="fu">seq</span>(a,b,(b<span class="sc">-</span>a)<span class="sc">/</span>num_points)),<span class="dv">0</span>,<span class="dv">0</span>)</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">par</span>(<span class="at">mar=</span><span class="fu">c</span>(<span class="fl">2.5</span>,<span class="fl">2.5</span>,<span class="fl">0.25</span>,<span class="fl">0.25</span>))</span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">plot</span>(x,y,<span class="at">type =</span> <span class="st">"l"</span>)</span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">polygon</span>(x,y,<span class="at">col=</span><span class="st">"gray"</span>)</span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>g <span class="ot">&lt;-</span> <span class="cf">function</span>(x){<span class="dv">5</span><span class="sc">+</span>x<span class="sc">*</span><span class="dv">0</span>}</span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a><span class="fu">draw_target</span>(g,<span class="dv">0</span>,<span class="dv">6</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li>Each time we throw a dart, it hits a random spot on the target.</li>
 <li>Assume the target is oriented on the coordinate plane with the lower left corner at the origin and the bottom side of the target along the x-axis. (We will always think of our target as having the bottom side of the target along the x-axis.) Each point on the target has the same probability of being hit as any other.</li>
@@ -1003,8 +1022,8 @@ Solutions for 4 - 6
 2x &amp; \quad 0 \leq x \leq 6 \\ \\
 0 &amp; \quad \text{otherwise}
 \end{cases}\]</span> We can graph this target using the code below.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>g <span class="ot">&lt;-</span> <span class="cf">function</span>(x){<span class="dv">2</span><span class="sc">*</span>x}</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">draw_target</span>(g,<span class="dv">0</span>,<span class="dv">6</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>g <span class="ot">&lt;-</span> <span class="cf">function</span>(x){<span class="dv">2</span><span class="sc">*</span>x}</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">draw_target</span>(g,<span class="dv">0</span>,<span class="dv">6</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>When a dart falls on the point <span class="math inline">\((x,y)\)</span>, we’ll record just the <span class="math inline">\(x\)</span>-coordinate and let <span class="math inline">\(X\)</span> represent this random variable.</p>
 <ol type="1">
 <li><p>What is the total area of this target?</p></li>
