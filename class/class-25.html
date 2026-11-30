@@ -976,6 +976,20 @@ Solution
 <ol start="3" type="1">
 <li>Compute the derivative of the function above, and use it to find the maximum possible volume.</li>
 </ol>
+<details>
+<summary>
+Solution
+</summary>
+<p>Simplify first: <span class="math inline">\(V(x) = \frac{1}{4}x(6 - x^2) = \frac{6x - x^3}{4}\)</span>, so <span class="math inline">\(V'(x) = \frac{6 - 3x^2}{4}\)</span>. Setting <span class="math inline">\(V'(x) = 0\)</span> gives <span class="math inline">\(x^2 = 2\)</span>, so <span class="math inline">\(x = \sqrt{2} \approx 1.414\)</span> feet (the negative root is not a length). The height is <span class="math inline">\(h = \frac{6 - 2}{4\sqrt{2}} = \frac{1}{\sqrt{2}} \approx 0.707\)</span> feet, and the maximum volume is <span class="math inline">\(V(\sqrt{2}) = \frac{\sqrt{2}(6-2)}{4} = \sqrt{2} \approx 1.414\)</span> cubic feet. The derivative changes from positive to negative at <span class="math inline">\(x = \sqrt{2}\)</span>, so this is a maximum.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>dV <span class="ot">&lt;-</span> <span class="cf">function</span>(x){(<span class="dv">6</span> <span class="sc">-</span> <span class="dv">3</span><span class="sc">*</span>x<span class="sc">^</span><span class="dv">2</span>)<span class="sc">/</span><span class="dv">4</span>}</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>xmax <span class="ot">&lt;-</span> <span class="fu">uniroot</span>(dV, <span class="fu">c</span>(<span class="fl">0.5</span>, <span class="dv">2</span>))<span class="sc">$</span>root</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>xmax</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="co"># 1.414222 (sqrt(2) = 1.414214)</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="fu">V</span>(<span class="fu">sqrt</span>(<span class="dv">2</span>))</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="co"># 1.414214</span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>(<span class="dv">6</span> <span class="sc">-</span> <span class="dv">2</span>)<span class="sc">/</span>(<span class="dv">4</span><span class="sc">*</span><span class="fu">sqrt</span>(<span class="dv">2</span>))   <span class="co"># height</span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="co"># 0.7071068</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </section>
 <section id="group-meeting" class="level2">
 <h2 class="anchored" data-anchor-id="group-meeting">Group Meeting</h2>
