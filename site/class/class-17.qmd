@@ -72,6 +72,29 @@ Begin Knewton Alta assignment 2 -- Derivative Rules (Power Function, Sum/Differe
 2. The probability model for one normal random variable with mean 0 and standard deviation 1 is $p(r) = \frac{1}{\sqrt{2\pi}}e^{-\frac{r^2}{2}}$. 
     1.  Write down the loglikelihood function for $n$ **independent** normal random variables, each with mean 0 and standard deviation 1 (so they all have the same probability model $p(r)$). What does the word **independent** allow us to do?
 
+<details>
+<summary>Solutions</summary>
+
+1. Substitute the model into $r_i = y_i - f(x_i)$:
+    1. $r_i = y_i - (30 - 2x_i) = y_i - 30 + 2x_i$
+    1. $r_i = y_i - \left(100 - 3\sqrt{x_i+4}\right) = y_i - 100 + 3\sqrt{x_i+4}$
+    1. $r_i = y_i - \left(-0.0002x_i^2 + 100\right) = y_i + 0.0002x_i^2 - 100$
+2. **Independent** lets us **multiply** the individual probabilities to get the likelihood, $L = \prod_{i=1}^{n} p(r_i)$. Taking the log turns the product into a sum:
+$$\ell = \ln\left(\prod_{i=1}^{n} p(r_i)\right) = \sum_{i=1}^{n} \ln p(r_i) = \sum_{i=1}^{n}\left(-\frac{1}{2}\ln(2\pi) - \frac{r_i^2}{2}\right) = -\frac{n}{2}\ln(2\pi) - \frac{1}{2}\sum_{i=1}^{n} r_i^2.$$
+
+A quick check in R with three made-up residuals (`dnorm` is $p(r)$):
+
+```r
+r <- c(0.5, -1.2, 2)
+n <- length(r)
+sum(log(dnorm(r)))
+# -5.601816
+-n/2*log(2*pi) - sum(r^2)/2
+# -5.601816 (the same)
+```
+
+</details>
+
 ## Summary (What is a derivative?)
 - Many nonlinear functions look linear when we zoom in far enough at a location $x=a$.
 - We can make a guess for what the **local rate of change** (or slope) of a function is at $x=a$ by constructing a table and looking at what happens when the $x$-values get close to the location of interest ($x=a$).
