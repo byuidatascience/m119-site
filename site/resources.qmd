@@ -150,6 +150,8 @@ Integrate[k*(15-x), {x, 0, 15}]
 ```
 
 **Numerical integration** (when symbolic fails):
+<!-- check-mathematica: skip -->
+
 ```mathematica
 NIntegrate[f, {x, a, b}]
 ```
@@ -162,6 +164,8 @@ NIntegrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2], {x, -Infinity, 22}]
 ### Solving Equations
 
 **Solve symbolically**:
+<!-- check-mathematica: skip -->
+
 ```mathematica
 Solve[equation, variable]
 ```
@@ -185,16 +189,22 @@ NSolve[Integrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2],
 ### Expected Value and Variance
 
 **Expected value**: $E[X] = \int x \cdot f(x) \, dx$
+<!-- check-mathematica: skip -->
+
 ```mathematica
 Integrate[x * f[x], {x, a, b}]
 ```
 
 **Second moment**: $E[X^2] = \int x^2 \cdot f(x) \, dx$
+<!-- check-mathematica: skip -->
+
 ```mathematica
 Integrate[x^2 * f[x], {x, a, b}]
 ```
 
 **Variance**: $\text{Var}(X) = E[X^2] - (E[X])^2$
+<!-- check-mathematica: skip -->
+
 ```mathematica
 ex2 = Integrate[x^2 * f[x], {x, a, b}]
 ex = Integrate[x * f[x], {x, a, b}]

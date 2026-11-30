@@ -146,6 +146,8 @@ When the PDF is complicated, sometimes we'll need to employ alternate tools in M
     - 60th percentile
     - 99th percentile
 
+<!-- check-mathematica: allow Solve::inex -->
+
 ```mathematica
 Solve[Integrate[1/Sqrt[37.5352*\[Pi]]*Exp[-(1/37.5352)*(x-3.2)^2], {x, -Infinity, xp}] == 0.6, xp, Reals]
 
