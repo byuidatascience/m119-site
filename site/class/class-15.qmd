@@ -137,6 +137,14 @@ Consider the 6 functions you have been fitting in Project 1.
     - ![Visual fit 1 for f5](../assets/uploads/Class/f5-fit1.png)
     - ![Visual fit 2 for f5](../assets/uploads/Class/f5-fit2.png)
 
+<details>
+<summary>Answer</summary>
+
+- **Fit 1 is a poor fit.** The curve shoots far above the data within the first 1,000 hours, then falls below 100% by about 3,700 hours, while every data point stays between about 100.5% and 102.5%. It misses almost all of the points, and over the long run it predicts the bulb dims to 0% by about 30,000 hours.
+- **Fit 2 is much better.** It starts at 100%, rises through the middle of the data, and levels off near 102% around 3,500 to 4,000 hours, matching the overall shape. Some early points (around 500 to 1,000 hours) sit above the curve, but the errors are small and fall on both sides of it. Over the long run it predicts a slow decline instead of a sudden collapse.
+
+</details>
+
 - Write down a formula for the residual, $y - \hat{y}$, given the model $f(x) = b + mx$ and data point $(x,y) = (4,7)$
 - Write down a formula for the residual, $y - \hat{y}$, given the model $g(x) = c + bx + a\ln(4x)$ and data point $(x,y) = (x_3,y_3)$ 
 
@@ -180,6 +188,29 @@ x <- c(8,2,8) #how many storms
 probs <- sapply(lambda, p3v1, x = x)
 plot(lambda,probs,type='l')
 ```
+
+<details>
+<summary>Solution</summary>
+
+Change the storm counts to `c(7,13,3)`, then find the $\lambda$ with the highest probability:
+
+```r
+p3v1 <- function(x,lambda=2){
+# each element of x must be a whole number
+  prod((lambda^x/factorial(x))*exp(-lambda))
+}
+
+lambda <- seq(0,15,0.01)
+x <- c(7,13,3) #how many storms
+probs <- sapply(lambda, p3v1, x = x)
+plot(lambda,probs,type='l')
+lambda[which.max(probs)]
+# 7.67
+```
+
+The best choice is $\lambda \approx 7.67$, which is the average number of storms per year, $\frac{7+13+3}{3} = \frac{23}{3} \approx 7.67$.
+
+</details>
 
 ## Discussion
 ### Likelihood
