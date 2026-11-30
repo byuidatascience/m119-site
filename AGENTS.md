@@ -11,6 +11,74 @@ metadata:
 
 # m119-site
 
+<!-- canvas-toolbox:grading-protocol-pointer -->
+
+## ⚠️ Using canvas-toolbox — constitution + skills
+
+This course uses **canvas-toolbox**. Its always-on rules — FERPA discipline, the
+Canvas-write safety doctrine + the `grade_guardian` hook, and behavioral principles —
+live in **`canvas-toolbox/AGENTS.md`** (the constitution). Read it. Mode-specific
+procedure lives in **operating-mode skills** under `.claude/skills/`: `grading`,
+`course-build`, `audit`, `accommodations`, `ferpa-deid`, `title-iv`, `voicing`,
+`improve`. Load the skill that matches your task.
+
+**Grading is HG-5 — the instructor decides.** AI grading is decision support, not
+autonomy: grade → **show the feedback in chat** → `grader_push.py --mark-reviewed --yes`
+→ `--update --yes`. `--yes` is honored (no terminal — never send faculty to a shell), but
+the `grade_guardian` hook fires an in-chat **permission pop-up** at BOTH the review and
+the grade update (#264/#265): the instructor clicks to approve — an agent cannot skip it or
+self-attest. When a gate blocks you, get the human — never stack `--force`/`--regrade`
+to route around it, and never hand-write a Canvas write (the `grade_guardian` hook
+blocks that at create/edit/run).
+
+**The Canvas token may not be in `.env` — that is normal, not a misconfiguration.**
+Credentials resolve in this order: environment variable → this repo's `.env` →
+**`~/.canvas/config`** (one file, all courses — Canvas expires tokens every 29 days,
+so it is rotated in ONE place). A `.env` with no `CANVAS_API_TOKEN` is the *expected*
+state on a multi-course machine. **Never conclude "token missing" by reading `.env`,
+and never add a token back into it** — a real value there shadows the global file and
+silently reinstates the stale-copy problem the consolidation removed. To check whether
+Canvas is reachable, run
+`uv run --project canvas-toolbox python canvas-toolbox/lib/tools/cb_update.py` and read
+its `token check:` line; don't inspect files. (`--project` matters: a bare `uv run`
+from the course root can miss the toolkit's `python-dotenv`, never read `.env`, and
+report `no-dotenv`/`no-token` for a token that is fine.)
+- `valid` — works.
+- `REJECTED` — Canvas answered and refused the token. Most often it just needs
+  **accepting** in Canvas → Account → Settings — it is listed as active the whole time
+  it doesn't work.
+- `unreachable` — the request never reached Canvas (offline, DNS, timeout, or a
+  sandbox with network disabled). **This is NOT a token problem** — don't tell the
+  instructor to replace the token. On Codex for Windows the default permission
+  profile has no network; see
+  `canvas-toolbox/lib/agents/knowledge/learned/2026-10-27_codex-windows-network-and-uv-cache.md`.
+
+**Writing an ad-hoc script or running a course-local `tools/*.py`?** Load credentials
+the way the toolkit does — do NOT read `.env` yourself and do NOT assume `os.environ`
+is already populated:
+
+```python
+import sys; sys.path.insert(0, "canvas-toolbox/lib/tools")
+from _env_loader import load_env; load_env()   # env → .env → ~/.canvas/config
+```
+
+From a shell, `source ~/.canvas/config` also works (the file uses `export`).
+`env | grep CANVAS` showing only `CANVAS_BASE_URL`/`CANVAS_COURSE_ID` is normal — the
+token is not exported into your session and its absence there proves nothing.
+
+**Updating the toolkit — run ONE command, don't improvise git.** When the instructor
+says any of these (all mean the same thing):
+"update cb", "git pull cb", "pull cb", "update canvas-toolbox", "pull canvas-toolbox",
+"update the toolkit", "refresh cb", "upgrade canvas-toolbox", "sync the toolkit",
+"get the latest cb" — run exactly:
+`uv run --project canvas-toolbox python canvas-toolbox/lib/tools/cb_update.py --pull --apply`. That pulls the
+**vendored** toolkit in the right place and activates skills + heals this pointer. Do
+**NOT** `cd` into a repo and `git pull` by hand — that pulls the wrong repo (the
+course folder's own git repository, or the toolkit dev clone) instead of *this* course's vendored copy.
+
+<!-- /canvas-toolbox:grading-protocol-pointer -->
+
+
 Published Quarto course site for **Math 119 — Applied Calculus for Data Analysis** at BYU-Idaho. Renders to `site/_site/` and is deployed to GitHub Pages.
 
 ## Project Purpose
