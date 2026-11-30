@@ -355,6 +355,34 @@ Integrate[(x-9/8)^2*(1/18)(9-x^2),{x,0,3}]
 N[Sqrt[171/320]]
 ```
 
+11. Answers will vary. Here is one example: $g(x) = x$ for $0 \leq x \leq 4$ (and $0$ otherwise). Its target is a triangle.
+    - $\int_0^4 x\,dx = 8 \neq 1$, so $g$ is not a PDF. With $k = \frac{1}{8}$, $f(x) = \frac{x}{8}$ is.
+    - $P(X\leq 1) = \int_0^1 \frac{x}{8}dx = \frac{1}{16} = 0.0625$, $P(X\leq 2) = \frac{1}{4}$, and $P(1<X\leq 2) = \frac{1}{4} - \frac{1}{16} = \frac{3}{16} = 0.1875$.
+    - $F(x) = \int_0^x \frac{t}{8}dt = \frac{x^2}{16}$ for $0\leq x\leq 4$, with $F(x) = 0$ for $x<0$ and $F(x) = 1$ for $x>4$.
+    - $E[X] = \int_0^4 x\cdot\frac{x}{8}dx = \frac{8}{3} \approx 2.667$, $Var[X] = \int_0^4 (x - \frac{8}{3})^2\frac{x}{8}dx = \frac{8}{9} \approx 0.889$, and $\sigma_X = \sqrt{\frac{8}{9}} = \frac{2\sqrt{2}}{3} \approx 0.943$.
+
+```mathematica
+g = x;
+Plot[g, {x, 0, 4}, Filling -> Axis]
+A = Integrate[g, {x, 0, 4}]
+(* 8 *)
+f = g/A;
+Integrate[f, {x, 0, 1}]
+(* 1/16 *)
+Integrate[f, {x, 0, 2}]
+(* 1/4 *)
+Integrate[f, {x, 1, 2}]
+(* 3/16 *)
+F = Integrate[f /. x -> t, {t, 0, x}]
+(* x^2/16 *)
+EV = Integrate[x f, {x, 0, 4}]
+(* 8/3 *)
+Var = Integrate[(x - EV)^2 f, {x, 0, 4}]
+(* 8/9 *)
+N[{EV, Var, Sqrt[Var]}]
+(* {2.667, 0.889, 0.943} *)
+```
+
 </details>
 
 ## Discussion 
