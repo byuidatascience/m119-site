@@ -74,6 +74,19 @@ Let's look at an example that includes the chain rule. Consider the function $S(
 
 1. For the function $g(x) = e^{3x^2}$, identify two functions $f(u)$ and $u(x)$ so that $g(x) = f(u(x))$.  Then compute $\frac{dg}{dx} = \frac{df}{du}\frac{du}{dx}$. 
 
+<details>
+<summary>Solution</summary>
+
+Let $f(u) = e^u$ and $u(x) = 3x^2$. Then $\frac{df}{du} = e^u$ and $\frac{du}{dx} = 6x$, so
+$$\frac{dg}{dx} = \frac{df}{du}\frac{du}{dx} = e^{3x^2}\cdot 6x = 6x e^{3x^2}.$$
+
+```r
+D(quote(exp(3*x^2)), "x")
+# exp(3 * x^2) * (3 * (2 * x))
+```
+
+</details>
+
 2. Use the information about $f$ and $f'$ in the table and $g$ to find each of the following values.
 
     ![Chain rule exercise](../assets/uploads/Class/chain_rule_exercise.png)

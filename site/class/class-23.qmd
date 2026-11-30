@@ -59,6 +59,50 @@ The goal of these exercises is to practice writing functions that model a given 
 4. A farmer has a large barn, and wants to build a rectangular pen on one side of the barn.  They currently have enough lumber to build 300 ft of fencing to cover the missing 3 sides (one side will be the barn).  Write a function for the area of $A$ of the enclosed region using one of the sides as the input. 
     - Once you've written the function, open R and plot the function to visually locate the dimensions that result in maximum area. 
 
+<details>
+<summary>Solutions</summary>
+
+1. Each uses the chain rule with inside function $3x^2+4$ (derivative $6x$):
+    - $f_1'(x) = 5(3x^2+4)^4\cdot 6x = 30x(3x^2+4)^4$
+    - $f_2'(x) = e^{3x^2+4}\cdot 6x = 6xe^{3x^2+4}$
+    - $f_3'(x) = \frac{1}{3x^2+4}\cdot 6x = \frac{6x}{3x^2+4}$
+2. Treat the other variables as constants:
+    - $\frac{\partial f}{\partial x} = 2x - 2y - 4z - 12$
+    - $\frac{\partial f}{\partial y} = -2x - 6y + 5z^2 + 4$
+    - $\frac{\partial f}{\partial z} = -4x + 10yz - 3$
+3. Write $g = (x^3 - 3x^2y^2 + 2y^4)^{1/2}$ and use the chain rule:
+    - $\frac{\partial g}{\partial x} = \frac{3x^2 - 6xy^2}{2\sqrt{x^3 - 3x^2y^2 + 2y^4}}$
+    - $\frac{\partial g}{\partial y} = \frac{-6x^2y + 8y^3}{2\sqrt{x^3 - 3x^2y^2 + 2y^4}} = \frac{-3x^2y + 4y^3}{\sqrt{x^3 - 3x^2y^2 + 2y^4}}$
+4. Let $x$ be the length of each of the two sides that meet the barn. The side parallel to the barn uses the rest of the lumber, $300 - 2x$, so $A(x) = x(300 - 2x)$ for $0 < x < 150$. The plot peaks at $x = 75$: the pen is $75$ ft by $150$ ft, with area $11{,}250$ square feet.
+
+R's `D()` checks the derivatives (its answers are unsimplified, but they are the same functions), and the plot locates the maximum:
+
+```r
+D(quote((3*x^2+4)^5), "x")
+# 5 * (3 * (2 * x) * (3 * x^2 + 4)^4)
+D(quote(exp(3*x^2+4)), "x")
+# exp(3 * x^2 + 4) * (3 * (2 * x))
+D(quote(log(3*x^2+4)), "x")
+# 3 * (2 * x)/(3 * x^2 + 4)
+
+f <- quote(x^2 - 2*x*y - 3*y^2 - 4*x*z + 5*y*z^2 - 12*x + 4*y - 3*z)
+D(f, "x")
+# 2 * x - 2 * y - 4 * z - 12
+D(f, "y")
+# 5 * z^2 - (2 * x + 3 * (2 * y)) + 4
+D(f, "z")
+# 5 * y * (2 * z) - 4 * x - 3
+
+A <- function(x){x*(300 - 2*x)}
+x <- seq(0, 150, by = 0.5)
+plot(x, A(x), type = "l", xlab = "side length x (ft)", ylab = "area (sq ft)")
+abline(v = 75, col = "red")
+A(75)
+# 11250
+```
+
+</details>
+
 ## Group Meeting 
 Start by giving each person a moment to share what they chose to prepare for class. Help each other address any questions.  When each person has had a chance to share, move on the other activities.
 
