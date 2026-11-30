@@ -378,7 +378,6 @@ sqrt(1/3)
 Using uniroot gives us two approximate critical values.
 
 ```r
-cv <- uniroot(Dh,c(-10,10))$root
 cv.1 <- uniroot(Dh,c(-10,0))$root
 cv.2 <- uniroot(Dh,c(0,10))$root
 

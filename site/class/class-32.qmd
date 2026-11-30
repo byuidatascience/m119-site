@@ -228,10 +228,10 @@ Using $f(x) = 3.187972 e^x$, we have
 my_a <- sum(y*exp(x))/sum(exp(x)^2)
 my_a
 
+f <- function(x,a = my_a){a*exp(x)}
 f(4)
 uniroot(function(x){f(x)-5},c(-2,2))$root
 
-f <- function(x,a = my_a){a*exp(x)}
 plot(x,y)
 t <- seq(min(x),max(x),0.1)
 lines(t,f(t))

@@ -273,47 +273,55 @@ The code above provides, for each model, a plot of the data along with the model
 
 Using the fitted models (seed=123):
 
-1. **Intensity after 12000 hours using $f_4$**:
+1. **Intensity after 12000 hours using $f_4$**: about $101.24\%$.
    ```r
    f4 <- function(x){100 - 0.000181*x + 0.83*log(0.005*x+1)}
    f4(12000)
-   # Approximately 99.59%
+   # 101.24
    ```
 
-2. **When intensity = 90% using $f_3$**:
+2. **When intensity = 90% using $f_3$**: never. $f_3(x) = 101.9 - 1.9e^{-0.00114x}$ starts at $f_3(0) = 100$ and increases toward $101.9$, so it never drops to $90$. That is why uniroot cannot find an interval where $f_3(x) - 90$ changes sign.
    ```r
    f3 <- function(x){101.9 - 1.9*exp(-0.00114*x)}
-   g3 <- function(x){f3(x) - 90}
-   uniroot(g3, c(0, 50000))$root
-   # Approximately 2046 hours
+   f3(0)
+   # 100
+   f3(1000000)
+   # 101.9
    ```
 
-3. **When intensity = 97% using $f_2$**:
+3. **When intensity = 97% using $f_2$**: about $9450$ hours. $f_2$ rises to a maximum of about $102\%$ near $x = 3667$ and then falls, so it crosses $97\%$ once for $x \geq 0$ (the other solution of $f_2(x) = 97$ is negative, about $x = -2116$, outside the domain).
    ```r
    f2 <- function(x){100 + 0.0011*x - 0.00000015*x^2}
    g2 <- function(x){f2(x) - 97}
    uniroot(g2, c(0, 10000))$root
-   # Two solutions possible - check plot first
+   # 9449.784
    ```
 
-4. **When intensity = 95% using $f_5$**:
+4. **When intensity = 95% using $f_5$**: about $12{,}155$ hours.
    ```r
    f5 <- function(x){(100 + 0.00623*x)*exp(-0.0000506*x)}
    g5 <- function(x){f5(x) - 95}
    uniroot(g5, c(0, 50000))$root
-   # Approximately 37668 hours
+   # 12155.27
    ```
 
-5. **Intensity after 25000 hours using $f_5$**:
+5. **Intensity after 25000 hours using $f_5$**: about $72.18\%$.
    ```r
    f5(25000)
-   # Approximately 101.8%
+   # 72.1827
    ```
 
-6. **When does bulb burn out (80% intensity) for each model**:
-   - Plot each function first to find appropriate interval
-   - Use uniroot() with function - 80
-   - Some models may not reach 80% within realistic timeframe
+6. **When does the bulb burn out (80% intensity) for each model**: plot each function first to choose an interval, then use uniroot on the function minus 80.
+   - $f_0 = 100$ never changes, $f_1 = 100 + 0.0007x$ only increases, and $f_3$ never drops below $100$, so these three models **never** predict burnout.
+   - $f_2$: about $15{,}782$ hours. $f_4$: about $140{,}563$ hours. $f_5$: about $20{,}875$ hours.
+   ```r
+   uniroot(function(x){f2(x) - 80}, c(0, 50000))$root
+   # 15781.85
+   uniroot(function(x){f4(x) - 80}, c(0, 200000))$root
+   # 140563
+   uniroot(function(x){f5(x) - 80}, c(5000, 200000))$root
+   # 20875.02
+   ```
 
 **Common mistake**: Not checking plot first - may choose wrong interval for uniroot().
 </details>
