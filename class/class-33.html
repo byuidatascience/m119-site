@@ -1263,7 +1263,7 @@ Answers
 <span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>x <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="dv">0</span>,n)</span>
 <span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>p <span class="ot">&lt;-</span> lambda<span class="sc">^</span>x <span class="sc">*</span><span class="fu">exp</span>(<span class="sc">-</span>lambda)<span class="sc">/</span><span class="fu">factorial</span>(x)</span>
 <span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a><span class="fu">p</span>(<span class="dv">7</span>)</span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>p[<span class="dv">8</span>]  <span class="co"># P(X = 7): x starts at 0, so x = 7 is the 8th entry</span></span>
 <span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a><span class="fu">data.frame</span>(<span class="at">outcome =</span> x, <span class="at">prob =</span> p, <span class="at">cdf =</span> <span class="fu">cumsum</span>(p))</span>
 <span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a><span class="fu">sum</span>(p[<span class="dv">1</span><span class="sc">:</span><span class="dv">8</span>])</span>
