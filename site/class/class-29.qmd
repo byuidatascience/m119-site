@@ -171,6 +171,8 @@ $$\ell_2(a_1,a_2; \mathbf{t},\mathbf{y}) = 44\ln\left(\frac{1}{\sqrt{2\pi}}\righ
 
 Feel free to appropriately adapt the code below.
 
+<!-- check-r: expect-error -->
+
 ```r
 # Make sure you've loaded the data from above. 
 
@@ -208,6 +210,10 @@ b1 <- sum((y-100)*t)
 c21 <- c12
 c22 <- sum(t^4)
 b2 <- sum((y-100)*t^2)
+
+sol <- solvesystem(c11, c12, b1, c21, c22, b2)
+sol
+# 1.190918e-03 -1.743522e-07
 ```
 
 </details>

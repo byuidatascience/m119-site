@@ -52,6 +52,8 @@ If we want to fit the function $f(x) = b + mx$ to $n$ data points $(x_i, y_i)$, 
 - $b = \overline{y} -  m\overline{x}$,
 where $\overline{x} = \frac{1}{n} \sum_{i=1}^n x_i$ and $\overline{y} = \frac{1}{n} \sum_{i=1}^n y_i$. Here the symbol $\overline{x}$ is referring to the average (or mean) of the $x$-values and $\overline{y}$ is referring to the average (or mean) of the $y$-values. Can you see why?
 
+<!-- check-r: skip -->
+
 ```r
 rm(list=ls())
 

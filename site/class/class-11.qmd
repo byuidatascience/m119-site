@@ -104,6 +104,8 @@ abline(h=5,col='gray',lty=3)
 
 Adapt the code below to solve the desired equation numerically.
 
+<!-- check-r: skip -->
+
 ```r
 f.new <- function(x){f.tmp(x) - 5}
 uniroot(f.new,c(a,b))$root

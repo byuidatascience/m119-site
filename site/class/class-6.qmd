@@ -148,6 +148,8 @@ plot(x,f_quad(x),type='l')
 
 - Above we defined a function with 3 parameters.  Below, we define two similar functions, that differ in the first line of the function. After running these chunks of code, discuss what this difference does.
 
+<!-- check-r: expect-error -->
+
 ```r
 f_quad1 <- function(x,a=1,b=0,c=0){
 a*x^2 + b*x + c

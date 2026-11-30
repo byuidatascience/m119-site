@@ -21,6 +21,8 @@ Pick something from your prep today that you can share with your group in class.
 ### (2) Definite Integrals and Geometric arguments
 - Consider the function $f(x) = \sqrt{16-(x-4)^2}$. Adapt the following R code to graph this function.
 
+<!-- check-r: skip -->
+
 ```r
 x <- seq(0,8,0.1)
 y <- [calculate corresponding y values here; there are several ways to do this]

@@ -25,6 +25,8 @@ Press Ctrl+F (or Cmd+F on Mac) and paste your error message to jump directly to 
 <details>
 <summary>Show Fix</summary>
 
+<!-- check-r: expect-error -->
+
 ```r
 # BAD: Using f before defining it
 uniroot(f, c(0, 5))$root
@@ -76,6 +78,8 @@ uniroot(f, c(0, 5))$root
 <details>
 <summary>Show Fix</summary>
 
+<!-- check-r: expect-error -->
+
 ```r
 # BAD: Missing opening brace
 f <- function(x) 3*x - 5 }
@@ -102,6 +106,8 @@ f <- function(x){ 3*x - 5 }
 
 <details>
 <summary>Show Fix</summary>
+
+<!-- check-r: expect-error -->
 
 ```r
 # BAD: x is undefined
@@ -157,6 +163,8 @@ f(1)  # log(3*1 - 2) = log(1) = 0 ✓
 
 <details>
 <summary>Show Fix</summary>
+
+<!-- check-r: expect-error -->
 
 ```r
 f <- function(x){ 3*x - 5 - exp(-x) }

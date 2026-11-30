@@ -376,6 +376,8 @@ Some Vocabulary
 
 3. Use the following code to plot the functions (in black) and linearizations (in green). You will have to enter values for m1, m2, m3, and m4 into the code below (the slopes you computed above) to get the code to work. 
 
+<!-- check-r: skip -->
+
 ```r
 #Define the linearization.
 t <- function(x,a,fa,df){
