@@ -47,3 +47,13 @@ site/.quarto/
 *.knit.md
 .Renviron
 rsconnect/
+# canvas-toolbox — what this tool creates (skills + the CLAUDE.md shim)
+.claude/skills/grading
+.claude/skills/course-build
+.claude/skills/audit
+.claude/skills/accommodations
+.claude/skills/ferpa-deid
+.claude/skills/title-iv
+.claude/skills/voicing
+.claude/skills/improve
+.claude/CLAUDE.md
