@@ -1581,8 +1581,8 @@ Not sure if needed anymore.  Or this can be wrapped up into an exercise. Leave h
 <span id="cb32-4"><a href="#cb32-4" aria-hidden="true" tabindex="-1"></a>x[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code> [1] 4.4197458 4.9078406 0.5292644 2.2842741 1.9661787 3.6181118 3.7620338
- [8] 2.9330017 0.8964902 2.1951049</code></pre>
+<pre><code> [1] 1.8936632 3.6808163 3.0376518 1.7754496 4.8305743 0.8374095 3.8977244
+ [8] 3.5520630 2.0900187 3.4681260</code></pre>
 </div>
 <details open="" class="code-fold">
 <summary>Code</summary>
@@ -1590,7 +1590,7 @@ Not sure if needed anymore.  Or this can be wrapped up into an exercise. Leave h
 <span id="cb34-2"><a href="#cb34-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 2.555651</code></pre>
+<pre><code>[1] 2.461451</code></pre>
 </div>
 </div>
 <div class="cell">
@@ -1602,7 +1602,7 @@ Not sure if needed anymore.  Or this can be wrapped up into an exercise. Leave h
 <span id="cb36-4"><a href="#cb36-4" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 2.498306</code></pre>
+<pre><code>[1] 2.502044</code></pre>
 </div>
 </div>
 <p>We computed the mean <span class="math inline">\(x\)</span>-value in several samples. As the sample size increases, the mean approaches a limit, which we call the expected value of the random variable, and denote using <span class="math inline">\(\text{E}[X]\)</span> (or <span class="math inline">\(\mu\)</span>). The expected value gives us a way of discussing a theoretical mean when the possible outcomes is infinite.</p>
@@ -2514,12 +2514,7 @@ n&amp;\sum_{i=1}^nf(x_i)\Delta x\\ \hline
 <li>The upper bound is <span class="math inline">\(b\)</span>.</li>
 </ul>
 <p>Note that R is not designed to compute definite integrals exactly, rather we can approximate them quite well using Riemann sums. Most computer algebra systems can perform these computations quite easily. We’ll use Mathematica in our course to compute definite integrals. For example, to compute <span class="math inline">\(\displaystyle\int_1^5 (7-x) dx\)</span> in Mathematica, we type the following code.</p>
-<div class="cell">
-<details open="" class="code-fold">
-<summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb83"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb83-1"><a href="#cb83-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="dv">7</span><span class="sc">-</span><span class="fu">x</span><span class="op">,{</span><span class="fu">x</span><span class="op">,</span><span class="dv">1</span><span class="op">,</span><span class="dv">5</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb83"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb83-1"><a href="#cb83-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="dv">7</span><span class="sc">-</span><span class="fu">x</span><span class="op">,{</span><span class="fu">x</span><span class="op">,</span><span class="dv">1</span><span class="op">,</span><span class="dv">5</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <!---  We decided to NOT use WolframAlpha. We can revisit this decision later. 
 
 WolframAlpha is a web front end to Mathematica that tries to correctly guess what you mean when inputting code. Any of the following, when entered into WolframAlpha, provide the same result. 
@@ -2538,12 +2533,7 @@ What kind of examples.
 4. Exponential with a variable parameter. Perfect for focusing on the variable of integration.  That should be sufficient reading. 
 --->
 <p>Let’s now look at several examples. For the definite integral <span class="math inline">\(\displaystyle\int_0^4 x^2 dx\)</span>, the integrand is <span class="math inline">\(f(x)=x^2\)</span>, the variable of integration is <span class="math inline">\(x\)</span>, the lower bound is <span class="math inline">\(a=0\)</span>, and the upper bound is <span class="math inline">\(b=4\)</span>. The corresponding Mathematica code is</p>
-<div class="cell">
-<details open="" class="code-fold">
-<summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb84"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">x</span><span class="sc">^</span><span class="dv">2</span><span class="op">,{</span><span class="fu">x</span><span class="op">,</span><span class="dv">0</span><span class="op">,</span><span class="dv">4</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb84"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">x</span><span class="sc">^</span><span class="dv">2</span><span class="op">,{</span><span class="fu">x</span><span class="op">,</span><span class="dv">0</span><span class="op">,</span><span class="dv">4</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Typing this into Mathematica yields <span class="math inline">\(\displaystyle\int_0^4 f(x) dx = \frac{64}{3}.\)</span> Note that is this the area of the parabolic target shown below.</p>
 <div class="cell">
 <details open="" class="code-fold">
@@ -2554,7 +2544,7 @@ What kind of examples.
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="probability_files/figure-html/unnamed-chunk-43-1.png" class="img-fluid figure-img" width="1152"></p>
+<p><img src="probability_files/figure-html/unnamed-chunk-41-1.png" class="img-fluid figure-img" width="1152"></p>
 </figure>
 </div>
 </div>
@@ -2573,25 +2563,15 @@ What kind of examples.
 <p>Consider now the function <span class="math display">\[f(x) = \begin{cases}3x &amp; 0\leq x \leq 2\\ 0 &amp;\text{otherwise}\end{cases}.\]</span> This function is defined for all real numbers, but is only nonzero for <span class="math inline">\(0\leq x \leq 2\)</span>. To compute <span class="math inline">\(\displaystyle\int_{0}^{5} f(x) dx\)</span>, we note that <span class="math inline">\(f(x) = 0\)</span> for <span class="math inline">\(2\leq x\leq 5\)</span>, and as such <span class="math display">\[\displaystyle\int_{0}^{5} f(x) dx = \displaystyle\int_{0}^{2} f(x) dx = \displaystyle\int_{0}^{2} 3x dx = 6.\]</span> The last step of the computation we performed in Mathematica. In a similar fashion, with infinite limits we obtain the same result <span class="math display">\[\displaystyle\int_{-\infty}^{\infty} f(x) dx = \displaystyle\int_{0}^{2} f(x) dx = \displaystyle\int_{0}^{2} 3x dx = 6.\]</span></p>
 <p>Consider now the function <span class="math display">\[f(x;\lambda) = \lambda e^{-\lambda x} =
 \begin{cases}\lambda e^{-\lambda x} &amp; x\geq 0\\ 0 &amp; x&lt;0\end{cases},\]</span> Where <span class="math inline">\(\lambda\)</span> is assumed to be some positive real number. We compute <span class="math display">\[\displaystyle\int_{-\infty}^{\infty} f(x) dx = \displaystyle\int_{0}^{\infty} f(x) dx = \displaystyle\int_{0}^{\infty} \lambda e^{-\lambda x} dx = 1,\]</span> where the last step is obtained in Mathematica using the code below.</p>
-<div class="cell">
-<details open="" class="code-fold">
-<summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb86"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb86-1"><a href="#cb86-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Assuming</span><span class="op">[</span><span class="sc">\</span><span class="op">[</span>Lambda<span class="op">]</span> &gt; <span class="dv">0</span><span class="op">,</span> <span class="fu">Integrate</span><span class="op">[</span><span class="sc">\</span><span class="op">[</span>Lambda<span class="op">]</span> <span class="fu">Exp</span><span class="op">[</span><span class="sc">-\</span><span class="op">[</span>Lambda<span class="op">]</span> <span class="fu">x</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb86"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb86-1"><a href="#cb86-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Assuming</span><span class="op">[</span><span class="sc">\</span><span class="op">[</span>Lambda<span class="op">]</span> &gt; <span class="dv">0</span><span class="op">,</span> <span class="fu">Integrate</span><span class="op">[</span><span class="sc">\</span><span class="op">[</span>Lambda<span class="op">]</span> <span class="fu">Exp</span><span class="op">[</span><span class="sc">-\</span><span class="op">[</span>Lambda<span class="op">]</span> <span class="fu">x</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Note two things above.</p>
 <ul>
 <li>We added the assumption that <span class="math inline">\(\lambda&gt;0\)</span>, using the “Assuming” command.</li>
 <li>To get <span class="math inline">\(\lambda\)</span> to appear as a symbol in Mathematica, we use <code>\[Lambda]</code>. This is merely a typesetting issue, and not crucial to computations.</li>
 </ul>
 <p>Try running the following lines of code in Mathematica to see what happens if we leave either of the above off.</p>
-<div class="cell">
-<details open="" class="code-fold">
-<summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb87"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb87-1"><a href="#cb87-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="sc">\</span><span class="op">[</span>Lambda<span class="op">]</span> <span class="fu">Exp</span><span class="op">[</span><span class="sc">-\</span><span class="op">[</span>Lambda<span class="op">]</span> <span class="fu">x</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb87"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb87-1"><a href="#cb87-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="sc">\</span><span class="op">[</span>Lambda<span class="op">]</span> <span class="fu">Exp</span><span class="op">[</span><span class="sc">-\</span><span class="op">[</span>Lambda<span class="op">]</span> <span class="fu">x</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]</span></span>
 <span id="cb87-2"><a href="#cb87-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Assuming</span><span class="op">[</span>lambda &gt; <span class="dv">0</span><span class="op">,</span> <span class="fu">Integrate</span><span class="op">[</span>lambda <span class="fu">Exp</span><span class="op">[</span><span class="sc">-</span>lambda <span class="fu">x</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="fu">Infinity</span><span class="op">}]]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-</div>
 <!---
 I can probably insert a few geometric problems... Maybe. 
 --->
@@ -2603,12 +2583,7 @@ I can probably insert a few geometric problems... Maybe.
 <li>Note that <span class="math inline">\((x-4)^2+y^2 = 9\)</span> is the same circle as above, but moved right 3 units. Solving for <span class="math inline">\(y\)</span> gives the top half of this circle as <span class="math inline">\(y = \sqrt{9-(x-4)^2}\)</span>. Note that the left end of the circle is at <span class="math inline">\(x=1\)</span>, and the right end is at <span class="math inline">\(x=7\)</span>, which means the area of half the circle is given by <span class="math inline">\(\displaystyle\int_{1}^7\sqrt{9-(x-4)^2}dx = \frac{9\pi}{2}.\)</span></li>
 </ul>
 <p>Use the code below to check the last computation with Mathematica.</p>
-<div class="cell">
-<details open="" class="code-fold">
-<summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb88"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb88-1"><a href="#cb88-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">Sqrt</span><span class="op">[</span><span class="dv">9</span> <span class="sc">-</span> (<span class="fu">x</span> <span class="sc">-</span> <span class="dv">4</span>)<span class="sc">^</span><span class="dv">2</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">1</span><span class="op">,</span> <span class="dv">7</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb88"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb88-1"><a href="#cb88-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">Sqrt</span><span class="op">[</span><span class="dv">9</span> <span class="sc">-</span> (<span class="fu">x</span> <span class="sc">-</span> <span class="dv">4</span>)<span class="sc">^</span><span class="dv">2</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">1</span><span class="op">,</span> <span class="dv">7</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <section id="exercises-15" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="exercises-15">Exercises</h3>
 <!---
