@@ -46,7 +46,7 @@ y <- f1(x,4,0.1)
 plot(x,y,type='l')
 ```
 
-1.  Use the following code to simulate a sample of 25000 random measurements from the Normal probability model with the parameters $\mu = 4$ and $\sigma = 0.1$ and plot the density histogram of this sample. This code uses the set.seed() command in R to set the seed so our simulated sample is reproducible (we will all have the exact same random sample of 25000 measurements. We will use the seed 123.
+2.  Use the following code to simulate a sample of 25000 random measurements from the Normal probability model with the parameters $\mu = 4$ and $\sigma = 0.1$ and plot the density histogram of this sample. This code uses the set.seed() command in R to set the seed so our simulated sample is reproducible (we will all have the exact same random sample of 25000 measurements. We will use the seed 123.
 
 ```r
 set.seed(123)
@@ -55,14 +55,14 @@ tmp <- rnorm(25000, mean=4, sd=0.1)
 hist(tmp,probability = TRUE)
 ```
 
-1.  Compare your plot of f1 and the density histogram of our sample. Use the following code to plot the sample and f1 together.
+3.  Compare your plot of f1 and the density histogram of our sample. Use the following code to plot the sample and f1 together.
 
 ```r
 hist(tmp,probability = TRUE)
 lines(x,y,col=5)
 ```
 
-1.  Use the following code to calculate the probability that a measurement in our sample will be less than 3.8.
+4.  Use the following code to calculate the probability that a measurement in our sample will be less than 3.8.
 
 ```r
 #Count the number of measurements in our sample less than 3.8.
@@ -73,9 +73,9 @@ p <- x/length(tmp)
 p
 ```
 
-1.  Adjust the code above to calculate the probability that a measurement in our sample will be more than 4.7.
+5.  Adjust the code above to calculate the probability that a measurement in our sample will be more than 4.7.
 
-1.  Adjust the code again to calculate another probability of your choice using our sample.
+6.  Adjust the code again to calculate another probability of your choice using our sample.
 
 <a id="PP"></a>
 

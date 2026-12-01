@@ -110,7 +110,7 @@ Find the derivatives described below.
 
 </details>
 
-1.  Let $g(x,y) = x^2+5xy-y^3$.
+2.  Let $g(x,y) = x^2+5xy-y^3$.
     - Find the derivative of $g$ with respect to $x$ assuming $y$ is constant.
     - Find the derivative of $g$ with respect to $y$ assuming $x$ is constant.
 
@@ -122,7 +122,7 @@ Find the derivatives described below.
 
 </details>
 
-1.  Let $g(x,y) = x^3y^3 - 5y + 1$.
+3.  Let $g(x,y) = x^3y^3 - 5y + 1$.
     - Find the derivative of $g$ with respect to $x$ assuming $y$ is constant.
     - Find the derivative of $g$ with respect to $y$ assuming $x$ is constant.
 
@@ -134,7 +134,7 @@ Find the derivatives described below.
 
 </details>
 
-1.  Given $h(x,y;a) = (x^2 e^y - a\ln(x) - 10)^5$.
+4.  Given $h(x,y;a) = (x^2 e^y - a\ln(x) - 10)^5$.
     - Find the derivative of $h$ with respect to $x$ assuming $y$ and $a$ are constant.
     - Find the derivative of $h$ with respect to $y$ assuming $x$ and $a$ are constant.
     - Find the derivative of $h$ with respect to $a$ assuming $x$ and $y$ are constant.

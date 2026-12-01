@@ -95,7 +95,7 @@ Take turns writing your **solutions** on the chalk board and discussing any ques
 
 </details>
 
-1.  Given $h(x,y;a) = (x^2 e^y - a\ln(x) - 10)^5$.
+2.  Given $h(x,y;a) = (x^2 e^y - a\ln(x) - 10)^5$.
     - Find the derivative of $h$ with respect to $x$ assuming $y$ and $a$ are constant.
     - Find the derivative of $h$ with respect to $y$ assuming $x$ and $a$ are constant.
     - Find the derivative of $h$ with respect to $a$ assuming $x$ and $y$ are constant.

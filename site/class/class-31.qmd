@@ -233,29 +233,29 @@ y <- data$y
 
 </details>
 
-1.  Plot your data. You can use the following code, or make your own.
+2.  Plot your data. You can use the following code, or make your own.
 
 ```r
 par(mfrow=c(1,1),mar=c(2,2,0.5,0.5))
 plot(x,y,pch=16)
 ```
 
-1.  Select one of the following models to fit to your data, and write down this model on your chalkboard.
+3.  Select one of the following models to fit to your data, and write down this model on your chalkboard.
     - $f_1(x; m) = mx$
     - $f_2(x; b, m) = b + mx$
     - $f_3(x; a) = ae^{-x}$
     - $f_4(x; a) = ae^{x}$
     - $f_5(x; a) = a\ln(x)$
 
-1.  Fit the model you selected to the data you selected by minimizing the sum of the squared errors, so $$S(\text{parameters of $f$};\mathbf{x},\mathbf{y}) = \sum_{i=1}^{n}(y_i - f(x_i))^2$$
+4.  Fit the model you selected to the data you selected by minimizing the sum of the squared errors, so $$S(\text{parameters of $f$};\mathbf{x},\mathbf{y}) = \sum_{i=1}^{n}(y_i - f(x_i))^2$$
     - This is an optimization problem. Follow the optimization steps. Show your work on your chalkboard, and discuss any questions as you complete each step. 
     - Did you verify that you found a local minimum?
     - Note that $f_2$ is the only model with two parameters, which means it will be the only model that requires working with partial derivatives. 
 
-1.  Write down your fitted model, using the parameters you obtained via optimization.
+5.  Write down your fitted model, using the parameters you obtained via optimization.
 
-1.  Plot your fitted model along with the data.
+6.  Plot your fitted model along with the data.
 
-1.  Select another model and corresponding data set and **repeat**.
+7.  Select another model and corresponding data set and **repeat**.
 
 ## Discussion

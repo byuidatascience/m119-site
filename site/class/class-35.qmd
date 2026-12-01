@@ -71,65 +71,59 @@ We're learning new vocabulary in this unit.  What we need is some repeated pract
 
 2. Let $X$ represent the random variable obtained by recording the $x$-coordinate of a dart that is randomly thrown at a target that lies under the function $\ds g(x) = \begin{cases}4&0\leq x \leq 2\\1&2 < x\leq 5 \\ 0 &\text{otherwise} \end{cases}$. 
 <ol type="a">
-  <li>Draw the function. </li>
+  <li>Draw the function.</li>
+  <li>Find the area under $g$.</li>
+  <li>Give the normalized target function by finding the constant $k$ so that the area under $f(x) = kg(x)$ is 1.</li>
+  <li>Compute $P(X\leq 3)$.</li>
+  <li>Calculate the expected value of $X$, so compute $E[X]$.</li>
+  <li>Give a formula for $F(x)$, the cumulative distribution function.</li>
+  <li>Compute $F'(x)$.</li>
 </ol>
-
-3. Find the area under $g$.
-
-4. Give the normalized target function by finding the constant $k$ so that the area under $f(x) = kg(x)$ is 1. 
-5. Compute $P(X\leq 3)$. 
-
-6. Calculate the expected value of $X$, so compute $E[X]$. 
-7. Give a formula for $F(x)$, the cumulative distribution function.  
-
-8. Compute $F'(x)$. 
 
 <details>
 <summary>Solutions</summary>
 
 1. Every $x$-coordinate across a rectangular target is equally likely, so the expected value is the midpoint. For a rectangle from $x=a$ to $x=b$, $E[X] = \frac{a+b}{2}$, the $x$-coordinate of the rectangle's center.
 
-2. 
-<ol type="a">
-  <li>Here is one way to draw it in R. </li>
-</ol>
+2.
+   a. Here is one way to draw it in R.
 
-```r
-g <- function(x){ifelse(x >= 0 & x <= 2, 4, ifelse(x > 2 & x <= 5, 1, 0))}
-x <- seq(-1, 6, 0.001)
-plot(x, g(x), type = "l", ylab = "g(x)")
-```
+      ```r
+      g <- function(x){ifelse(x >= 0 & x <= 2, 4, ifelse(x > 2 & x <= 5, 1, 0))}
+      x <- seq(-1, 6, 0.001)
+      plot(x, g(x), type = "l", ylab = "g(x)")
+      ```
 
-3. The area is $A = 11$. 
+   b. The area is $A = 11$.
 
-4. The value $k$ is always $k =\frac{1}{A}$, which gives $k = \frac{1}{11}$ and so $$\ds f(x) = \begin{cases}\frac{4}{11}&0\leq x\leq 2\\\frac{1}{11}&2 < x\leq 5 \\ 0 &\text{otherwise} \end{cases}$$ 
+   c. The value $k$ is always $k =\frac{1}{A}$, which gives $k = \frac{1}{11}$ and so $$\ds f(x) = \begin{cases}\frac{4}{11}&0\leq x\leq 2\\\frac{1}{11}&2 < x\leq 5 \\ 0 &\text{otherwise} \end{cases}$$
 
-5. There are two ways to finish this.  One is to use the original graph and from it we obtain $P(X\leq 3) = \frac{8+1}{11} = \frac{9}{11}$ where the numerator is the area to the left of 3.  The second option is to use the graph of $f$, and then compute areas using it.  Using the formula for $f$, the area to the left of 3 is $(2)\frac{4}{11} + (1)\frac{1}{11}=\frac{9}{11}$.
+   d. There are two ways to finish this.  One is to use the original graph and from it we obtain $P(X\leq 3) = \frac{8+1}{11} = \frac{9}{11}$ where the numerator is the area to the left of 3.  The second option is to use the graph of $f$, and then compute areas using it.  Using the formula for $f$, the area to the left of 3 is $(2)\frac{4}{11} + (1)\frac{1}{11}=\frac{9}{11}$.
 
-6. Calculate the expected value of $X$. We have lots of options, either using $g$ with the formula $\frac{\sum x_i A_i}{\sum A_i}$, or use $f$ with the formula $\sum x_i A_i$. The normalized function $f$ removes the need to divide by the total area.   
+   e. Calculate the expected value of $X$. We have lots of options, either using $g$ with the formula $\frac{\sum x_i A_i}{\sum A_i}$, or use $f$ with the formula $\sum x_i A_i$. The normalized function $f$ removes the need to divide by the total area.
 
-    Regardless of which option we choose, we must decide how many rectangles to use and then find the area and centroid of each. 
+      Regardless of which option we choose, we must decide how many rectangles to use and then find the area and centroid of each. 
 
-    - We can use $f$ with two rectangles. The left rectangle has area $A_1 = 8/11$ and centroid at $x_1=1$. The right rectangle has area $A_2=3/11$ and centroid $x_2 = 3.5$.  We then compute $$E[X] = (1)\frac{8}{11} + (3.5)\frac{3}{11} = \frac{18.5}{11} = \frac{37}{22} \approx 1.682$$
-    - We can use $g$ with 5 rectangles. Using equal sized rectangles makes this quick. The areas are A = c(4,4,1,1,1) centered at x = c(0.5,1.5,2.5,3.5,4.5). In R we can type sum(x*A) to rapidly compute the numerator and sum(A) to compute the denominator. $\frac{\sum x_i A_i}{\sum A_i}$
+      - We can use $f$ with two rectangles. The left rectangle has area $A_1 = 8/11$ and centroid at $x_1=1$. The right rectangle has area $A_2=3/11$ and centroid $x_2 = 3.5$.  We then compute $$E[X] = (1)\frac{8}{11} + (3.5)\frac{3}{11} = \frac{18.5}{11} = \frac{37}{22} \approx 1.682$$
+      - We can use $g$ with 5 rectangles. Using equal sized rectangles makes this quick. The areas are A = c(4,4,1,1,1) centered at x = c(0.5,1.5,2.5,3.5,4.5). In R we can type sum(x*A) to rapidly compute the numerator and sum(A) to compute the denominator. $\frac{\sum x_i A_i}{\sum A_i}$
 
-    Either way, $E[X] = \frac{37}{22} \approx 1.682$.
+      Either way, $E[X] = \frac{37}{22} \approx 1.682$.
 
-    ```r
-    A <- c(4,4,1,1,1)
-    x <- c(0.5,1.5,2.5,3.5,4.5)
-    sum(x*A)/sum(A)
-    # 1.681818
-    ```
+      ```r
+      A <- c(4,4,1,1,1)
+      x <- c(0.5,1.5,2.5,3.5,4.5)
+      sum(x*A)/sum(A)
+      # 1.681818
+      ```
 
-7. To give a formula for $F(x)$, we need to compute $P(X\leq x)$. We can do this by calculating ratios of areas using either $f$ or $g$. Using $g$, note that the area of a rectangle from 0 to $x$ (for $0\leq x\leq 2$) is $A=4x$.  Dividing by the total area of 11 gives $P(X\leq x) = \frac{4x}{11}$ for $0\leq x\leq 2$.  For $2<x\leq 5$, we have a total area of $A = 8+(x-2)*1 = x+6$, which means $P(X\leq x) = \frac{x+6}{11}$ for $2< x\leq 5$.  This gives
+   f. To give a formula for $F(x)$, we need to compute $P(X\leq x)$. We can do this by calculating ratios of areas using either $f$ or $g$. Using $g$, note that the area of a rectangle from 0 to $x$ (for $0\leq x\leq 2$) is $A=4x$.  Dividing by the total area of 11 gives $P(X\leq x) = \frac{4x}{11}$ for $0\leq x\leq 2$.  For $2<x\leq 5$, we have a total area of $A = 8+(x-2)*1 = x+6$, which means $P(X\leq x) = \frac{x+6}{11}$ for $2< x\leq 5$.  This gives
 
-    $$F(x) = \begin{cases}\frac{4x}{11}&0\leq x\leq 2\\\frac{x+6}{11}&2\leq x\leq 5\\0&x<0\\1&x>5\end{cases}$$
+      $$F(x) = \begin{cases}\frac{4x}{11}&0\leq x\leq 2\\\frac{x+6}{11}&2\leq x\leq 5\\0&x<0\\1&x>5\end{cases}$$
 
-    Notice that plugging in 5 does gives us a probability of 1, as it should. 
+      Notice that plugging in 5 does gives us a probability of 1, as it should. 
 
-8. The derivative of $F$, where it is nonzero and defined, is $$\ds F'(x) = \begin{cases}\frac{4}{11}&0< x< 2\\\frac{1}{11}&2< x< 5 \end{cases}$$ 
-Notice again $F'(x) = f(x)$.
+   g. The derivative of $F$, where it is nonzero and defined, is $$\ds F'(x) = \begin{cases}\frac{4}{11}&0< x< 2\\\frac{1}{11}&2< x< 5 \end{cases}$$
+      Notice again $F'(x) = f(x)$.
 
 </details>
 
@@ -139,17 +133,13 @@ We'll continue practicing using our new vocabulary.
 2. Let $X$ represent the random variable obtained by recording the $x$-coordinate of a dart that is randomly thrown at a target that lies under the function $\ds g(x) = \begin{cases}2x&0\leq x\leq 5\\0 &\text{otherwise} \end{cases}$.  
 <ol type="a">
   <li>Draw the function. </li>
+  <li>Find the area under $g$.</li>
+  <li>Give the normalized target function by finding the constant $k$ so that the area under $f(x) = kg(x)$ is 1.</li>
+  <li>Compute $P(X\leq 3)$.</li>
+  <li>Calculate the expected value of $X$. Use this [Centroid Locations table](https://faculty.utrgv.edu/constantine.tarawneh/Fluid%20Mechanics/Centroid%20Locations.pdf).</li>
+  <li>Give a formula for $F(x)$, the cumulative distribution function.</li>
+  <li>Compute $F'(x)$.</li>
 </ol>
-
-1. Find the area under $g$.
-
-1. Give the normalized target function by finding the constant $k$ so that the area under $f(x) = kg(x)$ is 1. 
-1. Compute $P(X\leq 3)$. 
-
-1. Calculate the expected value of $X$. Use this [Centroid Locations table](https://faculty.utrgv.edu/constantine.tarawneh/Fluid%20Mechanics/Centroid%20Locations.pdf).
-1. Give a formula for $F(x)$, the cumulative distribution function. 
-
-1. Compute $F'(x)$. 
 
 <details>
 <summary>Solutions</summary>
@@ -161,17 +151,13 @@ Compare your work with your group. Put agreed upon solutions on the chalkboard s
 3. Let $X$ represent the random variable obtained by recording the $x$-coordinate of a dart that is randomly thrown at a target that lies under the function $\ds g(x) = \begin{cases}x^2&0\leq x\leq 5\\0 &\text{otherwise} \end{cases}$.  
 <ol type="a">
   <li>Draw the function. </li>
+  <li>Find the area under $g$. Use this [Centroid Locations table](https://faculty.utrgv.edu/constantine.tarawneh/Fluid%20Mechanics/Centroid%20Locations.pdf).</li>
+  <li>Give the normalized target function by finding the constant $k$ so that the area under $f(x) = kg(x)$ is 1.</li>
+  <li>Compute $P(X\leq 3)$.</li>
+  <li>Calculate the expected value of $X$.</li>
+  <li>Give a formula for $F(x)$, the cumulative distribution function.</li>
+  <li>Compute $F'(x)$.</li>
 </ol>
-
-1. Find the area under $g$. Use this [Centroid Locations table](https://faculty.utrgv.edu/constantine.tarawneh/Fluid%20Mechanics/Centroid%20Locations.pdf).
-
-1. Give the normalized target function by finding the constant $k$ so that the area under $f(x) = kg(x)$ is 1. 
-1. Compute $P(X\leq 3)$. 
-
-1. Calculate the expected value of $X$.   
-1. Give a formula for $F(x)$, the cumulative distribution function. 
-
-1. Compute $F'(x)$. 
 
 ### Activity - Calculating Expected Value using Rectangular Approximations
 We computed expected values in the warm up today by referring to a list of geometric facts. What do we do if the region  we're interested in examining is not a simple geometric object? One option is to approximate the expect value using multiple rectangles. You'll need to run the function below in R to complete the activity that follows. 
