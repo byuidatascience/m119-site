@@ -75,7 +75,7 @@ p
 
 5.  Adjust the code above to calculate the probability that a measurement in our sample will be more than 4.7.
 
-1.  Adjust the code again to calculate another probability of your choice using our sample.
+6.  Adjust the code again to calculate another probability of your choice using our sample.
 
 <a id="PP"></a>
 

@@ -196,7 +196,7 @@ Integrate[3x,x]
 
 2. Compute $\int x^2-4x dx$. Use Mathematica to check your answer.
 
-1. Compute $\int 5+\frac{1}{x^2} dx$. Use Mathematica to check your answer.
+3. Compute $\int 5+\frac{1}{x^2} dx$. Use Mathematica to check your answer.
 
 ### Activity - Accumulation Function
 1. Consider the function 

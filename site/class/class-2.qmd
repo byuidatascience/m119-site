@@ -281,14 +281,14 @@ Let $f(x) = x^2$. Complete each of the following exercises below.
 
 2.  Graph each of the functions from part 1. 
 
-1. The graph of $g$ is the same as the graph of $f$ but shifted _________________.
-1. The graph of $h$ is the same as the graph of $f$ but shifted _________________.
+3. The graph of $g$ is the same as the graph of $f$ but shifted _________________.
+4. The graph of $h$ is the same as the graph of $f$ but shifted _________________.
 
-1. (True or False) Given $a$ and $b$ are constants, is the statement $f(a+b) = f(a) + f(b)$ true or false.
+5. (True or False) Given $a$ and $b$ are constants, is the statement $f(a+b) = f(a) + f(b)$ true or false.
 
-1. Repeat parts 1-5 for $f_2(x) = \sqrt{x}$ 
+6. Repeat parts 1-5 for $f_2(x) = \sqrt{x}$ 
 
-1. Repeat parts A-E for $f_3(x) = \frac{1}{x}$.
+7. Repeat parts 1-5 for $f_3(x) = \frac{1}{x}$.
 
 ## Class Discussion
 ### Function Definitions

@@ -90,7 +90,7 @@ draw_target(f,0,4)
     - Explain why $f(x) = \begin{cases}-\frac{1}{4} &  0 \leq x \leq 4 \\ 0 & \text{otherwise}\end{cases}$ **is not** a PDF.
     - Explain why $f(x) = \begin{cases}\frac{3}{8}x^2 &  0 \leq x \leq 2 \\ 0 & \text{otherwise}\end{cases}$ **is** a PDF.
 
-1. 
+4. 
 Find the value $k$ so that each function is a PDF. Use a table of centroids and/or Mathematica to obtain the needed areas.
     - $f(x) = \begin{cases}2k &  0 \leq x \leq 6 \\0 & \text{otherwise}\end{cases}$
     - $f(x) = \begin{cases}3kx &  0 \leq x \leq 4 \\0 & \text{otherwise}\end{cases}$
