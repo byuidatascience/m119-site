@@ -740,18 +740,18 @@ Which kind of functions can we apply this process to? We'll restrict ourselves t
 
 1. Consider a target that lies under the function $g(x) = 4-x$ for $0\leq x\leq 4$, with corresponding random variable $X$ obtained by taking the $x$-coordinate of a randomly chosen point on the target. The code below uses 8 rectangles to approximate the area under $g$, as well as the expected value of $X$. Increase the number of rectangles to 20, and then 100.  Then use geometric arguments to find the exact values for the area and expected value. 
 
-    ```{r}
-    g <- function(x){4-x}
-    a <- 0
-    b <- 4
-    n <- 8
-    dx <- (b-a)/n
-    draw_rect_approx(g,a,b,n) 
-    xi <- seq(a+dx/2,b,dx)
-    Ai <- g(xi)*dx
-    c(total_area =sum(Ai),  
-      expected_value = sum(xi*Ai)/sum(Ai))
-    ```  
+   ```{r}
+   g <- function(x){4-x}
+   a <- 0
+   b <- 4
+   n <- 8
+   dx <- (b-a)/n
+   draw_rect_approx(g,a,b,n) 
+   xi <- seq(a+dx/2,b,dx)
+   Ai <- g(xi)*dx
+   c(total_area =sum(Ai),  
+     expected_value = sum(xi*Ai)/sum(Ai))
+   ```  
   
 1. Repeat the previous problem using the function $g(x) = 9-x^2$ for $0\leq x\leq 3$. 
 1. Repeat the previous problem using the function $g(x) = \sqrt{25-x^2}$ for $0\leq x\leq 5$. Note that the target is the region in the first quadrant that lies inside the circle $x^2+y^2 =25$ (so a quarter of the circle). This geometric fact will help you identify the exact values for the area and expected value from a list of known centroids.  
