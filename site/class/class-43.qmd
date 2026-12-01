@@ -194,7 +194,7 @@ If $F$ is an antiderivative of $f$, then $\int f(x) dx = F(x) + C$ where $C$ is 
 Integrate[3x,x]
 ```
 
-1. Compute $\int x^2-4x dx$. Use Mathematica to check your answer.
+2. Compute $\int x^2-4x dx$. Use Mathematica to check your answer.
 
 1. Compute $\int 5+\frac{1}{x^2} dx$. Use Mathematica to check your answer.
 
@@ -321,57 +321,45 @@ The function $A(x) = \int_{-\infty}^x f(t)dt$ is called an **accumulation functi
 1. Consider a random variable $X$ with probability density function $f(x) = \frac{1}{5}$ for $2\leq x\leq 7$.  
 <ol type="a">
   <li>Use a geometric argument to compute $P(3\leq X\leq 5)$. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it. </li>
+  <li>Use a geometric argument to state the CDF $F(x)$. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it.</li>
+  <li>Now that we have a formula for $F(x)$, use that formula to compute $F(3)$ and $F(5)$. Then use $F(3)$ and $F(5)$ to obtain $P(3\leq X\leq 5)$.</li>
 </ol>
-
-1. Use a geometric argument to state the CDF $F(x)$. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it. 
-
-1. Now that we have a formula for $F(x)$, use that formula to compute $F(3)$ and $F(5)$. Then use $F(3)$ and $F(5)$ to obtain $P(3\leq X\leq 5)$. 
 
 2. Consider a random variable $X$ with probability density function $f(x) = \frac{2x}{25}$ for $0\leq x\leq 5$.  
 <ol type="a">
   <li>Use a geometric argument to compute $P(1\leq X\leq 3)$. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it. </li>
+  <li>Use a geometric argument to state the CDF $F(x)$. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it.</li>
+  <li>Now that we have a formula for $F(x)$, use that formula to compute $F(1)$ and $F(3)$. Then use $F(1)$ and $F(3)$ to obtain $P(1\leq X\leq 3)$.</li>
 </ol>
-
-1. Use a geometric argument to state the CDF $F(x)$. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it. 
-
-1. Now that we have a formula for $F(x)$, use that formula to compute $F(1)$ and $F(3)$. Then use $F(1)$ and $F(3)$ to obtain $P(1\leq X\leq 3)$. 
 
 3. Consider a random variable $X$ with probability density function $g(x) = \frac{2x}{9}$ for $0\leq x\leq 3$. 
 <ol type="a">
   <li>State a function $G(x)$ whose derivative is $g(x)$. Then state another. Then state another.  How many such functions are there?</li>
+  <li>Compute $G(x)-G(0)$.</li>
+  <li>Use Mathematica to compute the cumulative distribution function $\int_0^x g(x)dx$.</li>
+  <li>Compute $P(1\leq X\leq 2)$ using the function $G(x)$.</li>
 </ol>
-
-1. Compute $G(x)-G(0)$. 
-
-1. Use Mathematica to compute the cumulative distribution function $\int_0^x g(x)dx$. 
-1. Compute $P(1\leq X\leq 2)$ using the function $G(x)$. 
 
 4. Consider a random variable $X$ with probability density function $g(x) = \frac{3x^2}{64}$ for $0\leq x\leq 4$. 
 <ol type="a">
   <li>State a function $G(x)$ whose derivative is $g(x)$. Then state another. Then state another.  How many such functions are there?</li>
+  <li>Compute $G(x)-G(0)$.</li>
+  <li>Use Mathematica to compute the cumulative distribution function $\int_0^x g(x)dx$.</li>
+  <li>Compute $P(1\leq X\leq 3)$ using the function $G(x)$.</li>
 </ol>
-
-1. Compute $G(x)-G(0)$. 
-
-1. Use Mathematica to compute the cumulative distribution function $\int_0^x g(x)dx$. 
-1. Compute $P(1\leq X\leq 3)$ using the function $G(x)$. 
 
 5. Consider a random variable $X$ with probability density function $g(x) = \frac{2x}{21}$ for $2\leq x\leq 5$. 
 <ol type="a">
   <li>State a function $G(x)$ whose derivative is $g(x)$. Then state another. Then state another.  How many such functions are there?</li>
+  <li>Compute $G(x)-G(2)$.</li>
+  <li>Use Mathematica to compute the cumulative distribution function $\int_2^x g(x)dx$.</li>
+  <li>Compute $P(3\leq X\leq 4)$ using the function $G(x)$.</li>
 </ol>
-
-1. Compute $G(x)-G(2)$.
-
-1. Use Mathematica to compute the cumulative distribution function $\int_2^x g(x)dx$. 
-1. Compute $P(3\leq X\leq 4)$ using the function $G(x)$. 
 
 6. Consider a random variable $X$ with probability density function $g(x) = \frac{x^2}{39}$ for $2\leq x\leq 5$.
 <ol type="a">
   <li>State a function $G(x)$ whose derivative is $g(x)$. Then state another. Then state another.  How many such functions are there?</li>
+  <li>Compute $G(x)-G(2)$.</li>
+  <li>Use Mathematica to compute the cumulative distribution function $\int_2^x g(x)dx$.</li>
+  <li>Compute $P(3\leq X\leq 4)$ using the function $G(x)$.</li>
 </ol>
-
-1. Compute $G(x)-G(2)$.
-
-1. Use Mathematica to compute the cumulative distribution function $\int_2^x g(x)dx$.
-1. Compute $P(3\leq X\leq 4)$ using the function $G(x)$.

@@ -233,14 +233,14 @@ y <- data$y
 
 </details>
 
-1.  Plot your data. You can use the following code, or make your own.
+2.  Plot your data. You can use the following code, or make your own.
 
 ```r
 par(mfrow=c(1,1),mar=c(2,2,0.5,0.5))
 plot(x,y,pch=16)
 ```
 
-1.  Select one of the following models to fit to your data, and write down this model on your chalkboard.
+3.  Select one of the following models to fit to your data, and write down this model on your chalkboard.
     - $f_1(x; m) = mx$
     - $f_2(x; b, m) = b + mx$
     - $f_3(x; a) = ae^{-x}$

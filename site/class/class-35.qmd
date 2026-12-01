@@ -139,17 +139,13 @@ We'll continue practicing using our new vocabulary.
 2. Let $X$ represent the random variable obtained by recording the $x$-coordinate of a dart that is randomly thrown at a target that lies under the function $\ds g(x) = \begin{cases}2x&0\leq x\leq 5\\0 &\text{otherwise} \end{cases}$.  
 <ol type="a">
   <li>Draw the function. </li>
+  <li>Find the area under $g$.</li>
+  <li>Give the normalized target function by finding the constant $k$ so that the area under $f(x) = kg(x)$ is 1.</li>
+  <li>Compute $P(X\leq 3)$.</li>
+  <li>Calculate the expected value of $X$. Use this [Centroid Locations table](https://faculty.utrgv.edu/constantine.tarawneh/Fluid%20Mechanics/Centroid%20Locations.pdf).</li>
+  <li>Give a formula for $F(x)$, the cumulative distribution function.</li>
+  <li>Compute $F'(x)$.</li>
 </ol>
-
-1. Find the area under $g$.
-
-1. Give the normalized target function by finding the constant $k$ so that the area under $f(x) = kg(x)$ is 1. 
-1. Compute $P(X\leq 3)$. 
-
-1. Calculate the expected value of $X$. Use this [Centroid Locations table](https://faculty.utrgv.edu/constantine.tarawneh/Fluid%20Mechanics/Centroid%20Locations.pdf).
-1. Give a formula for $F(x)$, the cumulative distribution function. 
-
-1. Compute $F'(x)$. 
 
 <details>
 <summary>Solutions</summary>
@@ -161,17 +157,13 @@ Compare your work with your group. Put agreed upon solutions on the chalkboard s
 3. Let $X$ represent the random variable obtained by recording the $x$-coordinate of a dart that is randomly thrown at a target that lies under the function $\ds g(x) = \begin{cases}x^2&0\leq x\leq 5\\0 &\text{otherwise} \end{cases}$.  
 <ol type="a">
   <li>Draw the function. </li>
+  <li>Find the area under $g$. Use this [Centroid Locations table](https://faculty.utrgv.edu/constantine.tarawneh/Fluid%20Mechanics/Centroid%20Locations.pdf).</li>
+  <li>Give the normalized target function by finding the constant $k$ so that the area under $f(x) = kg(x)$ is 1.</li>
+  <li>Compute $P(X\leq 3)$.</li>
+  <li>Calculate the expected value of $X$.</li>
+  <li>Give a formula for $F(x)$, the cumulative distribution function.</li>
+  <li>Compute $F'(x)$.</li>
 </ol>
-
-1. Find the area under $g$. Use this [Centroid Locations table](https://faculty.utrgv.edu/constantine.tarawneh/Fluid%20Mechanics/Centroid%20Locations.pdf).
-
-1. Give the normalized target function by finding the constant $k$ so that the area under $f(x) = kg(x)$ is 1. 
-1. Compute $P(X\leq 3)$. 
-
-1. Calculate the expected value of $X$.   
-1. Give a formula for $F(x)$, the cumulative distribution function. 
-
-1. Compute $F'(x)$. 
 
 ### Activity - Calculating Expected Value using Rectangular Approximations
 We computed expected values in the warm up today by referring to a list of geometric facts. What do we do if the region  we're interested in examining is not a simple geometric object? One option is to approximate the expect value using multiple rectangles. You'll need to run the function below in R to complete the activity that follows. 

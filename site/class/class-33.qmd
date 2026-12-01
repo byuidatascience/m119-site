@@ -417,7 +417,7 @@ sum(x*p)
 
 - What do you notice?
 
-1.  Compute $P(X=7)$, the probability that their will be 7 tropical storms in Florida in a year.
+2.  Compute $P(X=7)$, the probability that their will be 7 tropical storms in Florida in a year.
     - Compute $F(7)$, the probability that the number of tropical storms in Florida will be less than or equal to 7 in a year. 
     - What is the difference between $P(X=7)$ and $F(7)$?
     - Compute $P(X > 7)$
@@ -439,7 +439,7 @@ sum(p[9:21])
 sum(p[-(1:8)])
 ```
 
-1.  Compute the probability that there will be 10 or more tropical storms in Florida in a given year.
+3.  Compute the probability that there will be 10 or more tropical storms in Florida in a given year.
 
 ```r
 lambda <- 5.904762
@@ -450,4 +450,4 @@ p <- lambda^x *exp(-lambda)/factorial(x)
 1-sum(p[1:9])
 ```
 
-1.  Make up your own probability questions about how many tropical storms there might be, and answer them.
+4.  Make up your own probability questions about how many tropical storms there might be, and answer them.
