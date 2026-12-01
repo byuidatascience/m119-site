@@ -941,9 +941,24 @@ window.Quarto = {
 <summary>
 Prep Answers (seed=123 for #3 and #6)
 </summary>
-<p><strong>1.</strong> <span class="math inline">\(f(a) = 100 - \frac{1}{2}(3-4a)^2\)</span> - <span class="math inline">\(f'(a) = -\frac{1}{2} \cdot 2(3-4a) \cdot (-4) = 4(3-4a) = 12-16a\)</span> - Critical point: <span class="math inline">\(12-16a = 0\)</span> → <span class="math inline">\(a = 0.75\)</span> - <span class="math inline">\(f''(a) = -16\)</span> (always negative) → <strong>local maximum</strong> at <span class="math inline">\(a = 0.75\)</span></p>
-<p><strong>2.</strong> <span class="math inline">\(f'(a_1) = 172746.8 - 328767530a_1\)</span> - Critical point: <span class="math inline">\(172746.8 - 328767530a_1 = 0\)</span> → <span class="math inline">\(a_1 = \frac{172746.8}{328767530} \approx 0.0005253\)</span> - <span class="math inline">\(f''(a_1) = -328767530\)</span> (negative) → <strong>local maximum</strong> at <span class="math inline">\(a_1 \approx 0.0005253\)</span></p>
-<p><strong>3.</strong> For <span class="math inline">\(\ell_1\)</span> (Project 2 loglikelihood): - <span class="math inline">\(\frac{d\ell_1}{da_1} = 172746.8 - 328767530 a_1\)</span> (matches #2!) - <span class="math inline">\(\frac{d^2\ell_1}{da_1^2} = -328767530\)</span> - Critical point: <span class="math inline">\(a_1 \approx 0.0005253\)</span> → <strong>maximum</strong> - In R:</p>
+<p><strong>1.</strong> <span class="math inline">\(f(a) = 100 - \frac{1}{2}(3-4a)^2\)</span></p>
+<ul>
+<li><span class="math inline">\(f'(a) = -\frac{1}{2} \cdot 2(3-4a) \cdot (-4) = 4(3-4a) = 12-16a\)</span></li>
+<li>Critical point: <span class="math inline">\(12-16a = 0\)</span> → <span class="math inline">\(a = 0.75\)</span></li>
+<li><span class="math inline">\(f''(a) = -16\)</span> (always negative) → <strong>local maximum</strong> at <span class="math inline">\(a = 0.75\)</span></li>
+</ul>
+<p><strong>2.</strong> <span class="math inline">\(f'(a_1) = 172746.8 - 328767530a_1\)</span></p>
+<ul>
+<li>Critical point: <span class="math inline">\(172746.8 - 328767530a_1 = 0\)</span> → <span class="math inline">\(a_1 = \frac{172746.8}{328767530} \approx 0.0005253\)</span></li>
+<li><span class="math inline">\(f''(a_1) = -328767530\)</span> (negative) → <strong>local maximum</strong> at <span class="math inline">\(a_1 \approx 0.0005253\)</span></li>
+</ul>
+<p><strong>3.</strong> For <span class="math inline">\(\ell_1\)</span> (Project 2 loglikelihood):</p>
+<ul>
+<li><span class="math inline">\(\frac{d\ell_1}{da_1} = 172746.8 - 328767530 a_1\)</span> (matches #2!)</li>
+<li><span class="math inline">\(\frac{d^2\ell_1}{da_1^2} = -328767530\)</span></li>
+<li>Critical point: <span class="math inline">\(a_1 \approx 0.0005253\)</span> → <strong>maximum</strong></li>
+<li>In R:</li>
+</ul>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(data4led)</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>bulb <span class="ot">&lt;-</span> <span class="fu">led_bulb</span>(<span class="dv">1</span>,<span class="at">seed=</span><span class="dv">123</span>)</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>ti <span class="ot">&lt;-</span> bulb<span class="sc">$</span>hours</span>
@@ -1002,8 +1017,19 @@ Solution
 <summary>
 Answer
 </summary>
-<p>Using the second derivative test: - At a critical point where <span class="math inline">\(f'(x) = 0\)</span>: - If <span class="math inline">\(f''(x) &gt; 0\)</span> → concave up → <strong>local minimum</strong> - If <span class="math inline">\(f''(x) &lt; 0\)</span> → concave down → <strong>local maximum</strong></p>
-For this problem: - At <span class="math inline">\(x = 4.2\)</span>: <span class="math inline">\(f'(4.2) = 0\)</span> and <span class="math inline">\(f''(4.2) = 7.8 &gt; 0\)</span> → <strong>local minimum</strong> - At <span class="math inline">\(x = 6.3\)</span>: <span class="math inline">\(f'(6.3) = 0\)</span> and <span class="math inline">\(f''(6.3) = -1.9 &lt; 0\)</span> → <strong>local maximum</strong>
+<p>Using the second derivative test:</p>
+<ul>
+<li>At a critical point where <span class="math inline">\(f'(x) = 0\)</span>:
+<ul>
+<li>If <span class="math inline">\(f''(x) &gt; 0\)</span> → concave up → <strong>local minimum</strong></li>
+<li>If <span class="math inline">\(f''(x) &lt; 0\)</span> → concave down → <strong>local maximum</strong></li>
+</ul></li>
+</ul>
+<p>For this problem:</p>
+<ul>
+<li>At <span class="math inline">\(x = 4.2\)</span>: <span class="math inline">\(f'(4.2) = 0\)</span> and <span class="math inline">\(f''(4.2) = 7.8 &gt; 0\)</span> → <strong>local minimum</strong></li>
+<li>At <span class="math inline">\(x = 6.3\)</span>: <span class="math inline">\(f'(6.3) = 0\)</span> and <span class="math inline">\(f''(6.3) = -1.9 &lt; 0\)</span> → <strong>local maximum</strong></li>
+</ul>
 </details>
 <ol start="3" type="1">
 <li>Consider the function <span class="math inline">\(f(x) = xe^{-x}\)</span>. The function, its first derivative, and its second derivative, are given in the R code below.</li>

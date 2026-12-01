@@ -974,7 +974,11 @@ Solution
 <p>From the first equation: <span class="math inline">\(x+y = 4\)</span></p>
 <p>From the second equation: <span class="math inline">\((x-y)^2 = 36\)</span>, so <span class="math inline">\(x-y = \pm 6\)</span></p>
 <p>Since <span class="math inline">\(x&lt;y\)</span>, we need <span class="math inline">\(x-y = -6\)</span> (negative value)</p>
-<p>Solving the system <span class="math inline">\(x+y=4\)</span> and <span class="math inline">\(x-y=-6\)</span>: - Adding: <span class="math inline">\(2x = -2\)</span>, so <span class="math inline">\(x = -1\)</span> - Substituting: <span class="math inline">\(-1+y=4\)</span>, so <span class="math inline">\(y = 5\)</span></p>
+<p>Solving the system <span class="math inline">\(x+y=4\)</span> and <span class="math inline">\(x-y=-6\)</span>:</p>
+<ul>
+<li>Adding: <span class="math inline">\(2x = -2\)</span>, so <span class="math inline">\(x = -1\)</span></li>
+<li>Substituting: <span class="math inline">\(-1+y=4\)</span>, so <span class="math inline">\(y = 5\)</span></li>
+</ul>
 <p>Therefore <span class="math inline">\(x=-1\)</span> and <span class="math inline">\(y=5\)</span>.</p>
 <p>Using Mathematica to solve:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Solve</span><span class="op">[{</span>(<span class="dv">1</span><span class="sc">/</span><span class="dv">2</span>)<span class="sc">*</span>(<span class="fu">x</span> <span class="sc">+</span> <span class="fu">y</span>) <span class="ex">==</span> <span class="dv">2</span><span class="op">,</span> (<span class="dv">1</span><span class="sc">/</span><span class="dv">12</span>)<span class="sc">*</span>(<span class="fu">x</span> <span class="sc">-</span> <span class="fu">y</span>)<span class="sc">^</span><span class="dv">2</span> <span class="ex">==</span> <span class="dv">3</span><span class="op">,</span> <span class="fu">x</span> &lt; <span class="fu">y</span><span class="op">},</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="fu">y</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -989,7 +993,11 @@ Solution
 <p>From the first equation: <span class="math inline">\(a+b = 5.4\)</span></p>
 <p>From the second equation: <span class="math inline">\((a-b)^2 = 122.4\)</span>, so <span class="math inline">\(a-b = \pm\sqrt{122.4} \approx \pm 11.0635\)</span></p>
 <p>Since <span class="math inline">\(a&lt;b\)</span>, we need <span class="math inline">\(a-b = -\sqrt{122.4}\)</span> (negative value)</p>
-<p>Solving the system <span class="math inline">\(a+b=5.4\)</span> and <span class="math inline">\(a-b=-\sqrt{122.4}\)</span>: - Adding: <span class="math inline">\(2a = 5.4 - \sqrt{122.4}\)</span>, so <span class="math inline">\(a = 2.7 - \frac{\sqrt{122.4}}{2} \approx -2.8318\)</span> - Substituting: <span class="math inline">\(b = 5.4 - a = 2.7 + \frac{\sqrt{122.4}}{2} \approx 8.2318\)</span></p>
+<p>Solving the system <span class="math inline">\(a+b=5.4\)</span> and <span class="math inline">\(a-b=-\sqrt{122.4}\)</span>:</p>
+<ul>
+<li>Adding: <span class="math inline">\(2a = 5.4 - \sqrt{122.4}\)</span>, so <span class="math inline">\(a = 2.7 - \frac{\sqrt{122.4}}{2} \approx -2.8318\)</span></li>
+<li>Substituting: <span class="math inline">\(b = 5.4 - a = 2.7 + \frac{\sqrt{122.4}}{2} \approx 8.2318\)</span></li>
+</ul>
 <p>Using Mathematica to solve:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Solve</span><span class="op">[{</span>(<span class="dv">1</span><span class="sc">/</span><span class="dv">2</span>)<span class="sc">*</span>(<span class="fu">a</span> <span class="sc">+</span> <span class="fu">b</span>) <span class="ex">==</span> <span class="fl">2.7</span><span class="op">,</span> (<span class="dv">1</span><span class="sc">/</span><span class="dv">12</span>)<span class="sc">*</span>(<span class="fu">a</span> <span class="sc">-</span> <span class="fu">b</span>)<span class="sc">^</span><span class="dv">2</span> <span class="ex">==</span> <span class="fl">10.2</span><span class="op">,</span> <span class="fu">a</span> &lt; <span class="fu">b</span><span class="op">},</span> <span class="op">{</span><span class="fu">a</span><span class="op">,</span> <span class="fu">b</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Or with numerical output:</p>
@@ -1001,7 +1009,11 @@ Solution
 Hint
 </summary>
 <p>These are the expected value and variance formulas for a uniform distribution!</p>
-<p>For a uniform distribution on <span class="math inline">\([a,b]\)</span>: - Expected value: <span class="math inline">\(E[X] = \frac{a+b}{2}\)</span> - Variance: <span class="math inline">\(\text{Var}[X] = \frac{(b-a)^2}{12}\)</span></p>
+<p>For a uniform distribution on <span class="math inline">\([a,b]\)</span>:</p>
+<ul>
+<li>Expected value: <span class="math inline">\(E[X] = \frac{a+b}{2}\)</span></li>
+<li>Variance: <span class="math inline">\(\text{Var}[X] = \frac{(b-a)^2}{12}\)</span></li>
+</ul>
 </details>
 </section>
 <section id="activity---more-practice-with-finding-pdfs-expected-value-variance-and-cdf" class="level3">

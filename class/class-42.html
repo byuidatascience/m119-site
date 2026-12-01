@@ -903,7 +903,12 @@ window.Quarto = {
 Answers (with work shown)
 </summary>
 <p>Given <span class="math inline">\(f(x) = k(15-x)\)</span> for <span class="math inline">\(0 \leq x \leq 15\)</span>:</p>
-<p><strong>1. Find k:</strong> - Must satisfy <span class="math inline">\(\int_0^{15} k(15-x) dx = 1\)</span> - <span class="math inline">\(k\left[15x - \frac{x^2}{2}\right]_0^{15} = k\left(225 - 112.5\right) = 112.5k = 1\)</span> - <span class="math inline">\(k = \frac{1}{112.5} = \frac{2}{225}\)</span></p>
+<p><strong>1. Find k:</strong></p>
+<ul>
+<li>Must satisfy <span class="math inline">\(\int_0^{15} k(15-x) dx = 1\)</span></li>
+<li><span class="math inline">\(k\left[15x - \frac{x^2}{2}\right]_0^{15} = k\left(225 - 112.5\right) = 112.5k = 1\)</span></li>
+<li><span class="math inline">\(k = \frac{1}{112.5} = \frac{2}{225}\)</span></li>
+</ul>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Solve</span><span class="op">[</span><span class="fu">Integrate</span><span class="op">[</span><span class="fu">k</span><span class="sc">*</span>(<span class="dv">15</span> <span class="sc">-</span> <span class="fu">x</span>)<span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">15</span><span class="op">}]</span> <span class="ex">==</span> <span class="dv">1</span><span class="op">,</span> <span class="fu">k</span><span class="op">]</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co">(* k = 2/225 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>2. Expected value and variance:</strong></p>
@@ -913,7 +918,12 @@ Answers (with work shown)
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">x</span><span class="sc">^</span><span class="dv">2</span> <span class="sc">*</span> (<span class="dv">2</span><span class="sc">/</span><span class="dv">225</span>)<span class="sc">*</span>(<span class="dv">15</span><span class="sc">-</span><span class="fu">x</span>)<span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">15</span><span class="op">}]</span></span>
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">(* E[X²] = 75/2 = 37.5 *)</span></span>
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co">(* Var(X) = E[X²] - (E[X])² = 37.5 - 25 = 12.5 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>3. Probabilities:</strong> - <span class="math inline">\(P(X \leq 1) = \int_0^1 \frac{2}{225}(15-x) dx = \frac{2}{225}\left[15 - 0.5\right] = \frac{29}{225} \approx 0.1289\)</span> - <span class="math inline">\(P(X \leq 2) = \int_0^2 \frac{2}{225}(15-x) dx = \frac{56}{225} \approx 0.2489\)</span> - <span class="math inline">\(F(x) = \int_0^x \frac{2}{225}(15-t) dt = \frac{2}{225}\left[15x - \frac{x^2}{2}\right] = \frac{30x - x^2}{225}\)</span></p>
+<p><strong>3. Probabilities:</strong></p>
+<ul>
+<li><span class="math inline">\(P(X \leq 1) = \int_0^1 \frac{2}{225}(15-x) dx = \frac{2}{225}\left[15 - 0.5\right] = \frac{29}{225} \approx 0.1289\)</span></li>
+<li><span class="math inline">\(P(X \leq 2) = \int_0^2 \frac{2}{225}(15-x) dx = \frac{56}{225} \approx 0.2489\)</span></li>
+<li><span class="math inline">\(F(x) = \int_0^x \frac{2}{225}(15-t) dt = \frac{2}{225}\left[15x - \frac{x^2}{2}\right] = \frac{30x - x^2}{225}\)</span></li>
+</ul>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">f</span> <span class="ex">=</span> (<span class="dv">2</span><span class="sc">/</span><span class="dv">225</span>)<span class="sc">*</span>(<span class="dv">15</span> <span class="sc">-</span> <span class="fu">x</span>);</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="fu">f</span><span class="op">,</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="dv">1</span><span class="op">}]</span></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co">(* 29/225 ≈ 0.1289 *)</span></span>
@@ -921,11 +931,25 @@ Answers (with work shown)
 <span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="co">(* 56/225 ≈ 0.2489 *)</span></span>
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="fu">F</span> <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span><span class="fu">f</span> <span class="ot">/.</span> <span class="fu">x</span> <span class="ot">-&gt;</span> <span class="fu">t</span><span class="op">,</span> <span class="op">{</span><span class="fu">t</span><span class="op">,</span> <span class="dv">0</span><span class="op">,</span> <span class="fu">x</span><span class="op">}]</span></span>
 <span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="co">(* 2x/15 - x^2/225, the same as (30x - x^2)/225 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>4. 60th percentile:</strong> - Solve <span class="math inline">\(F(x) = 0.6\)</span>: <span class="math inline">\(\frac{30x - x^2}{225} = 0.6\)</span> - <span class="math inline">\(30x - x^2 = 135\)</span> → <span class="math inline">\(x^2 - 30x + 135 = 0\)</span> - <span class="math inline">\(x = \frac{30 \pm \sqrt{900-540}}{2} = \frac{30 \pm 18.97}{2}\)</span> - <span class="math inline">\(x \approx 5.51\)</span> or <span class="math inline">\(x \approx 24.49\)</span> (reject, outside domain) - <strong>60th percentile = 5.51</strong></p>
+<p><strong>4. 60th percentile:</strong></p>
+<ul>
+<li>Solve <span class="math inline">\(F(x) = 0.6\)</span>: <span class="math inline">\(\frac{30x - x^2}{225} = 0.6\)</span></li>
+<li><span class="math inline">\(30x - x^2 = 135\)</span> → <span class="math inline">\(x^2 - 30x + 135 = 0\)</span></li>
+<li><span class="math inline">\(x = \frac{30 \pm \sqrt{900-540}}{2} = \frac{30 \pm 18.97}{2}\)</span></li>
+<li><span class="math inline">\(x \approx 5.51\)</span> or <span class="math inline">\(x \approx 24.49\)</span> (reject, outside domain)</li>
+<li><strong>60th percentile = 5.51</strong></li>
+</ul>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co">(* Uses F from #3 *)</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">NSolve</span><span class="op">[</span><span class="fu">F</span> <span class="ex">==</span> <span class="fl">0.6</span> &amp;&amp; <span class="dv">0</span> &lt;<span class="ex">=</span> <span class="fu">x</span> &lt;<span class="ex">=</span> <span class="dv">15</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co">(* x ≈ 5.51 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>5. 95th percentile:</strong> - Solve <span class="math inline">\(F(x) = 0.95\)</span>: <span class="math inline">\(\frac{30x - x^2}{225} = 0.95\)</span> - <span class="math inline">\(30x - x^2 = 213.75\)</span> → <span class="math inline">\(x^2 - 30x + 213.75 = 0\)</span> - <span class="math inline">\(x = \frac{30 \pm \sqrt{900-855}}{2} = \frac{30 \pm 6.71}{2}\)</span> - <span class="math inline">\(x \approx 11.65\)</span> or <span class="math inline">\(x \approx 18.35\)</span> (reject, outside domain) - <strong>95th percentile ≈ 11.65</strong></p>
+<p><strong>5. 95th percentile:</strong></p>
+<ul>
+<li>Solve <span class="math inline">\(F(x) = 0.95\)</span>: <span class="math inline">\(\frac{30x - x^2}{225} = 0.95\)</span></li>
+<li><span class="math inline">\(30x - x^2 = 213.75\)</span> → <span class="math inline">\(x^2 - 30x + 213.75 = 0\)</span></li>
+<li><span class="math inline">\(x = \frac{30 \pm \sqrt{900-855}}{2} = \frac{30 \pm 6.71}{2}\)</span></li>
+<li><span class="math inline">\(x \approx 11.65\)</span> or <span class="math inline">\(x \approx 18.35\)</span> (reject, outside domain)</li>
+<li><strong>95th percentile ≈ 11.65</strong></li>
+</ul>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">NSolve</span><span class="op">[</span><span class="fu">F</span> <span class="ex">==</span> <span class="fl">0.95</span> &amp;&amp; <span class="dv">0</span> &lt;<span class="ex">=</span> <span class="fu">x</span> &lt;<span class="ex">=</span> <span class="dv">15</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co">(* x ≈ 11.65 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><strong>6. P(X &gt; 10):</strong> <span class="math inline">\(= 1 - F(10) = 1 - \frac{200}{225} = \frac{25}{225} \approx 0.111\)</span></p>
@@ -1044,7 +1068,11 @@ ACT Answers (μ=21, σ=5)
 <span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a><span class="co">(* 90th percentile *)</span></span>
 <span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a><span class="fu">NSolve</span><span class="op">[</span><span class="fu">Integrate</span><span class="op">[</span><span class="dv">1</span><span class="sc">/</span><span class="fu">Sqrt</span><span class="op">[</span><span class="dv">50</span><span class="sc">*</span><span class="fu">Pi</span><span class="op">]</span><span class="sc">*</span><span class="fu">Exp</span><span class="op">[</span><span class="sc">-</span>(<span class="dv">1</span><span class="sc">/</span><span class="dv">50</span>)<span class="sc">*</span>(<span class="fu">x</span><span class="dv">-21</span>)<span class="sc">^</span><span class="dv">2</span><span class="op">],</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="sc">-</span><span class="fu">Infinity</span><span class="op">,</span> xp<span class="op">}]</span> <span class="ex">==</span> <span class="fl">0.90</span><span class="op">,</span> xp<span class="op">,</span> <span class="bu">Reals</span><span class="op">]</span></span>
 <span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a><span class="co">(* Approximately 27.4 *)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><strong>Probabilities:</strong> - P(16 &lt; X &lt; 26): Integrate from 16 to 26 ≈ 0.6827 (68%) - P(11 &lt; X &lt; 23): Integrate from 11 to 23 ≈ 0.6327 (63%)</p>
+<p><strong>Probabilities:</strong></p>
+<ul>
+<li>P(16 &lt; X &lt; 26): Integrate from 16 to 26 ≈ 0.6827 (68%)</li>
+<li>P(11 &lt; X &lt; 23): Integrate from 11 to 23 ≈ 0.6327 (63%)</li>
+</ul>
 <strong>Common mistake</strong>: Confusing “score to percentile” vs “percentile to score” - check which direction you’re solving!
 </details>
 <p>The PDF is given by the following.</p>
