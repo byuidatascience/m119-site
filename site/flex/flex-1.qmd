@@ -34,7 +34,7 @@ Match the expanded log expressions in the left column with the condensed log exp
 
 We can use R to calculate approximations for each expression.
 
-```
+```r
 log(3,10) + log(2,10)
 log(6,10)
 
