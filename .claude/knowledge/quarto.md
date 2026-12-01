@@ -116,6 +116,56 @@ renumbered. The same bug class also affects Group Meeting / Discussion /
 Preparation sections across many class files — those weren't part of that
 sweep.
 
+`<details>` isn't the only breaker: **any column-0 block** between items — a
+code fence, a table, a `-` bullet list — ends the list the same way (class-36's
+five steps each separated by an R block all showed "1."). A second sweep on
+2026-12-01 (PR #72) fixed 11 more pages. A restart after an introductory
+paragraph that begins a new exercise set is fine; leave those.
+
+## Lettered sub-parts: all parts in one list, never `a.` then `1.`
+
+Converter artifact: part (a) came out as a raw HTML `<ol type="a">` with one
+`<li>`, and parts (b), (c), … stayed as a Markdown `1.` list after it, so
+students saw `1.` → `a.` → `1.` `2.` → `2.` → `a.` … Put **every** part in the
+same lettered list:
+
+```html
+2. Let $X$ represent …
+<ol type="a">
+  <li>Draw the function.</li>
+  <li>Find the area under $g$.</li>
+  <li>Compute $P(X\leq 3)$.</li>
+</ol>
+```
+
+- Inline Markdown works inside a one-line `<li>` (math, links, bold), and the
+  `<ol>` nests under the question, so the outer numbering continues.
+- **Block content does not:** a code fence or blank-line paragraph inside a raw
+  `<li>` empties the `<li>` and spills the content outside the list. For parts
+  that contain code or display math (typically answer keys), use a native
+  Pandoc lettered list indented to the parent item's text column:
+  ````markdown
+  2.
+     a. Here is one way to draw it in R.
+
+        ```r
+        plot(x, g(x), type = "l")
+        ```
+
+     b. The area is $A = 11$.
+  ````
+- Keep the answer key's lettering in step with the question's.
+- Audit: the artifact is a lettered list whose next non-blank line is `1.`
+  (prints nothing when clean; found all 17 converter-style cases before PR #72):
+  ```bash
+  awk '/^<ol type="[aA]">/{inl=1} inl && /^<\/ol>/{inl=0; chk=1; next}
+       chk && NF{ if ($0 ~ /^1\.[ \t]/) print FILENAME":"FNR": "$0; chk=0 }' site/class/*.qmd
+  ```
+  It can't catch the variant where the later parts were numbered explicitly
+  (class-35 Brain Gains had `a.` then `3.`–`8.`): a lettered list followed by
+  the next question's `3.` is normal, so that one needs a human eye.
+  Fixed in 18 places across classes 1, 35, 40, 43, 43b on 2026-12-01 (PR #72).
+
 ## Trailing-period sweeps in LaTeX: exclude `\left.` and `\right.`
 
 Stripping a trailing `.` from inside display math (`$$X.$$` → `$$X$$`) is a
