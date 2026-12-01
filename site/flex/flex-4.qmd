@@ -66,6 +66,7 @@ Calculate each of the following indefinite integrals using Mathematica. When you
 - $\int_{-2}^2 \frac{5}{\sqrt{x^2 + 25}} dx$
 
 <a id="Prep"></a>
+
 # Between Class Sessions <a id="tasklist"></a>
 ## Semester Reflection
 - Consider the following questions.
