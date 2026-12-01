@@ -73,6 +73,55 @@ Projects use **specifications grading**: your work earns "Complete" when it meet
 
 ---
 
+## Tips for This Course
+
+::: {.callout-tip}
+## Copy any formula as LaTeX
+**Right-click any formula** on this site and choose **Copy to Clipboard → TeX Commands**. You get the LaTeX source, ready to paste into a Quarto report between `$` signs. (**Show Math As → TeX Commands** shows it without copying, and **MathML Code** is there too.)
+:::
+
+**Turning a copied formula into R or Mathematica code.** LaTeX is a picture of the math, not code, so translate it before you run it. For example, $f(x) = 3x^2 e^{-x}$ copies as `f(x) = 3x^2 e^{-x}`:
+
+| LaTeX | R | Mathematica |
+|---|---|---|
+| `3x^2` | `3*x^2` (the `*` is required) | `3 x^2` or `3*x^2` |
+| `e^{-x}` | `exp(-x)` | `Exp[-x]` or `E^-x` |
+| `\ln(x)` | `log(x)` | `Log[x]` |
+| `\sqrt{x}` | `sqrt(x)` | `Sqrt[x]` |
+| `\pi` | `pi` | `Pi` |
+| `f(x) = ...` | `f <- function(x){ ... }` | `f[x_] := ...` |
+
+So the whole function becomes:
+
+```r
+f <- function(x){ 3*x^2*exp(-x) }
+f(2)
+# [1] 1.624023
+```
+
+```mathematica
+f[x_] := 3 x^2 Exp[-x]
+f[2.]
+(* 1.62402 *)
+```
+
+::: {.callout-warning}
+## Don't paste LaTeX straight into Mathematica
+`ToExpression["...", TeXForm]` can read simple LaTeX, but it treats `e` as an ordinary variable (not $e \approx 2.718$) and garbles `\frac{d}{dx}`. Translate by hand with the table above.
+:::
+
+**More tips:**
+
+- **Copy code, don't retype it.** Hover over any code block and click the clipboard icon in its top-right corner.
+- **Run a page's code blocks in order.** Later blocks often use a function or variable defined in an earlier one.
+- **Try first, then check.** Solutions are in the collapsed dropdowns. Work the problem before you open one.
+- **Plot before you solve.** A quick plot shows roughly where a zero, maximum, or area is, so you can choose an interval for `uniroot()` and tell whether an answer makes sense.
+- **Search the site.** The magnifying glass in the top bar searches every page; the [Topic Index](topics.qmd) lists which classes cover each concept.
+- **Stuck on an error message?** Look it up in the [Common Errors FAQ](common-errors.qmd) before you start changing code.
+- **Dark mode.** The toggle in the top bar switches the site between light and dark themes.
+
+---
+
 ## Course Calendar
 
 View the full [**Schedule**](schedule.qmd) to see daily topics, exam dates, and holidays.
