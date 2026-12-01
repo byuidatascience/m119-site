@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-0e17675272a535aa3c3bd6a0e2baa421.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-b348d5b559a602027a1f18095d1d555f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -475,8 +475,16 @@ window.Quarto = {
 <summary>
 Definition: Partial Derivative
 </summary>
-<p>Consider a function of several variables <span class="math inline">\(f(x,y)\)</span>. - The symbol <span class="math inline">\(\frac{\partial f}{\partial x}\)</span> is read “the partial derivative of <span class="math inline">\(f\)</span> with respect to <span class="math inline">\(x\)</span>” or “the partial of <span class="math inline">\(f\)</span> with respect to <span class="math inline">\(x\)</span>”. - The symbol <span class="math inline">\(\frac{\partial f}{\partial y}\)</span> is read “the partial derivative of <span class="math inline">\(f\)</span> with respect to <span class="math inline">\(y\)</span>” or “the partial of <span class="math inline">\(f\)</span> with respect to <span class="math inline">\(y\)</span>”. To calculate a partial derivative we treat all independent variables, except the one we are differentiating with respect to, as constants and use the derivative rules for a single variable function.</p>
-<p>Let’s look at an example that includes the chain rule. Consider the function <span class="math inline">\(S(x,y) = 3(\pi x + 4y)^3\)</span>. - The partial of <span class="math inline">\(S\)</span> with respect to <span class="math inline">\(x\)</span> is <span class="math inline">\(\frac{\partial S}{\partial x} = 3(3(\pi x + 4y)^{2})(\pi)\)</span>. - And the partial of <span class="math inline">\(S\)</span> with respect to <span class="math inline">\(y\)</span> is <span class="math inline">\(\frac{\partial S}{\partial y} = 3(3(\pi x + 4y)^{2})(4)\)</span>.</p>
+<p>Consider a function of several variables <span class="math inline">\(f(x,y)\)</span>.</p>
+<ul>
+<li>The symbol <span class="math inline">\(\frac{\partial f}{\partial x}\)</span> is read “the partial derivative of <span class="math inline">\(f\)</span> with respect to <span class="math inline">\(x\)</span>” or “the partial of <span class="math inline">\(f\)</span> with respect to <span class="math inline">\(x\)</span>”.</li>
+<li>The symbol <span class="math inline">\(\frac{\partial f}{\partial y}\)</span> is read “the partial derivative of <span class="math inline">\(f\)</span> with respect to <span class="math inline">\(y\)</span>” or “the partial of <span class="math inline">\(f\)</span> with respect to <span class="math inline">\(y\)</span>”. To calculate a partial derivative we treat all independent variables, except the one we are differentiating with respect to, as constants and use the derivative rules for a single variable function.</li>
+</ul>
+<p>Let’s look at an example that includes the chain rule. Consider the function <span class="math inline">\(S(x,y) = 3(\pi x + 4y)^3\)</span>.</p>
+<ul>
+<li>The partial of <span class="math inline">\(S\)</span> with respect to <span class="math inline">\(x\)</span> is <span class="math inline">\(\frac{\partial S}{\partial x} = 3(3(\pi x + 4y)^{2})(\pi)\)</span>.</li>
+<li>And the partial of <span class="math inline">\(S\)</span> with respect to <span class="math inline">\(y\)</span> is <span class="math inline">\(\frac{\partial S}{\partial y} = 3(3(\pi x + 4y)^{2})(4)\)</span>.</li>
+</ul>
 </details>
 
 
