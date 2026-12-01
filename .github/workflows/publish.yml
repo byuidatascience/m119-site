@@ -34,7 +34,7 @@ jobs:
         env:
           GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          install.packages(c('remotes', 'knitr', 'rmarkdown', 'tidyverse'))
+          install.packages(c('remotes', 'knitr', 'rmarkdown', 'tidyverse', 'pander', 'mosaicData'))
           remotes::install_github("byuidatascience/data4led")
           remotes::install_github("byuidatascience/data4soils")
         shell: Rscript {0}

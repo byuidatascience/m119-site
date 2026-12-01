@@ -1805,7 +1805,9 @@ airquality2 <- airquality %>%
 
 **Other case_when( ) Uses**
 
-```{}
+<!-- check-r: skip -->
+
+```r
 case_when(length > 25 & width > 9 ~ "Long and Wide",
           length < 25 & width > 9 ~ "Short and Wide",
           length > 25 & width < 9 ~ "Long and Thin",
@@ -1815,25 +1817,33 @@ case_when(length > 25 & width > 9 ~ "Long and Wide",
 
 **replace_na( ) Function**
 
-```{}
+<!-- check-r: skip -->
+
+```r
 replace_na(columnName, value)
 ```
 
 **as.numeric( ) Function**
 
-```{}
+<!-- check-r: skip -->
+
+```r
 as.numeric(columnName)
 ```
 
 **as.character( ) Function**
 
-```{}
+<!-- check-r: skip -->
+
+```r
 as.character(columnName)
 ```
 
 **as.factor( ) Function**
 
-```{}
+<!-- check-r: skip -->
+
+```r
 as.factor(columnName)
 ```
 
