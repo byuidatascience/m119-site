@@ -933,7 +933,7 @@ There are several names attached to pieces of a definite integral $\displaystyle
 
 Note that R is not designed to compute definite integrals exactly, rather we can approximate them quite well using Riemann sums. Most computer algebra systems can perform these computations quite easily. We'll use Mathematica in our course to compute definite integrals.  For example, to compute $\displaystyle\int_1^5 (7-x) dx$ in Mathematica, we type the following code.
 
-```{mathematica eval=FALSE}
+```mathematica
 Integrate[7-x,{x,1,5}]
 ```
 
@@ -959,7 +959,7 @@ What kind of examples.
 
 Let's now look at several examples. 
 For the definite integral $\displaystyle\int_0^4 x^2 dx$, the integrand is $f(x)=x^2$, the variable of integration is $x$, the lower bound is $a=0$, and the upper bound is $b=4$.  The corresponding Mathematica code is 
-```{mathematica eval=FALSE}
+```mathematica
 Integrate[x^2,{x,0,4}]
 ```
 Typing this into Mathematica yields $\displaystyle\int_0^4 f(x) dx = \frac{64}{3}.$ Note that is this the area of the parabolic target shown below. 
@@ -992,7 +992,7 @@ Where $\lambda$ is assumed to be some positive real number.
 We compute 
 $$\displaystyle\int_{-\infty}^{\infty} f(x) dx = \displaystyle\int_{0}^{\infty} f(x) dx = \displaystyle\int_{0}^{\infty} \lambda e^{-\lambda x} dx = 1,$$
 where the last step is obtained in Mathematica using the code below. 
-```{mathematica eval=FALSE}
+```mathematica
 Assuming[\[Lambda] > 0, Integrate[\[Lambda] Exp[-\[Lambda] x], {x, 0, Infinity}]]
 ```
 
@@ -1002,7 +1002,7 @@ Note two things above.
 * To get $\lambda$ to appear as a symbol in Mathematica, we use `\[Lambda]`. This is merely a typesetting issue, and not crucial to computations.
 
 Try running the following lines of code in Mathematica to see what happens if we leave either of the above off. 
-```{mathematica eval=FALSE}
+```mathematica
 Integrate[\[Lambda] Exp[-\[Lambda] x], {x, 0, Infinity}]
 Assuming[lambda > 0, Integrate[lambda Exp[-lambda x], {x, 0, Infinity}]]
 ```
@@ -1019,7 +1019,7 @@ To finish this section, remember that for a non-negative function $f(x)$ defined
 * Note that $(x-4)^2+y^2 = 9$ is the same circle as above, but moved right 3 units. Solving for $y$ gives the top half of this circle as $y = \sqrt{9-(x-4)^2}$. Note that the left end of the circle is at $x=1$, and the right end is at $x=7$, which means the area of half the circle is given by $\displaystyle\int_{1}^7\sqrt{9-(x-4)^2}dx = \frac{9\pi}{2}.$ 
 
 Use the code below to check the last computation with Mathematica. 
-```{mathematica eval=FALSE}
+```mathematica
 Integrate[Sqrt[9 - (x - 4)^2], {x, 1, 7}]
 ```
 
