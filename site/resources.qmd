@@ -51,6 +51,7 @@ uniroot(f, c(0, 5))$root
 ```
 
 **Common error**: *"f() values at end points not of opposite sign"*
+
 - Your interval [a,b] doesn't contain a zero
 - Plot the function first to find the right interval
 

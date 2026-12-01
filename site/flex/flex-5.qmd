@@ -30,10 +30,12 @@ Similarly, when we study a measurement with uncertainty, we gather observations 
 - Just because we assume a certain general model, does not actually mean that model is a good way to model the measurement or relationship we want to study.
 
 So you might ask, 
+
 - How do we decide what models to assume? (or How do we decide which model to use?)
 - How do we compare multiple fitted models?
 - How do we use information from multiple fitted models?
 - How do we use information from fitting the same models to multiple data sets measuring the same process?
+
 I am pleased you recognize there is much to learn about using models in data analysis. You will need to take additional classes and keep gathering information and tools to answer that question. Keep learning. Mathematics can help us answer many questions but you have to put in the time if you want to use the tools. One could make an argument that learning to read Mathematics is more important than learning a particular type of mathematics because if you can read you can learn. Don't be intimidated by the symbols remember that is where the information is in mathematics, take it slow and work through the meaning of the symbols.
 
 </details>

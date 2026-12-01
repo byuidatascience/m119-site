@@ -87,6 +87,7 @@ Note: An exponential function is not an algebraic function.
 <summary>Properties of Exponents</summary>
 
 If $a > 0$, $b >0$, and $m$ and $n$ are any real number, then 
+
 - $a^m \cdot a^n = a^{m+n}$
 - $\frac{a^m}{a^n} = a^{m-n}$
 - $(a^m)^n = a^{mn}$
@@ -143,6 +144,7 @@ Note: A logarithmic function is not an algebraic function.
 <summary>Properties of Logarithms</summary>
 
 If $a>0$, $b > 0$, $c > 0$, $b \neq 1$, and $n$ is any real number, then
+
 - $\log_b b^x = x$ and $b^{\log_b x} = x$ (inverse property)
     - Special Cases
       - $\log_b b = \log_b b^1 = 1$
@@ -157,10 +159,12 @@ $\huge{\text{Logs turn multiplication into addtion!}}$
 
 ## Group Meeting 
 General Instructions
+
 - Give each group member a several minutes to share.
 
 ### Activity - Logs with $\prod$ and $\sum$ notation
 Write in expanded form.
+
 - $\prod_{m=1}^2(mx + 1)$
 - $\prod_{m=1}^3(mx + 1)$
 - $\sum_{m=1}^3(mx + 1)$
@@ -169,6 +173,7 @@ Write in expanded form.
 - $\sum_{m=1}^3\ln(x_m + 1)$
 
 Rewrite the following expressions using log properties.
+
 - $\ln \left(\prod_{m=1}^2(mx + 1)\right)$
 - $\ln \left(\prod_{m=1}^7(mx + 1)\right)$
 - $\ln \left(\prod_{i=1}^5((y_i - 3)^2) \right)$
@@ -178,16 +183,19 @@ $\huge{\text{Logs turn multiplication into addtion!}}$
 
 ### Activity - Practice with Logarithms
 Use R to plot the functions $f(x) = 2^x$, $g(x) = e^x$, and $h(x) = 10^x$. Then answer the following questions.
+
 - What is the domain of an exponential function?
 - What is the range of an exponential function?
 - Give an example of a power function. What is the difference between a power function and an exponential function?
 
 Use R to plot the function $F(x) = \log_2(x)$, $G(x) = \ln(x)$, and $H(x) = \log(x)$. Then answer the following questions.
+
 - What is the domain of a logarithmic function?
 - What is the range of a logarithmic function?
 
 ### Activity - Solving Equations
 Solve the following equations for $x$. Write down the exact answer and decimal approximation (round to 4 decimal places).
+
 - $\ln(4x-2) = 5$ 
 - $\log(5x-30) = 1$
 - $9^x = 49$

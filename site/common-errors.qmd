@@ -423,6 +423,7 @@ f_second(0.0005253)
 ```
 
 **Memory trick**:
+
 - Positive 2nd derivative → smiley face ∪ → minimum
 - Negative 2nd derivative → frowny face ∩ → maximum
 

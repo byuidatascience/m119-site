@@ -94,6 +94,7 @@ Note: While there is a rigorous mathematical definition for what it means to be 
 </details>
 
 Consider the function $f(x) = (-13 + 2x)e^{-0.05x}$ and the interval $ [ 3, 50 ] $.  
+
 - What does the IVT say about this function over this interval?
 
 <details>

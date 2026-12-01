@@ -173,6 +173,7 @@ Selecting parameters to match data visually
 **Relevant Classes**: [5](class/class-5.html), [6](class/class-6.html), [8](class/class-8.html), [11](class/class-11.html), [12](class/class-12.html), [13](class/class-13.html)
 
 **Key Topics**:
+
 - Function modeling and evaluation
 - Solving equations with uniroot()
 - Visual parameter fitting
@@ -182,6 +183,7 @@ Selecting parameters to match data visually
 **Relevant Classes**: [14-15](class/class-14.html), [24-30](class/class-24.html)
 
 **Key Topics**:
+
 - Likelihood and loglikelihood
 - Derivatives (chain rule, product rule)
 - Partial derivatives
@@ -192,6 +194,7 @@ Selecting parameters to match data visually
 **Relevant Classes**: [34-45](class/class-34.html)
 
 **Key Topics**:
+
 - PDF and CDF
 - Expected value and variance
 - Percentiles
