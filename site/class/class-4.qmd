@@ -198,6 +198,7 @@ plot(x,f(x,0,-2), type = "l")
       - But you can copy Latex from our Wiki or Project Instructions.
 
 **Practice creating HTML with Quarto**
+
 - Given $h(x) = \sqrt{3-x}$, let's compute $h(-4)$ and $h(5)$ inside an R coding chunk.
 - Now let's write a cohesive analysis to explain what we're doing.
 - We'll then render our Quarto document.
@@ -300,10 +301,11 @@ x^2 - 6 & \quad x < 0 \\ \\
 \end{cases}$$
 
 Find the following values.
-    - $g(7)$
-    - $g(-7)$
-    - $g(-33)$
-    - $g(0)$
+
+- $g(7)$
+- $g(-7)$
+- $g(-33)$
+- $g(0)$
 
 <details>
 <summary>Answers</summary>
