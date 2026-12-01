@@ -132,14 +132,16 @@ Evaluate each indefinite integral (the complete "list" of antiderivatives or the
 
 We can use the following command in Mathematica to calculate an indefinite integral.
 
-```
+<!-- check-mathematica: skip -->
+
+```mathematica
 Integrate[(enter the integrand here), (enter the variable of integration here)]
 ```
 
 Use Mathematica to check your answer to the exercises above for example:
 - $\int (7-x)^2 dx$
 
-```
+```mathematica
 Integrate[(7-x)^2, x]
 ```
 
