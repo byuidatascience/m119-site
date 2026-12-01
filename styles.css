@@ -95,3 +95,63 @@ mjx-container[display="true"] {
 .quarto-sidebar-toggle {
   display: none !important;
 }
+
+/* R Commands page (projects/RCommands.qmd): hover-to-explain code lines.
+   Restored from the original R Markdown site's styles.css; these classes
+   are used only on that page. Without them every hint shows inline. */
+.hoverchunk {
+  border: 1px solid #cccccc;
+  background-color: #f8f8f8;
+  border-radius: 3px;
+  padding: 10px 8px 5px 8px;
+  font-family: Monospace, sans-serif;
+  margin-top: .5em;
+}
+
+.hoverchunk:hover {
+  background-color: #c8c8c8;
+}
+
+.tooltipr {
+  position: relative;
+  display: inline-block;
+}
+
+.tooltipr:hover {
+  background-color: #f8f8f8;
+  border-radius: 6px;
+}
+
+.tooltipr .tooltiprtext,
+.tooltipr .tooltipRtext {
+  display: none;
+  width: 200px;
+  background-color: gray;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+  position: absolute;
+  z-index: 1;
+  top: 100%;
+  left: 50%;
+}
+
+.tooltipr .tooltiprtext {
+  margin-left: -170px;
+}
+
+.tooltipr:hover .tooltiprtext,
+.tooltipr:hover .tooltipRtext {
+  display: block;
+}
+
+body.quarto-dark .hoverchunk {
+  background-color: #2b2b2b;
+  border-color: #444;
+}
+
+body.quarto-dark .hoverchunk:hover,
+body.quarto-dark .tooltipr:hover {
+  background-color: #3a3a3a;
+}
