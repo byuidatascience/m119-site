@@ -33,6 +33,7 @@ Note: A logarithmic function is not an algebraic function.
 <summary>Properties of Logarithms</summary>
 
 If $a>0$, $b > 0$, $c > 0$, $b \neq 1$, and $n$ is any real number, then
+
 - $\log_b b^x = x$ and $b^{\log_b x} = x$ (inverse property)
     - Special Cases
       - $\log_b b = 1$
