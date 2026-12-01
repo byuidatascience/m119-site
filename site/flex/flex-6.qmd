@@ -261,6 +261,7 @@ plot(x,f6(x,a,b),type='l')
 Take turns writing your **solutions** on the chalk board and discussing any questions. Show your work, step-by-step, listing the rules you use at each stage.
 
 Let's play with simulation in R some more.
+
 1. Select one of the following common probability models.
     - Poisson
     - Exponential

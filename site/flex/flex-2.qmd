@@ -81,6 +81,7 @@ Use your work on these exercises to inform your work on Project 1 Task 2 and Pro
 
 # Between Class Sessions
 <a id="PP"></a>
+
 ## Intermediate Value Theorem
 
 <details>
