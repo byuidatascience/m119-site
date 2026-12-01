@@ -74,6 +74,25 @@ headings (`<a id="…"></a>` immediately above `##` — converter.md gotcha #1).
   line: `2. Use the information about …`. Seen in class-22 chain-rule
   exercise (questions 2 and 3 had empty `2.` / `3.` markers).
 
+## Code chunks inside a list item: indent to the item's text column
+
+An executable chunk (```` ```{r} ````) nested in a list item must be indented
+to the column where the item's **text** starts: 3 spaces under `1. `, 2 under
+`- `. knitr wraps each chunk in `::: {.cell}` / `::: {.cell-output-display}`
+fences at the chunk's indentation, and Pandoc won't read a div fence indented
+past that column. At 4 spaces under `1. ` the fences render as **literal text**
+(`::: {.cell}` above the code, `::: {.cell-output-display} … :::` around the
+plot). The code and plot still show, so it's easy to miss.
+
+- Symptom in the render log: `WARNING (…/main.lua…) The following string was
+  found in the document: :::`, once per fence.
+- The `:::` only exists in knitr's output, not the `.qmd`. Grepping the source
+  finds nothing; look in `_freeze/<page>/execute-results/html.json` (the
+  `markdown` field) or the rendered HTML (`grep '<p>:::'`).
+- Verified with plain Pandoc: indent 4 → text, indent 3 (`1.`) / 2 (`-`) →
+  `<div class="cell">`. Fixed in `projects/probability.qmd` Exercise 1 on
+  2026-12-01 (PR #64).
+
 ## Numbered items separated by `<details>` blocks ("all 1." bug)
 
 Pandoc's auto-numbering with repeated `1.` works **only within a contiguous
@@ -213,6 +232,13 @@ Both syntaxes are valid Pandoc/Quarto, but only the simple syntax enables the co
 
 - **`site/_site/` is build output** — gitignored. CI re-renders from source and
   deploys to `gh-pages`; never commit or hand-edit `_site/`.
+- **A local render deletes committed figure images.** Rendering a project page
+  with R chunks (a full `quarto render`, or just `quarto render
+  projects/probability.qmd`) removes the tracked PNGs under
+  `site/projects/<page>_files/figure-html/`; a full render showed 88 as `D` in
+  `git status`. Restore them with `git checkout -- site/projects` before
+  committing, and stage only the files you meant to change (`git add <file>`,
+  never `git add -A` after a render).
 - A single-file `quarto render path/to/page.qmd` does **not** fully re-apply
   project-level `_quarto.yml` layout changes (e.g. sidebar `style`). Run a full
   `quarto render` after editing `_quarto.yml`.
