@@ -33,6 +33,7 @@ Note: An exponential function is not an algebraic function.
 <summary>Properties of Exponents</summary>
 
 If $a > 0$, $b >0$, and $m$ and $n$ are any real number, then 
+
 - $a^m \cdot a^n = a^{m+n}$
 - $\frac{a^m}{a^n} = a^{m-n}$
 - $(a^m)^n = a^{mn}$
