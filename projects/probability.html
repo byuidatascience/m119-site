@@ -86,9 +86,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-0e17675272a535aa3c3bd6a0e2baa421.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-b348d5b559a602027a1f18095d1d555f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1581,8 +1581,8 @@ Not sure if needed anymore.  Or this can be wrapped up into an exercise. Leave h
 <span id="cb32-4"><a href="#cb32-4" aria-hidden="true" tabindex="-1"></a>x[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code> [1] 1.9734549 2.7506083 0.4295176 2.1230720 3.5789138 4.7917119 4.9997895
- [8] 4.0993881 2.0560514 2.2577338</code></pre>
+<pre><code> [1] 0.26266145 4.57135912 0.01752437 4.15356586 2.81316169 4.90775228
+ [7] 1.00546483 2.80865685 2.29283042 0.89591254</code></pre>
 </div>
 <details open="" class="code-fold">
 <summary>Code</summary>
@@ -1590,7 +1590,7 @@ Not sure if needed anymore.  Or this can be wrapped up into an exercise. Leave h
 <span id="cb34-2"><a href="#cb34-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 2.471492</code></pre>
+<pre><code>[1] 2.577354</code></pre>
 </div>
 </div>
 <div class="cell">
@@ -1602,7 +1602,7 @@ Not sure if needed anymore.  Or this can be wrapped up into an exercise. Leave h
 <span id="cb36-4"><a href="#cb36-4" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 2.500018</code></pre>
+<pre><code>[1] 2.497311</code></pre>
 </div>
 </div>
 <p>We computed the mean <span class="math inline">\(x\)</span>-value in several samples. As the sample size increases, the mean approaches a limit, which we call the expected value of the random variable, and denote using <span class="math inline">\(\text{E}[X]\)</span> (or <span class="math inline">\(\mu\)</span>). The expected value gives us a way of discussing a theoretical mean when the possible outcomes is infinite.</p>
@@ -2130,7 +2130,7 @@ Not sure if needed anymore.  Or this can be wrapped up into an exercise. Leave h
 <h3 class="unnumbered anchored" data-anchor-id="exercises-12">Exercises</h3>
 <ol type="1">
 <li><p>Consider a target that lies under the function <span class="math inline">\(g(x) = 4-x\)</span> for <span class="math inline">\(0\leq x\leq 4\)</span>, with corresponding random variable <span class="math inline">\(X\)</span> obtained by taking the <span class="math inline">\(x\)</span>-coordinate of a randomly chosen point on the target. The code below uses 8 rectangles to approximate the area under <span class="math inline">\(g\)</span>, as well as the expected value of <span class="math inline">\(X\)</span>. Increase the number of rectangles to 20, and then 100. Then use geometric arguments to find the exact values for the area and expected value.</p>
-<p>::: {.cell}</p>
+<div class="cell">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb64"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb64-1"><a href="#cb64-1" aria-hidden="true" tabindex="-1"></a>g <span class="ot">&lt;-</span> <span class="cf">function</span>(x){<span class="dv">4</span><span class="sc">-</span>x}</span>
@@ -2140,7 +2140,13 @@ Not sure if needed anymore.  Or this can be wrapped up into an exercise. Leave h
 <span id="cb64-5"><a href="#cb64-5" aria-hidden="true" tabindex="-1"></a>dx <span class="ot">&lt;-</span> (b<span class="sc">-</span>a)<span class="sc">/</span>n</span>
 <span id="cb64-6"><a href="#cb64-6" aria-hidden="true" tabindex="-1"></a><span class="fu">draw_rect_approx</span>(g,a,b,n) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
-<p>::: {.cell-output-display} <img src="probability_files/figure-html/unnamed-chunk-32-1.png" class="img-fluid" width="1152"> :::</p>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="probability_files/figure-html/unnamed-chunk-32-1.png" class="img-fluid figure-img" width="1152"></p>
+</figure>
+</div>
+</div>
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb65"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb65-1"><a href="#cb65-1" aria-hidden="true" tabindex="-1"></a>xi <span class="ot">&lt;-</span> <span class="fu">seq</span>(a<span class="sc">+</span>dx<span class="sc">/</span><span class="dv">2</span>,b,dx)</span>
@@ -2148,10 +2154,11 @@ Not sure if needed anymore.  Or this can be wrapped up into an exercise. Leave h
 <span id="cb65-3"><a href="#cb65-3" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">total_area =</span><span class="fu">sum</span>(Ai),  </span>
 <span id="cb65-4"><a href="#cb65-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">expected_value =</span> <span class="fu">sum</span>(xi<span class="sc">*</span>Ai)<span class="sc">/</span><span class="fu">sum</span>(Ai))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
-<p>::: {.cell-output .cell-output-stdout}</p>
+<div class="cell-output cell-output-stdout">
 <pre><code>    total_area expected_value 
        8.00000        1.34375 </code></pre>
-<p>::: :::</p></li>
+</div>
+</div></li>
 <li><p>Repeat the previous problem using the function <span class="math inline">\(g(x) = 9-x^2\)</span> for <span class="math inline">\(0\leq x\leq 3\)</span>.</p></li>
 <li><p>Repeat the previous problem using the function <span class="math inline">\(g(x) = \sqrt{25-x^2}\)</span> for <span class="math inline">\(0\leq x\leq 5\)</span>. Note that the target is the region in the first quadrant that lies inside the circle <span class="math inline">\(x^2+y^2 =25\)</span> (so a quarter of the circle). This geometric fact will help you identify the exact values for the area and expected value from a list of known centroids.<br>
 </p></li>
