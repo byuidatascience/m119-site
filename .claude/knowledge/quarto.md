@@ -74,6 +74,34 @@ headings (`<a id="…"></a>` immediately above `##` — converter.md gotcha #1).
   line: `2. Use the information about …`. Seen in class-22 chain-rule
   exercise (questions 2 and 3 had empty `2.` / `3.` markers).
 
+### Bullet lists: keep them, just give them a blank line
+
+Bullet lists are fine wherever they fit the content (properties, options,
+steps with no order). The defect is only the missing blank line: a `- ` list
+right under its lead-in line (`If $a>0$ … then`, `**Probabilities:**`,
+`*Method 1*`) renders as one run-on paragraph, e.g. "…any real number, then
+- aᵐ·aⁿ = aᵐ⁺ⁿ - …". **Fix it by adding the blank line, never by turning the
+bullets into a numbered list or prose.**
+
+- If the bullets are indented 4 spaces under a column-0 sentence with no
+  parent list, also move them to column 0. A blank line alone turns them
+  into a code block.
+- A bold label that ends a block (`**Create and render …**`) right under a
+  bullet becomes part of that bullet. Give the label a blank line too.
+- Audit (lists, bullet or numbered, glued to the line above):
+  ````bash
+  awk 'FNR==1{f=0;c=0;p=""} /^[[:space:]]*```/{f=!f;p=$0;next} f{next}
+       /<!--/&&!/-->/{c=1} c{if(/-->/)c=0;p=$0;next}
+       ($0~/^([-*+]|[0-9]+\.)[[:space:]]/||$0~/^    [-*+][[:space:]]/) && p!="" &&
+       p!~/^([[:space:]]|#|\||<|:|[-*+][[:space:]]|[0-9]+\.[[:space:]]|-->)/ {print FILENAME":"FNR": "$0}
+       {p=$0}' site/*.qmd site/*/*.qmd
+  ````
+  It's a broad net, so check every hit in the rendered page. A hit whose
+  line above is itself the lazy continuation of a list item (e.g. a
+  `$$…$$` line inside an item) renders correctly; leave it.
+- Fixed: 1 home-page checklist (PR #75), 5 lists on definition pages
+  (#76), 27 on class pages (#77), on 2026-12-01.
+
 ## Code chunks inside a list item: indent to the item's text column
 
 An executable chunk (```` ```{r} ````) nested in a list item must be indented
