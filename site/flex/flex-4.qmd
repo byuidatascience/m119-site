@@ -10,6 +10,7 @@ Recall: We use the symbol, $\int f(x) dx$, to represent the collection of all an
 We also read $\int f(x) dx$ as "the indefinite integral of $f$".
 
 Evaluate each indefinite integral.
+
 - $\int (5x^2 + 1)^3 10x dx$
 
 - $\int \frac{t}{\sqrt{t^2 - 1}} dt$
@@ -24,6 +25,7 @@ When computing indefininte integrals, remember that answers computed by hand may
 - Consider $\int (7-x)^2 dx$.
     - Compute by hand, using substitution, to obtain $\int (7-x)^2 dx = -\frac{1}{3}(7-x)^3 + C$
     - Compute in Mathematica to obtain $\int (7-x)^2 dx = \frac{1}{3}x^3 - 7x^2 + 49x +C$. Does Mathematica remember the $+C$?
+
 Here are some code examples that can help you make comparisons in Mathematica.
 
 ```mathematica
@@ -41,6 +43,7 @@ Plot[MyAnswer - MathmaticaAnswer, {x, -10, 10}]
 - Consider $\int \frac{y}{(y+1)^4} dy$. Compute the integral by hand, and then with Mathematica. Compare the solutions, and verify that their difference is a constant. 
 
 - Consider $\int \frac{1}{x^2 + 8} dx$. Computing the integral in Mathematica, and then plot the result. The ArcTan function may be new or many of us. The function $f(x) = \tan^{-1}(x)$ is called the arctangent function or inverse tangent function. The domain of the inverse tangent function is all real numbers. The range of the inverse tangent is $ ( -\frac{\pi}{2}, \frac{\pi}{2} ) $.
+
 We could use the following code to plot $f(x) = \arctan(x)$ in R.
 
 ```r
@@ -56,6 +59,7 @@ Work on the chalkboard as you complete these activities and exercises, and pass 
 
 ### Computing Integrals with a CAS (Computer Algebra System)
 Calculate each of the following indefinite integrals using Mathematica. When you are writing answers for indefinite integrals, **don't for get your "+C"**. Along the way, you should encounter some new functions you've never seen before. 
+
 - $\int \frac{dx}{x^3 + 4x} = \int \frac{1}{x^3 + 4x} dx$
 - $\int \frac{x^2}{2+4x} dx$
 - $\int x^2 \ln x dx$

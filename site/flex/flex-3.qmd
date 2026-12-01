@@ -66,6 +66,7 @@ Recall: We use the symbol, $\int f(x) dx$, to represent the collection of all an
 We also read $\int f(x) dx$ as "the indefinite integral of $f$".
 
 Evaluate each indefinite integral.
+
 - $\int (5x^2 + 1)^3 10x dx$
 
 - $\int \frac{t}{\sqrt{t^2 - 1}} dt$
@@ -141,6 +142,7 @@ Integrate[(enter the integrand here), (enter the variable of integration here)]
 ```
 
 Use Mathematica to check your answer to the exercises above for example:
+
 - $\int (7-x)^2 dx$
 
 ```mathematica
