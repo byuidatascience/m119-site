@@ -1140,13 +1140,13 @@ Answers
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>p <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">2</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">3</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">4</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">5</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">6</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">5</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">4</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">3</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">2</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">1</span><span class="sc">/</span><span class="dv">36</span>)</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="fu">sum</span>(x<span class="sc">*</span>p)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<ol type="1">
+<ol start="2" type="1">
 <li><span class="math inline">\(F(2) = \frac{1}{36} = 0.02777778\)</span>, <span class="math inline">\(F(3) = \frac{3}{36} = 0.08333333\)</span>, <span class="math inline">\(F(4) = \frac{6}{36} = 0.1666667\)</span>, <span class="math inline">\(F(5) = \frac{10}{36} = 0.2777778\)</span>, <span class="math inline">\(F(6) = \frac{15}{36} = 0.4166667\)</span>, <span class="math inline">\(F(7) = \frac{21}{36} = 0.58333333\)</span>, <span class="math inline">\(F(8) = \frac{26}{36} = 0.72222222\)</span>, <span class="math inline">\(F(9) = \frac{30}{36} = 0.83333333\)</span>, <span class="math inline">\(F(10) = \frac{33}{36} = 0.91666667\)</span>, <span class="math inline">\(F(11) = \frac{35}{36} = 0.97222222\)</span>, and <span class="math inline">\(F(12) = \frac{36}{36} = 1\)</span>.</li>
 </ol>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>p <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">2</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">3</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">4</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">5</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">6</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">5</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">4</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">3</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">2</span><span class="sc">/</span><span class="dv">36</span>,<span class="dv">1</span><span class="sc">/</span><span class="dv">36</span>)</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="fu">cumsum</span>(p)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<ol type="1">
+<ol start="3" type="1">
 <li><p><span class="math inline">\(F(12) = 1\)</span></p>
 <ul>
 <li>The CDF of X evaluated at 12 is 1, see the table.</li>
@@ -1250,7 +1250,7 @@ Answers
 <ul>
 <li>What do you notice?</li>
 </ul>
-<ol type="1">
+<ol start="2" type="1">
 <li>Compute <span class="math inline">\(P(X=7)\)</span>, the probability that their will be 7 tropical storms in Florida in a year.
 <ul>
 <li>Compute <span class="math inline">\(F(7)\)</span>, the probability that the number of tropical storms in Florida will be less than or equal to 7 in a year.</li>
@@ -1272,7 +1272,7 @@ Answers
 <span id="cb16-12"><a href="#cb16-12" aria-hidden="true" tabindex="-1"></a><span class="do">### Compare to </span></span>
 <span id="cb16-13"><a href="#cb16-13" aria-hidden="true" tabindex="-1"></a><span class="fu">sum</span>(p[<span class="dv">9</span><span class="sc">:</span><span class="dv">21</span>])</span>
 <span id="cb16-14"><a href="#cb16-14" aria-hidden="true" tabindex="-1"></a><span class="fu">sum</span>(p[<span class="sc">-</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">8</span>)])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<ol type="1">
+<ol start="3" type="1">
 <li>Compute the probability that there will be 10 or more tropical storms in Florida in a given year.</li>
 </ol>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>lambda <span class="ot">&lt;-</span> <span class="fl">5.904762</span></span>
@@ -1281,7 +1281,7 @@ Answers
 <span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>p <span class="ot">&lt;-</span> lambda<span class="sc">^</span>x <span class="sc">*</span><span class="fu">exp</span>(<span class="sc">-</span>lambda)<span class="sc">/</span><span class="fu">factorial</span>(x)</span>
 <span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a><span class="dv">1</span><span class="sc">-</span><span class="fu">sum</span>(p[<span class="dv">1</span><span class="sc">:</span><span class="dv">9</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<ol type="1">
+<ol start="4" type="1">
 <li>Make up your own probability questions about how many tropical storms there might be, and answer them.</li>
 </ol>
 

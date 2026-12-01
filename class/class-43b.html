@@ -934,7 +934,7 @@ Indefinite Integral
 <li>Compute <span class="math inline">\(\int 3x dx\)</span>. Use the Mathematica code below to check your answer.</li>
 </ol>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="dv">3</span>x<span class="op">,</span><span class="fu">x</span><span class="op">]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<ol type="1">
+<ol start="2" type="1">
 <li><p>Compute <span class="math inline">\(\int x^2-4x dx\)</span>. Use Mathematica to check your answer.</p></li>
 <li><p>Compute <span class="math inline">\(\int 5+\frac{1}{x^2} dx\)</span>. Use Mathematica to check your answer.</p></li>
 <li><p>Consider the pdf <span class="math inline">\(f(x) = e^{-x}\)</span> for <span class="math inline">\(x \geq 0\)</span> and zero otherwise.</p></li>
@@ -1069,60 +1069,92 @@ Graph <span class="math inline">\(F(x)\)</span>.
 <section id="activity---making-connections-using-cdfs-and-pdfs" class="level3">
 <h3 class="anchored" data-anchor-id="activity---making-connections-using-cdfs-and-pdfs">Activity - Making Connections using CDFs and PDFs</h3>
 <ol type="1">
-<li><p>Consider a random variable <span class="math inline">\(X\)</span> with probability density function <span class="math inline">\(f(x) = \frac{1}{5}\)</span> for <span class="math inline">\(2\leq x\leq 7\)</span>.<br>
-</p>
+<li>Consider a random variable <span class="math inline">\(X\)</span> with probability density function <span class="math inline">\(f(x) = \frac{1}{5}\)</span> for <span class="math inline">\(2\leq x\leq 7\)</span>.<br>
+
 <ol type="a">
 <li>
-<p>Use a geometric argument to compute <span class="math inline">\(P(3\leq X\leq 5)\)</span>. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it.</p>
+Use a geometric argument to compute <span class="math inline">\(P(3\leq X\leq 5)\)</span>. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it.
+</li>
+<li>
+Use a geometric argument to state the CDF <span class="math inline">\(F(x)\)</span>. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it.
+</li>
+<li>
+Now that we have a formula for <span class="math inline">\(F(x)\)</span>, use that formula to compute <span class="math inline">\(F(3)\)</span> and <span class="math inline">\(F(5)\)</span>. Then use <span class="math inline">\(F(3)\)</span> and <span class="math inline">\(F(5)\)</span> to obtain <span class="math inline">\(P(3\leq X\leq 5)\)</span>.
 </li>
 </ol></li>
-<li><p>Use a geometric argument to state the CDF <span class="math inline">\(F(x)\)</span>. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it.</p></li>
-<li><p>Now that we have a formula for <span class="math inline">\(F(x)\)</span>, use that formula to compute <span class="math inline">\(F(3)\)</span> and <span class="math inline">\(F(5)\)</span>. Then use <span class="math inline">\(F(3)\)</span> and <span class="math inline">\(F(5)\)</span> to obtain <span class="math inline">\(P(3\leq X\leq 5)\)</span>.</p></li>
-<li><p>Consider a random variable <span class="math inline">\(X\)</span> with probability density function <span class="math inline">\(f(x) = \frac{2x}{25}\)</span> for <span class="math inline">\(0\leq x\leq 5\)</span>.<br>
-</p>
+<li>Consider a random variable <span class="math inline">\(X\)</span> with probability density function <span class="math inline">\(f(x) = \frac{2x}{25}\)</span> for <span class="math inline">\(0\leq x\leq 5\)</span>.<br>
+
 <ol type="a">
 <li>
-<p>Use a geometric argument to compute <span class="math inline">\(P(1\leq X\leq 3)\)</span>. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it.</p>
+Use a geometric argument to compute <span class="math inline">\(P(1\leq X\leq 3)\)</span>. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it.
+</li>
+<li>
+Use a geometric argument to state the CDF <span class="math inline">\(F(x)\)</span>. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it.
+</li>
+<li>
+Now that we have a formula for <span class="math inline">\(F(x)\)</span>, use that formula to compute <span class="math inline">\(F(1)\)</span> and <span class="math inline">\(F(3)\)</span>. Then use <span class="math inline">\(F(1)\)</span> and <span class="math inline">\(F(3)\)</span> to obtain <span class="math inline">\(P(1\leq X\leq 3)\)</span>.
 </li>
 </ol></li>
-<li><p>Use a geometric argument to state the CDF <span class="math inline">\(F(x)\)</span>. Then use Mathematica to verify your answer is correct by writing down an appropriate definite integral and computing it.</p></li>
-<li><p>Now that we have a formula for <span class="math inline">\(F(x)\)</span>, use that formula to compute <span class="math inline">\(F(1)\)</span> and <span class="math inline">\(F(3)\)</span>. Then use <span class="math inline">\(F(1)\)</span> and <span class="math inline">\(F(3)\)</span> to obtain <span class="math inline">\(P(1\leq X\leq 3)\)</span>.</p></li>
-<li><p>Consider a random variable <span class="math inline">\(X\)</span> with probability density function <span class="math inline">\(g(x) = \frac{2x}{9}\)</span> for <span class="math inline">\(0\leq x\leq 3\)</span>.</p>
+<li>Consider a random variable <span class="math inline">\(X\)</span> with probability density function <span class="math inline">\(g(x) = \frac{2x}{9}\)</span> for <span class="math inline">\(0\leq x\leq 3\)</span>.
 <ol type="a">
 <li>
-<p>State a function <span class="math inline">\(G(x)\)</span> whose derivative is <span class="math inline">\(g(x)\)</span>. Then state another. Then state another. How many such functions are there?</p>
+State a function <span class="math inline">\(G(x)\)</span> whose derivative is <span class="math inline">\(g(x)\)</span>. Then state another. Then state another. How many such functions are there?
+</li>
+<li>
+Compute <span class="math inline">\(G(x)-G(0)\)</span>.
+</li>
+<li>
+Use Mathematica to compute the cumulative distribution function <span class="math inline">\(\int_0^x g(x)dx\)</span>.
+</li>
+<li>
+Compute <span class="math inline">\(P(1\leq X\leq 2)\)</span> using the function <span class="math inline">\(G(x)\)</span>.
 </li>
 </ol></li>
-<li><p>Compute <span class="math inline">\(G(x)-G(0)\)</span>.</p></li>
-<li><p>Use Mathematica to compute the cumulative distribution function <span class="math inline">\(\int_0^x g(x)dx\)</span>.</p></li>
-<li><p>Compute <span class="math inline">\(P(1\leq X\leq 2)\)</span> using the function <span class="math inline">\(G(x)\)</span>.</p></li>
-<li><p>Consider a random variable <span class="math inline">\(X\)</span> with probability density function <span class="math inline">\(g(x) = \frac{3x^2}{64}\)</span> for <span class="math inline">\(0\leq x\leq 4\)</span>.</p>
+<li>Consider a random variable <span class="math inline">\(X\)</span> with probability density function <span class="math inline">\(g(x) = \frac{3x^2}{64}\)</span> for <span class="math inline">\(0\leq x\leq 4\)</span>.
 <ol type="a">
 <li>
-<p>State a function <span class="math inline">\(G(x)\)</span> whose derivative is <span class="math inline">\(g(x)\)</span>. Then state another. Then state another. How many such functions are there?</p>
+State a function <span class="math inline">\(G(x)\)</span> whose derivative is <span class="math inline">\(g(x)\)</span>. Then state another. Then state another. How many such functions are there?
+</li>
+<li>
+Compute <span class="math inline">\(G(x)-G(0)\)</span>.
+</li>
+<li>
+Use Mathematica to compute the cumulative distribution function <span class="math inline">\(\int_0^x g(x)dx\)</span>.
+</li>
+<li>
+Compute <span class="math inline">\(P(1\leq X\leq 3)\)</span> using the function <span class="math inline">\(G(x)\)</span>.
 </li>
 </ol></li>
-<li><p>Compute <span class="math inline">\(G(x)-G(0)\)</span>.</p></li>
-<li><p>Use Mathematica to compute the cumulative distribution function <span class="math inline">\(\int_0^x g(x)dx\)</span>.</p></li>
-<li><p>Compute <span class="math inline">\(P(1\leq X\leq 3)\)</span> using the function <span class="math inline">\(G(x)\)</span>.</p></li>
-<li><p>Consider a random variable <span class="math inline">\(X\)</span> with probability density function <span class="math inline">\(g(x) = \frac{2x}{21}\)</span> for <span class="math inline">\(2\leq x\leq 5\)</span>.</p>
+<li>Consider a random variable <span class="math inline">\(X\)</span> with probability density function <span class="math inline">\(g(x) = \frac{2x}{21}\)</span> for <span class="math inline">\(2\leq x\leq 5\)</span>.
 <ol type="a">
 <li>
-<p>State a function <span class="math inline">\(G(x)\)</span> whose derivative is <span class="math inline">\(g(x)\)</span>. Then state another. Then state another. How many such functions are there?</p>
+State a function <span class="math inline">\(G(x)\)</span> whose derivative is <span class="math inline">\(g(x)\)</span>. Then state another. Then state another. How many such functions are there?
+</li>
+<li>
+Compute <span class="math inline">\(G(x)-G(2)\)</span>.
+</li>
+<li>
+Use Mathematica to compute the cumulative distribution function <span class="math inline">\(\int_2^x g(x)dx\)</span>.
+</li>
+<li>
+Compute <span class="math inline">\(P(3\leq X\leq 4)\)</span> using the function <span class="math inline">\(G(x)\)</span>.
 </li>
 </ol></li>
-<li><p>Compute <span class="math inline">\(G(x)-G(2)\)</span>.</p></li>
-<li><p>Use Mathematica to compute the cumulative distribution function <span class="math inline">\(\int_2^x g(x)dx\)</span>.</p></li>
-<li><p>Compute <span class="math inline">\(P(3\leq X\leq 4)\)</span> using the function <span class="math inline">\(G(x)\)</span>.</p></li>
-<li><p>Consider a random variable <span class="math inline">\(X\)</span> with probability density function <span class="math inline">\(g(x) = \frac{x^2}{39}\)</span> for <span class="math inline">\(2\leq x\leq 5\)</span>.</p>
+<li>Consider a random variable <span class="math inline">\(X\)</span> with probability density function <span class="math inline">\(g(x) = \frac{x^2}{39}\)</span> for <span class="math inline">\(2\leq x\leq 5\)</span>.
 <ol type="a">
 <li>
-<p>State a function <span class="math inline">\(G(x)\)</span> whose derivative is <span class="math inline">\(g(x)\)</span>. Then state another. Then state another. How many such functions are there?</p>
+State a function <span class="math inline">\(G(x)\)</span> whose derivative is <span class="math inline">\(g(x)\)</span>. Then state another. Then state another. How many such functions are there?
+</li>
+<li>
+Compute <span class="math inline">\(G(x)-G(2)\)</span>.
+</li>
+<li>
+Use Mathematica to compute the cumulative distribution function <span class="math inline">\(\int_2^x g(x)dx\)</span>.
+</li>
+<li>
+Compute <span class="math inline">\(P(3\leq X\leq 4)\)</span> using the function <span class="math inline">\(G(x)\)</span>.
 </li>
 </ol></li>
-<li><p>Compute <span class="math inline">\(G(x)-G(2)\)</span>.</p></li>
-<li><p>Use Mathematica to compute the cumulative distribution function <span class="math inline">\(\int_2^x g(x)dx\)</span>.</p></li>
-<li><p>Compute <span class="math inline">\(P(3\leq X\leq 4)\)</span> using the function <span class="math inline">\(G(x)\)</span>.</p></li>
 </ol>
 
 

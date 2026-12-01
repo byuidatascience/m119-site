@@ -979,7 +979,7 @@ Solution
 <p>Using Mathematica to solve:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Solve</span><span class="op">[{</span>(<span class="dv">1</span><span class="sc">/</span><span class="dv">2</span>)<span class="sc">*</span>(<span class="fu">x</span> <span class="sc">+</span> <span class="fu">y</span>) <span class="ex">==</span> <span class="dv">2</span><span class="op">,</span> (<span class="dv">1</span><span class="sc">/</span><span class="dv">12</span>)<span class="sc">*</span>(<span class="fu">x</span> <span class="sc">-</span> <span class="fu">y</span>)<span class="sc">^</span><span class="dv">2</span> <span class="ex">==</span> <span class="dv">3</span><span class="op">,</span> <span class="fu">x</span> &lt; <span class="fu">y</span><span class="op">},</span> <span class="op">{</span><span class="fu">x</span><span class="op">,</span> <span class="fu">y</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
-<ol type="1">
+<ol start="2" type="1">
 <li>Solve the system <span class="math inline">\(\left\{\begin{array}{ll}\frac{1}{2}(a+b) = 2.7 \\ \frac{1}{12}(a-b)^2 = 10.2\end{array} \right.\)</span> for <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span>, assuming <span class="math inline">\(a&lt;b\)</span>.</li>
 </ol>
 <details>
@@ -1037,14 +1037,23 @@ Solution
 <li>
 We get <span class="math inline">\(A = \int_{-\infty}^{\infty}g(x)dx = \int_{0}^{\infty}e^{-4x}dx = \frac{1}{4}\)</span>, which means <span class="math inline">\(k=\frac{1}{A} = 4\)</span> and <span class="math inline">\(f(x) = \begin{cases}4e^{-4x} &amp; 0\leq x&lt;\infty\\ 0 &amp; \text{otherwise}\end{cases}\)</span>.
 </li>
+<li>
+We have <span class="math inline">\(E[X] = \int_{-\infty}^{\infty}xf(x)dx = \int_{0}^{\infty}x4e^{-4x}dx = \frac{1}{4}\)</span> and <span class="math inline">\(\text{Var}[X] = \int_{-\infty}^{\infty}(x-E[X])^2f(x)dx = \int_{0}^{\infty}(x-\frac{1}{4})^2 4e^{-4x}dx = \frac{1}{16}\)</span>.
+</li>
+<li>
+We have <span class="math inline">\(F(x) = \int_{-\infty}^{x}f(x)dx\)</span>. If <span class="math inline">\(x&lt;0\)</span> then <span class="math inline">\(F(x)=0\)</span>, but for <span class="math inline">\(x\geq 0\)</span> we have <span class="math inline">\(F(x) = \int_{-\infty}^{x}f(x)dx =\int_{0}^{x}4e^{-4x}dx = 1-e^{-4x}\)</span>.
+</li>
+<li>
+The values are <span class="math inline">\(P(X\leq 2) = F(2) = 1-e^{-8}\)</span> and then <span class="math inline">\(P(X\geq 2)=1-F(2) = e^{-8}\)</span>.
+</li>
+<li>
+We need to solve <span class="math inline">\(0.90 = 1-e^{-4x}\)</span>. This means <span class="math inline">\(e^{-4x} = 0.1\)</span> which gives <span class="math inline">\(-4x = \ln(0.1)\)</span> or <span class="math inline">\(x = \ln(0.1)/(-4)\)</span>.
+</li>
+<li>
+The derivative is <span class="math inline">\(F'(x) = 0-e^{-4x}(-4) = 4e^{-4x}=f(x)\)</span> for <span class="math inline">\(x\geq 0\)</span> (and zero otherwise).
+</li>
 </ol>
-<ol type="1">
-<li><p>We have <span class="math inline">\(E[X] = \int_{-\infty}^{\infty}xf(x)dx = \int_{0}^{\infty}x4e^{-4x}dx = \frac{1}{4}\)</span> and <span class="math inline">\(\text{Var}[X] = \int_{-\infty}^{\infty}(x-E[X])^2f(x)dx = \int_{0}^{\infty}(x-\frac{1}{4})^2 4e^{-4x}dx = \frac{1}{16}\)</span>.</p></li>
-<li><p>We have <span class="math inline">\(F(x) = \int_{-\infty}^{x}f(x)dx\)</span>. If <span class="math inline">\(x&lt;0\)</span> then <span class="math inline">\(F(x)=0\)</span>, but for <span class="math inline">\(x\geq 0\)</span> we have <span class="math inline">\(F(x) = \int_{-\infty}^{x}f(x)dx =\int_{0}^{x}4e^{-4x}dx = 1-e^{-4x}\)</span>.</p></li>
-<li><p>The values are <span class="math inline">\(P(X\leq 2) = F(2) = 1-e^{-8}\)</span> and then <span class="math inline">\(P(X\geq 2)=1-F(2) = e^{-8}\)</span>.</p></li>
-<li><p>We need to solve <span class="math inline">\(0.90 = 1-e^{-4x}\)</span>. This means <span class="math inline">\(e^{-4x} = 0.1\)</span> which gives <span class="math inline">\(-4x = \ln(0.1)\)</span> or <span class="math inline">\(x = \ln(0.1)/(-4)\)</span>.</p></li>
-<li><p>The derivative is <span class="math inline">\(F'(x) = 0-e^{-4x}(-4) = 4e^{-4x}=f(x)\)</span> for <span class="math inline">\(x\geq 0\)</span> (and zero otherwise). The Mathematica code computes all of the above. Feel free to adapt this code as you tackle other problems.</p></li>
-</ol>
+<p>The Mathematica code computes all of the above. Feel free to adapt this code as you tackle other problems.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">g</span> <span class="ex">=</span> <span class="fu">Exp</span><span class="op">[</span><span class="sc">-</span><span class="dv">4</span><span class="sc">*</span><span class="fu">x</span><span class="op">]</span>;</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="fu">a</span> <span class="ex">=</span> <span class="dv">0</span>;</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="fu">b</span> <span class="ex">=</span> <span class="fu">Infinity</span>;</span>
@@ -1069,54 +1078,60 @@ We get <span class="math inline">\(A = \int_{-\infty}^{\infty}g(x)dx = \int_{0}^
 <li>
 Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>. We call this an exponential random variable.
 </li>
+<li>
+Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.
+</li>
+<li>
+Write down the definite integral that gives <span class="math inline">\(F(x)\)</span>, the cumulative distribution function for <span class="math inline">\(X\)</span>. Then use Mathematica to compute <span class="math inline">\(F(x)\)</span> for <span class="math inline">\(x\geq 0\)</span>.
+</li>
+<li>
+By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.
+</li>
 </ol>
-<ol type="1">
-<li><p>Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.</p></li>
-<li><p>Write down the definite integral that gives <span class="math inline">\(F(x)\)</span>, the cumulative distribution function for <span class="math inline">\(X\)</span>. Then use Mathematica to compute <span class="math inline">\(F(x)\)</span> for <span class="math inline">\(x\geq 0\)</span>.</p></li>
-<li><p>By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.</p></li>
-<li><p>Let <span class="math inline">\(g(x) = \begin{cases}1 &amp; -3\leq x\leq 5\\ 0 &amp; \text{otherwise}\end{cases}\)</span>.</p>
+<ol start="3" type="1">
+<li>Let <span class="math inline">\(g(x) = \begin{cases}1 &amp; -3\leq x\leq 5\\ 0 &amp; \text{otherwise}\end{cases}\)</span>.
 <ol type="a">
 <li>
-<p>Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>.</p>
+Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>.
 </li>
 <li>
-<p>Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.</p>
+Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.
 </li>
 <li>
-<p>Write down the definite integral that gives <span class="math inline">\(F(x)\)</span>, the cumulative distribution function for <span class="math inline">\(X\)</span>. Then use Mathematica to compute <span class="math inline">\(F(x)\)</span> for <span class="math inline">\(-3\leq x\leq 5\)</span>. For <span class="math inline">\(x&lt;-3\)</span>, what is <span class="math inline">\(F(x)\)</span>? For <span class="math inline">\(x&gt;5\)</span>, what is <span class="math inline">\(F(x)\)</span>?</p>
+Write down the definite integral that gives <span class="math inline">\(F(x)\)</span>, the cumulative distribution function for <span class="math inline">\(X\)</span>. Then use Mathematica to compute <span class="math inline">\(F(x)\)</span> for <span class="math inline">\(-3\leq x\leq 5\)</span>. For <span class="math inline">\(x&lt;-3\)</span>, what is <span class="math inline">\(F(x)\)</span>? For <span class="math inline">\(x&gt;5\)</span>, what is <span class="math inline">\(F(x)\)</span>?
 </li>
 <li>
-<p>By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.</p>
+By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.
 </li>
 </ol></li>
-<li><p>Let <span class="math inline">\(g(x) = \begin{cases}1 &amp; a\leq x\leq b\\ 0 &amp; \text{otherwise}\end{cases}\)</span> where <span class="math inline">\(a&lt;x&lt;b\)</span>.</p>
+<li>Let <span class="math inline">\(g(x) = \begin{cases}1 &amp; a\leq x\leq b\\ 0 &amp; \text{otherwise}\end{cases}\)</span> where <span class="math inline">\(a&lt;x&lt;b\)</span>.
 <ol type="a">
 <li>
-<p>Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>. We call this a uniform random variable.</p>
+Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>. We call this a uniform random variable.
 </li>
 <li>
-<p>Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.</p>
+Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.
 </li>
 <li>
-<p>Write down the definite integral that gives <span class="math inline">\(F(x)\)</span>, the cumulative distribution function for <span class="math inline">\(X\)</span>. Then use Mathematica to compute <span class="math inline">\(F(x)\)</span> for <span class="math inline">\(a\leq x\leq b\)</span>. For <span class="math inline">\(x&lt;a\)</span>, what is <span class="math inline">\(F(x)\)</span>? For <span class="math inline">\(x&gt;b\)</span>, what is <span class="math inline">\(F(x)\)</span>?</p>
+Write down the definite integral that gives <span class="math inline">\(F(x)\)</span>, the cumulative distribution function for <span class="math inline">\(X\)</span>. Then use Mathematica to compute <span class="math inline">\(F(x)\)</span> for <span class="math inline">\(a\leq x\leq b\)</span>. For <span class="math inline">\(x&lt;a\)</span>, what is <span class="math inline">\(F(x)\)</span>? For <span class="math inline">\(x&gt;b\)</span>, what is <span class="math inline">\(F(x)\)</span>?
 </li>
 <li>
-<p>By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.</p>
+By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.
 </li>
 </ol></li>
-<li><p>Let <span class="math inline">\(g(x) = \begin{cases}3 &amp; -2 \leq x &lt; 1\\ 5 &amp; 1 \leq x \leq 5\\ 0 &amp; \text{otherwise}\end{cases}\)</span>.</p>
+<li>Let <span class="math inline">\(g(x) = \begin{cases}3 &amp; -2 \leq x &lt; 1\\ 5 &amp; 1 \leq x \leq 5\\ 0 &amp; \text{otherwise}\end{cases}\)</span>.
 <ol type="a">
 <li>
-<p>Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>.</p>
+Find <span class="math inline">\(k\)</span> so that <span class="math inline">\(f(x) = k g(x)\)</span> is a PDF for a random variable <span class="math inline">\(X\)</span>.
 </li>
 <li>
-<p>Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.</p>
+Write down the definite integrals that give the expected value and variance of <span class="math inline">\(X\)</span>. Then use Mathematica to compute the expected value and variance of <span class="math inline">\(X\)</span>.
 </li>
 <li>
-<p>Compute <span class="math inline">\(F(x)\)</span>.</p>
+Compute <span class="math inline">\(F(x)\)</span>.
 </li>
 <li>
-<p>By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.</p>
+By hand, compute <span class="math inline">\(F'(x)\)</span> and compare it to <span class="math inline">\(f(x)\)</span>.
 </li>
 </ol></li>
 </ol>
