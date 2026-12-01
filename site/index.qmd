@@ -16,16 +16,19 @@ This course connects calculus concepts to real-world data analysis using R and M
 ## First Week Checklist
 
 **Before Class 1:**
+
 1. Read the [Syllabus](https://byui.instructure.com){target="_blank"} on Canvas
 2. Complete the Background Survey (Canvas)
 3. Open KnewtonAlta and try a few questions
 
 **Before Class 2:**
+
 1. Install [R](https://www.r-project.org/){target="_blank"} and [Positron](projects/positron_install.qmd) (our IDE)
 2. Plot a simple function in R (see [Class 2](class/class-2.qmd) prep)
 3. Review equation-solving strategies
 
 **First Two Weeks:**
+
 - Work through [Example Project](projects/project1_practice.qmd) to learn the workflow
 - Start [Project 1](projects/unit1.qmd) (due Week 6)
 :::
