@@ -3,9 +3,9 @@ project:
   output-dir: _site
   render:
     # Render every .qmd in the project EXCEPT downloadable worksheets in
-    # assets/, projects/m119-docs/, and reference pages with R code.
-    # Those have executable {r} chunks that m119-site's CI cannot run
-    # (no R toolchain). They're copied as static resources below.
+    # assets/ and the R Markdown sources in projects/m119-docs/. Those
+    # are meant to be downloaded as-is, so they're copied as static
+    # resources below. (CI installs R, so pages with {r} chunks render.)
     - "**/*.qmd"
     - "!assets/**/*.qmd"
     - "!projects/m119-docs/**/*.Rmd"
