@@ -232,6 +232,7 @@ The function $w(x) = 5^x$ is an exponential function.
 </details>
 
 **Examples and Nonexamples**
+
 - Give an example of a polynomial that is NOT a power function.
 - Give an example of a power function that is NOT a polynomial.
 

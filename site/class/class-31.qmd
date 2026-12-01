@@ -30,7 +30,8 @@ C = \begin{bmatrix}
 $$
 
 If the number of rows and columns of a matrix is the same we say the matrix is a square matrix.
-    - Read [Section 9.8 Precalculus OpenStax text](https://openstax.org/books/precalculus/pages/9-8-solving-systems-with-cramers-rule){target="_blank"}. Focus on the sections Evaluate 2x2 determinants and Evaluate 3x3 determinants.
+
+- Read [Section 9.8 Precalculus OpenStax text](https://openstax.org/books/precalculus/pages/9-8-solving-systems-with-cramers-rule){target="_blank"}. Focus on the sections Evaluate 2x2 determinants and Evaluate 3x3 determinants.
 
 The point of this preparation assignment is not to understand everything, but to practice reading mathematics. Come to class with a question, something you enjoyed, a computation you did while reading it, etc. 
 

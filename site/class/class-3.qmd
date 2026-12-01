@@ -203,9 +203,11 @@ We can examine the mtcars dataset with head(mtcars), and then construct scatterp
 
 ### R Practice
 **Evaluate Functions**
+
 - Given $h(x) = \sqrt{3-x}$, compute $h(-4)$ and $h(5)$.
 
 **Create and render a Quarto document**
+
 - File -> New File -> Quarto Document
 - Typing Math
     - Not required in Math 119 (You can insert an image with handwritten math.)
@@ -294,10 +296,11 @@ x^2 - 6 & \quad x < 0 \\ \\
 \end{cases}$$
 
 Find the following values.
-    - $g(7)$
-    - $g(-7)$
-    - $g(-33)$
-    - $g(0)$
+
+- $g(7)$
+- $g(-7)$
+- $g(-33)$
+- $g(0)$
 
 <details>
 <summary>Answers</summary>

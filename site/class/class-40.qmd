@@ -146,6 +146,7 @@ From the second equation: $(x-y)^2 = 36$, so $x-y = \pm 6$
 Since $x<y$, we need $x-y = -6$ (negative value)
 
 Solving the system $x+y=4$ and $x-y=-6$:
+
 - Adding: $2x = -2$, so $x = -1$
 - Substituting: $-1+y=4$, so $y = 5$
 
@@ -171,6 +172,7 @@ From the second equation: $(a-b)^2 = 122.4$, so $a-b = \pm\sqrt{122.4} \approx \
 Since $a<b$, we need $a-b = -\sqrt{122.4}$ (negative value)
 
 Solving the system $a+b=5.4$ and $a-b=-\sqrt{122.4}$:
+
 - Adding: $2a = 5.4 - \sqrt{122.4}$, so $a = 2.7 - \frac{\sqrt{122.4}}{2} \approx -2.8318$
 - Substituting: $b = 5.4 - a = 2.7 + \frac{\sqrt{122.4}}{2} \approx 8.2318$
 
@@ -196,6 +198,7 @@ Have you seen the quantities $\frac{1}{2}(a+b)$ and $\frac{1}{12}(a-b)^2$ somewh
 These are the expected value and variance formulas for a uniform distribution!
 
 For a uniform distribution on $[a,b]$:
+
 - Expected value: $E[X] = \frac{a+b}{2}$
 - Variance: $\text{Var}[X] = \frac{(b-a)^2}{12}$
 

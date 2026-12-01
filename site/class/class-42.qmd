@@ -55,6 +55,7 @@ Consider the random variable $X$ whose probability density function is $f(x) = k
 Given $f(x) = k(15-x)$ for $0 \leq x \leq 15$:
 
 **1. Find k:**
+
 - Must satisfy $\int_0^{15} k(15-x) dx = 1$
 - $k\left[15x - \frac{x^2}{2}\right]_0^{15} = k\left(225 - 112.5\right) = 112.5k = 1$
 - $k = \frac{1}{112.5} = \frac{2}{225}$
@@ -75,6 +76,7 @@ Integrate[x^2 * (2/225)*(15-x), {x, 0, 15}]
 ```
 
 **3. Probabilities:**
+
 - $P(X \leq 1) = \int_0^1 \frac{2}{225}(15-x) dx = \frac{2}{225}\left[15 - 0.5\right] = \frac{29}{225} \approx 0.1289$
 - $P(X \leq 2) = \int_0^2 \frac{2}{225}(15-x) dx = \frac{56}{225} \approx 0.2489$
 - $F(x) = \int_0^x \frac{2}{225}(15-t) dt = \frac{2}{225}\left[15x - \frac{x^2}{2}\right] = \frac{30x - x^2}{225}$
@@ -90,6 +92,7 @@ F = Integrate[f /. x -> t, {t, 0, x}]
 ```
 
 **4. 60th percentile:**
+
 - Solve $F(x) = 0.6$: $\frac{30x - x^2}{225} = 0.6$
 - $30x - x^2 = 135$ → $x^2 - 30x + 135 = 0$
 - $x = \frac{30 \pm \sqrt{900-540}}{2} = \frac{30 \pm 18.97}{2}$
@@ -103,6 +106,7 @@ NSolve[F == 0.6 && 0 <= x <= 15, x]
 ```
 
 **5. 95th percentile:**
+
 - Solve $F(x) = 0.95$: $\frac{30x - x^2}{225} = 0.95$
 - $30x - x^2 = 213.75$ → $x^2 - 30x + 213.75 = 0$
 - $x = \frac{30 \pm \sqrt{900-855}}{2} = \frac{30 \pm 6.71}{2}$
@@ -250,6 +254,7 @@ NSolve[Integrate[1/Sqrt[50*Pi]*Exp[-(1/50)*(x-21)^2], {x, -Infinity, xp}] == 0.9
 ```
 
 **Probabilities:**
+
 - P(16 < X < 26): Integrate from 16 to 26 ≈ 0.6827 (68%)
 - P(11 < X < 23): Integrate from 11 to 23 ≈ 0.6327 (63%)
 

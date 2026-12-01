@@ -93,15 +93,18 @@ lines(ti,f5(ti,a1))
 <summary>Prep Answers (seed=123 for #3 and #6)</summary>
 
 **1.** $f(a) = 100 - \frac{1}{2}(3-4a)^2$
+
 - $f'(a) = -\frac{1}{2} \cdot 2(3-4a) \cdot (-4) = 4(3-4a) = 12-16a$
 - Critical point: $12-16a = 0$ → $a = 0.75$
 - $f''(a) = -16$ (always negative) → **local maximum** at $a = 0.75$
 
 **2.** $f'(a_1) = 172746.8 - 328767530a_1$
+
 - Critical point: $172746.8 - 328767530a_1 = 0$ → $a_1 = \frac{172746.8}{328767530} \approx 0.0005253$
 - $f''(a_1) = -328767530$ (negative) → **local maximum** at $a_1 \approx 0.0005253$
 
 **3.** For $\ell_1$ (Project 2 loglikelihood):
+
 - $\frac{d\ell_1}{da_1} = 172746.8 - 328767530 a_1$ (matches #2!)
 - $\frac{d^2\ell_1}{da_1^2} = -328767530$
 - Critical point: $a_1 \approx 0.0005253$ → **maximum**
@@ -165,11 +168,13 @@ A twice differentiable function $f(x)$ satisfies $f'(4.2)=0$ and $f'(6.3)=0$. Th
 <summary>Answer</summary>
 
 Using the second derivative test:
+
 - At a critical point where $f'(x) = 0$:
   - If $f''(x) > 0$ → concave up → **local minimum**
   - If $f''(x) < 0$ → concave down → **local maximum**
 
 For this problem:
+
 - At $x = 4.2$: $f'(4.2) = 0$ and $f''(4.2) = 7.8 > 0$ → **local minimum**
 - At $x = 6.3$: $f'(6.3) = 0$ and $f''(6.3) = -1.9 < 0$ → **local maximum**
 </details>

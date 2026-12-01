@@ -17,24 +17,30 @@ Let $g(x)$ be a function that defines the top of a target. Each time we throw a 
 
 #### Calculating a PDF (from a nonnegative function with finite area)
 Given a "target" function, $g(x)$, there are two ways to calculate the **probability density function**, $f$:<br>
+
 *Method 1*
+
 - *Calculate* $F(x) = P(X \leq x)$ for every real number $x$.
     - Calculate probabilities as ratios of areas, $P(X \leq x) = \frac{\int_{-\infty}^x g(t)dt}{\int_{-\infty}^\infty g(t)dt}$
 - **Take the derivative** of the CDF to find the PDF, $f(x) = F'(x)$.
 
 *Method 2*
+
 - *Normalize* the target so the total area will be 1.
     - Multiple $g(x)$ by $k = \frac{1}{\int_{-\infty}^\infty g(x) dx}$, to get $f(x) = kg(x)$.
 
 #### Calculating a CDF (from a nonnegative function with finite area)
 Given a "target" function, $g(x)$, there are two ways to calculate the **cumulative distribution function**, $F$:<br>
+
 *Method 1*
+
 - *Normalize* $g(x)$ to find the PDF, $f(x)$.
     - Multiple $g(x)$ by $k = \frac{1}{\int_{-\infty}^\infty g(x) dx}$. Pick $k$ so that $\int_{-\infty}^\infty f(x)dx = 1$.
 - **Find the Antiderivative ("undo the derivative")** to find the CDF.
     - $F(x) = \int_{-\infty}^x f(t)dt$
 
 *Method 2*
+
 - *Calculate* $F(x) = P(X \leq x)$ for every real number $x$.
     - Calculate probabilities as ratios of areas, $F(x) = P(X \leq x) = \frac{\int_{-\infty}^x g(t)dt}{\int_{-\infty}^\infty g(t)dt}$
 
@@ -126,6 +132,7 @@ If $f(x)$ is continuous over an interval $[ a, b ]$, and the function $F(x)$ is 
 (Part 2)
 If $f$ is continuous over the interval $[ a, b ]$ and $F(x)$ is any antiderivative of $f(x)$, then $\int_a^b f(x)dx = F(b) - F(a)$.<br>
 *Note this is Theorem 5.5 in Open Stax Calculus Volume 1.*
+
 - When you read **antiderivative** think "undo a derivative".
 
 </details>
@@ -219,6 +226,7 @@ Since $f(x) = F'(x)$, we know $f(x) = F'(x) = \lim_{\Delta x \rightarrow 0}\frac
 
 (Part 2) If $f$ is continuous over the interval $[ a, b ]$ and $F(x)$ is any antiderivative of $f(x)$, then $\int_a^b f(x)dx = F(b) - F(a)$.<br>
 *Note this is Theorem 5.5 in Open Stax Calculus Volume 1.*
+
 - When you read **antiderivative** think "undo a derivative".
 
 </details>
