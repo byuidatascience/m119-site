@@ -324,7 +324,7 @@ The solution then takes the same from as the previous solutions, with
 - $c_{1}=(\sum_{n=1}^{44}7)$,
 - $b_{2,1}=(\sum_{n=1}^{44}5)$,
 - $b_{2,2}=(\sum_{n=1}^{44}n)$,
-- $c_{2}=(\sum_{n=1}^{44}n^2)$.
+- $c_{2}=(\sum_{n=1}^{44}n^2)$
 This means the solution is 
 $$
 x = \dfrac{ (\sum_{n=1}^{44}7)(\sum_{n=1}^{44}n) - (\sum_{n=1}^{44}3)(\sum_{n=1}^{44}n^2) }{ (\sum_{n=1}^{44}n)(\sum_{n=1}^{44}n) - (\sum_{n=1}^{44}3)(\sum_{n=1}^{44}5) }

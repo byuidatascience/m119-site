@@ -83,7 +83,7 @@ draw_pmf(x,p)
 <summary>Solutions</summary>
 
 1. Above $2.5$. Only $10\%$ of the area sits at $x = 1$, and the other $90\%$ is spread evenly over $2$, $3$ and $4$, so the balance point is pulled to the right of $2.5$ (it is $2.8$, from #2).
-2. $E[X] = \sum x f(x) = 1(0.1) + 2(0.3) + 3(0.3) + 4(0.3) = 0.1 + 0.6 + 0.9 + 1.2 = 2.8$.
+2. $E[X] = \sum x f(x) = 1(0.1) + 2(0.3) + 3(0.3) + 4(0.3) = 0.1 + 0.6 + 0.9 + 1.2 = 2.8$
 3. If we drew a strip, wrote down its number, put it back, and repeated this many times, the average of the numbers we wrote down would get close to $2.8$. It is also the balance point (geometric center) of the target. No single strip has $2.8$ on it; it is a long-run average.
 
 ```r

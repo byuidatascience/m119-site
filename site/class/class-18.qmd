@@ -90,7 +90,7 @@ Compute $h'(x)$ for $h(x) = \dfrac{3x^2}{2\ln x}$
 <summary>Answer</summary>
 
 This is a quotient, so use the quotient rule $\left(\frac{u}{v}\right)' = \frac{u'v - uv'}{v^2}$ with $u = 3x^2$ and $v = 2\ln x$, so $u' = 6x$ and $v' = \frac{2}{x}$:
-$$h'(x) = \frac{(6x)(2\ln x) - (3x^2)\left(\frac{2}{x}\right)}{(2\ln x)^2} = \frac{12x\ln x - 6x}{4(\ln x)^2}.$$
+$$h'(x) = \frac{(6x)(2\ln x) - (3x^2)\left(\frac{2}{x}\right)}{(2\ln x)^2} = \frac{12x\ln x - 6x}{4(\ln x)^2}$$
 Splitting the fraction into two pieces and simplifying each:
 
 $$D_x h(x) = \frac{3x}{\ln x} - \frac{3x}{2(\ln x)^2}$$

@@ -206,7 +206,7 @@ with
 - $c_{11} = 50$,
 - $c_{12} = c_{21} = \sum_{i=1}^{50} x_i$,
 - $b_2 = \sum_{i=1}^{50} x_iy_i$, and 
-- $c_{22} = \sum_{i=1}^{50} x_i^2$.
+- $c_{22} = \sum_{i=1}^{50} x_i^2$
 
 From previous work we know the solution to this system of equations is $m = \frac{c_{11}b_2 - c_{12}b_1}{c_{11}c_{22} - c_{12}^2}$ and $b = \frac{b_1 - c_{12}m}{c_{11}}$.
 
@@ -299,7 +299,7 @@ abline(v=0,lty=3,col='gray')
 <summary>Check Your Answer</summary>
 
 Using `best_b` and `best_m` from the [Optimize] step, the fitted model is
-$$h(x) = -2.1215 - 0.5262x.$$
+$$h(x) = -2.1215 - 0.5262x$$
 The plotting code above draws this line through the data (it needs `best_b` and `best_m` to already exist). To make a prediction, evaluate the model, for example at $x = 10$:
 
 ```r

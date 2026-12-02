@@ -112,7 +112,7 @@ To calculate a probability with the PDF of a continuous random variable, we use 
 
 - $P(X \leq a) = \int_{-\infty}^a f(x)dx$,
 - $P(a \leq X \leq b) = \int_a^b f(x)dx$,
-- $P(X \geq a) = \int_a^\infty f(x)dx$.
+- $P(X \geq a) = \int_a^\infty f(x)dx$
 
 To calculate a probability with the CDF of a continuous random variable, we use the following:
 
@@ -250,7 +250,7 @@ Let $X$ be a random variable.
 
 The **expected value** (or mean) of a *continuous* random variable $X$ with probability density function $f(x)$ is
 
-$E[X] = \int_{-\infty}^{\infty} x f(x) dx$.
+$E[X] = \int_{-\infty}^{\infty} x f(x) dx$
 
 </details>
 
@@ -259,7 +259,7 @@ $E[X] = \int_{-\infty}^{\infty} x f(x) dx$.
 
 The **variance** of a *continuous* random variable $X$ with probability density function $f(x)$ is
 
-$Var[X] = \int_{-\infty}^{\infty} (x - E[X])^2 f(x) dx$.
+$Var[X] = \int_{-\infty}^{\infty} (x - E[X])^2 f(x) dx$
 
 Note: The standard deviation is equal to the square root of the variance, $\sigma_X = \sqrt{Var[X]}$.
 

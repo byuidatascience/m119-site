@@ -185,7 +185,7 @@ sum(f(xi)*dx) #Should be 1.
 We now approximate the expected value and variance of $X$ using 
 
 - $E[X]\approx \sum x_if(x_i)\Delta x$ and 
-- $\text{Var}[X]\approx\sum (x_i-E[X])^2f(x_i)\Delta x$.
+- $\text{Var}[X]\approx\sum (x_i-E[X])^2f(x_i)\Delta x$
 Variance is a measure of how spread out a distribution is.
 
  

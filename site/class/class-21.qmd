@@ -60,7 +60,7 @@ $$y-6=(-5)(x+2)$$
 The above is sufficient, though we can also write this as
 
 - $y=6+(-5)(x+2)$ or
-- $y=-5x-4$.
+- $y=-5x-4$
 
 </details>
 

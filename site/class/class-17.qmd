@@ -80,7 +80,7 @@ Begin Knewton Alta assignment 2 -- Derivative Rules (Power Function, Sum/Differe
     1. $r_i = y_i - \left(100 - 3\sqrt{x_i+4}\right) = y_i - 100 + 3\sqrt{x_i+4}$
     1. $r_i = y_i - \left(-0.0002x_i^2 + 100\right) = y_i + 0.0002x_i^2 - 100$
 2. **Independent** lets us **multiply** the individual probabilities to get the likelihood, $L = \prod_{i=1}^{n} p(r_i)$. Taking the log turns the product into a sum:
-$$\ell = \ln\left(\prod_{i=1}^{n} p(r_i)\right) = \sum_{i=1}^{n} \ln p(r_i) = \sum_{i=1}^{n}\left(-\frac{1}{2}\ln(2\pi) - \frac{r_i^2}{2}\right) = -\frac{n}{2}\ln(2\pi) - \frac{1}{2}\sum_{i=1}^{n} r_i^2.$$
+$$\ell = \ln\left(\prod_{i=1}^{n} p(r_i)\right) = \sum_{i=1}^{n} \ln p(r_i) = \sum_{i=1}^{n}\left(-\frac{1}{2}\ln(2\pi) - \frac{r_i^2}{2}\right) = -\frac{n}{2}\ln(2\pi) - \frac{1}{2}\sum_{i=1}^{n} r_i^2$$
 
 A quick check in R with three made-up residuals (`dnorm` is $p(r)$):
 

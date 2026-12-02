@@ -81,9 +81,9 @@ You might try the above code to check answers from your 1 -- Solving Linear Syst
 <summary>Solution</summary>
 
 Multiplying gives $adx + bdy = cd$ and $adx + aey = af$. Subtracting the first from the second eliminates $x$: $(ae - bd)y = af - cd$, so
-$$y = \frac{af - cd}{ae - bd}.$$
+$$y = \frac{af - cd}{ae - bd}$$
 Eliminating $y$ the same way (multiply the first equation by $e$ and the second by $b$, then subtract) gives
-$$x = \frac{ce - bf}{ae - bd}.$$
+$$x = \frac{ce - bf}{ae - bd}$$
 Both need $ae - bd \neq 0$. Check with $2x + 3y = 4$, $5x + 6y = 7$: $x = \frac{(4)(6) - (3)(7)}{(2)(6) - (3)(5)} = \frac{3}{-3} = -1$ and $y = \frac{(2)(7) - (4)(5)}{-3} = \frac{-6}{-3} = 2$.
 
 </details>

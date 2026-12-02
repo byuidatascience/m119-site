@@ -132,7 +132,7 @@ For a function $f(x,y)$ of two independent variables, the 4 second order partial
 - $(f_x)_x = f_{xx} = \dfrac{\partial}{\partial x}\left(\dfrac{\partial f}{\partial x}\right) = \dfrac{\partial^2 f}{\partial x^2}$,
 - $(f_y)_y = f_{yy} = \dfrac{\partial}{\partial y}\left(\dfrac{\partial f}{\partial y}\right) = \dfrac{\partial^2 f}{\partial y^2}$,
 - $(f_x)_y = f_{xy} = \dfrac{\partial}{\partial y}\left(\dfrac{\partial f}{\partial x}\right) = \dfrac{\partial^2 f}{\partial y \partial x}$, and
-- $(f_y)_x = f_{yx} = \dfrac{\partial}{\partial x}\left(\dfrac{\partial f}{\partial y}\right) = \dfrac{\partial^2 f}{\partial x \partial y}$.
+- $(f_y)_x = f_{yx} = \dfrac{\partial}{\partial x}\left(\dfrac{\partial f}{\partial y}\right) = \dfrac{\partial^2 f}{\partial x \partial y}$
 
 </details>
 
@@ -148,7 +148,7 @@ We have
 - $f_{xx} = 2$,
 - $f_{yy} = 10$,
 - $f_{xy} = -3$, and
-- $f_{yx} = -3$.
+- $f_{yx} = -3$
 
 </details>
 
@@ -164,7 +164,7 @@ The second partial are
 $g_{xx} = \frac{\partial}{\partial x}(6\pi(\pi x - \frac{1}{5}y)) = 6\pi^2$, 
 $g_{yy} = \frac{\partial}{\partial y}(-\frac{6}{5}(\pi x - \frac{1}{5}y)) = \frac{6}{25}$, 
 $g_{xy} = \frac{\partial}{\partial y}(6\pi(\pi x - \frac{1}{5}y)) = -\frac{6\pi}{5}$, and 
-$g_{yx} = \frac{\partial}{\partial x}(-\frac{6}{5}(\pi x - \frac{1}{5}y)) = -\frac{6\pi}{5}$.
+$g_{yx} = \frac{\partial}{\partial x}(-\frac{6}{5}(\pi x - \frac{1}{5}y)) = -\frac{6\pi}{5}$
 
 </details>
  

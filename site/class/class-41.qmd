@@ -100,13 +100,13 @@ Let $g(x) = \begin{cases}e^{-x/2} & x \geq 0\\ 0 & \text{otherwise}\end{cases}$.
 <summary>Solution</summary>
 
 a. The area under $g$ is $\ds \int_0^\infty e^{-x/2} dx = 2$, so $k = \frac{1}{2}$ and
-$f(x) = \begin{cases}\frac{1}{2}e^{-x/2} & x \geq 0\\ 0 & \text{otherwise}\end{cases}$.
+$f(x) = \begin{cases}\frac{1}{2}e^{-x/2} & x \geq 0\\ 0 & \text{otherwise}\end{cases}$
 
 b. $\ds E[X] = \int_0^\infty x \left(\tfrac{1}{2}e^{-x/2}\right) dx = 2$ and
-$\ds Var[X] = \int_0^\infty (x-2)^2 \left(\tfrac{1}{2}e^{-x/2}\right) dx = 4$.
+$\ds Var[X] = \int_0^\infty (x-2)^2 \left(\tfrac{1}{2}e^{-x/2}\right) dx = 4$
 
 c. $\ds P(X\leq 1) = \int_0^1 \tfrac{1}{2}e^{-x/2} dx = 1 - e^{-1/2} \approx 0.3935$ and
-$\ds P(X\leq 2) = \int_0^2 \tfrac{1}{2}e^{-x/2} dx = 1 - e^{-1} \approx 0.6321$.
+$\ds P(X\leq 2) = \int_0^2 \tfrac{1}{2}e^{-x/2} dx = 1 - e^{-1} \approx 0.6321$
 
 d. $\ds F(x) = \int_0^x \tfrac{1}{2}e^{-t/2} dt = 1 - e^{-x/2}$ for $x \geq 0$ (and $F(x) = 0$ for $x < 0$).
 
@@ -168,7 +168,7 @@ b. $\displaystyle E[X] = \int_0^\infty x\,\lambda e^{-\lambda x}\,dx = \frac{1}{
 
 c. $\displaystyle F(x) = \int_0^x \lambda e^{-\lambda t}\,dt = 1 - e^{-\lambda x}$ for $x \geq 0$ (and $F(x) = 0$ for $x < 0$).
 
-d. $F'(x) = -e^{-\lambda x}\cdot(-\lambda) = \lambda e^{-\lambda x} = f(x)$.
+d. $F'(x) = -e^{-\lambda x}\cdot(-\lambda) = \lambda e^{-\lambda x} = f(x)$
 
 ```mathematica
 $Assumptions = \[Lambda] > 0;
@@ -418,13 +418,13 @@ provided the limit exists. If the limit exists, we say that $f$ is integrable on
 </details>
 
 - Given $a < c < k < b$, <br>
-$\int_a^b f(x) dx = \int_a^c f(x) dx + \int_c^k f(x) dx + \int_k^b f(x) dx$.
+$\int_a^b f(x) dx = \int_a^c f(x) dx + \int_c^k f(x) dx + \int_k^b f(x) dx$
     - Note this property also holds when the inequality $a < c < k < b$ does not hold as long as $f(x)$ is integrable (can be integrated) for all the necessary intervals.
 
-- $\int_a^b f(x)dx = -\int_b^a f(x)dx$.
+- $\int_a^b f(x)dx = -\int_b^a f(x)dx$
     - One way to think about this property is that if the width for the "infinite" rectangles you are adding up are all negative for the definite integral on the right-hand side of the equation.
 
-- $\int_a^a f(x)dx = 0$.
+- $\int_a^a f(x)dx = 0$
     - Note this is related to the concept that $P(X = c) = 0$ for all values of $c$ when $X$ is a continuous random variable.
 
 - $\int_a^b cf(x)dx = c\int_a^b f(x) dx$
