@@ -84,9 +84,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-b348d5b559a602027a1f18095d1d555f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-0e17675272a535aa3c3bd6a0e2baa421.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -541,8 +541,9 @@ window.Quarto = {
 <h3 class="anchored" data-anchor-id="change-of-variables">Change of Variables</h3>
 <p>Recall: We use the symbol, <span class="math inline">\(\int f(x) dx\)</span>, to represent the collection of all antiderivatives of the function <span class="math inline">\(f(x)\)</span>. Remember antiderivative means “undo” the derivative.</p>
 <p>We also read <span class="math inline">\(\int f(x) dx\)</span> as “the indefinite integral of <span class="math inline">\(f\)</span>”.</p>
-<p>Evaluate each indefinite integral. - <span class="math inline">\(\int (5x^2 + 1)^3 10x dx\)</span></p>
+<p>Evaluate each indefinite integral.</p>
 <ul>
+<li><p><span class="math inline">\(\int (5x^2 + 1)^3 10x dx\)</span></p></li>
 <li><p><span class="math inline">\(\int \frac{t}{\sqrt{t^2 - 1}} dt\)</span></p></li>
 <li><p><span class="math inline">\(\int \frac{t + 2t^2}{\sqrt{t}} dt\)</span></p></li>
 <li><p><span class="math inline">\(\int (5-x)^2 dx\)</span></p></li>
@@ -555,9 +556,10 @@ window.Quarto = {
 <li>Consider <span class="math inline">\(\int (7-x)^2 dx\)</span>.
 <ul>
 <li>Compute by hand, using substitution, to obtain <span class="math inline">\(\int (7-x)^2 dx = -\frac{1}{3}(7-x)^3 + C\)</span></li>
-<li>Compute in Mathematica to obtain <span class="math inline">\(\int (7-x)^2 dx = \frac{1}{3}x^3 - 7x^2 + 49x +C\)</span>. Does Mathematica remember the <span class="math inline">\(+C\)</span>? Here are some code examples that can help you make comparisons in Mathematica.</li>
+<li>Compute in Mathematica to obtain <span class="math inline">\(\int (7-x)^2 dx = \frac{1}{3}x^3 - 7x^2 + 49x +C\)</span>. Does Mathematica remember the <span class="math inline">\(+C\)</span>?</li>
 </ul></li>
 </ul>
+<p>Here are some code examples that can help you make comparisons in Mathematica.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>MyAnswer <span class="ex">=</span> <span class="sc">-</span><span class="dv">1</span><span class="sc">/</span><span class="dv">3</span><span class="sc">*</span>(<span class="dv">7</span> <span class="sc">-</span> <span class="fu">x</span>)<span class="sc">^</span><span class="dv">3</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>MathmaticaAnswer <span class="ex">=</span> <span class="fu">Integrate</span><span class="op">[</span>(<span class="dv">7</span> <span class="sc">-</span> <span class="fu">x</span>)<span class="sc">^</span><span class="dv">2</span><span class="op">,</span> <span class="fu">x</span><span class="op">]</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">Expand</span><span class="op">[</span>MyAnswer<span class="op">]</span></span>
@@ -569,8 +571,9 @@ window.Quarto = {
 <ul>
 <li><p>Consider <span class="math inline">\(\int x(x-1)^3 dx\)</span>. Compute the integral by hand, and then with Mathematica. Compare the solutions, and verify that their difference is a constant.</p></li>
 <li><p>Consider <span class="math inline">\(\int \frac{y}{(y+1)^4} dy\)</span>. Compute the integral by hand, and then with Mathematica. Compare the solutions, and verify that their difference is a constant.</p></li>
-<li><p>Consider <span class="math inline">\(\int \frac{1}{x^2 + 8} dx\)</span>. Computing the integral in Mathematica, and then plot the result. The ArcTan function may be new or many of us. The function <span class="math inline">\(f(x) = \tan^{-1}(x)\)</span> is called the arctangent function or inverse tangent function. The domain of the inverse tangent function is all real numbers. The range of the inverse tangent is $ ( -, ) $. We could use the following code to plot <span class="math inline">\(f(x) = \arctan(x)\)</span> in R.</p></li>
+<li><p>Consider <span class="math inline">\(\int \frac{1}{x^2 + 8} dx\)</span>. Computing the integral in Mathematica, and then plot the result. The ArcTan function may be new or many of us. The function <span class="math inline">\(f(x) = \tan^{-1}(x)\)</span> is called the arctangent function or inverse tangent function. The domain of the inverse tangent function is all real numbers. The range of the inverse tangent is $ ( -, ) $.</p></li>
 </ul>
+<p>We could use the following code to plot <span class="math inline">\(f(x) = \arctan(x)\)</span> in R.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>inpt <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="sc">-</span><span class="dv">25</span>,<span class="dv">30</span>,<span class="fl">0.1</span>)</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">par</span>(<span class="at">mar=</span><span class="fu">c</span>(<span class="fl">2.5</span>,<span class="fl">2.5</span>,<span class="fl">0.25</span>,<span class="fl">0.25</span>))</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(inpt,<span class="fu">atan</span>(inpt),<span class="at">type=</span><span class="st">'l'</span>,<span class="at">ylim=</span><span class="fu">c</span>(<span class="sc">-</span><span class="dv">5</span>,<span class="dv">5</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -582,7 +585,17 @@ window.Quarto = {
 <p>Work on the chalkboard as you complete these activities and exercises, and pass the chalk as you finish each one. Leave up your work so that you can compare your answers with your neighbors. If you notice an answer differs from a neighboring group’s, then have a discussion with them.</p>
 <section id="computing-integrals-with-a-cas-computer-algebra-system" class="level3">
 <h3 class="anchored" data-anchor-id="computing-integrals-with-a-cas-computer-algebra-system">Computing Integrals with a CAS (Computer Algebra System)</h3>
-<p>Calculate each of the following indefinite integrals using Mathematica. When you are writing answers for indefinite integrals, <strong>don’t for get your “+C”</strong>. Along the way, you should encounter some new functions you’ve never seen before. - <span class="math inline">\(\int \frac{dx}{x^3 + 4x} = \int \frac{1}{x^3 + 4x} dx\)</span> - <span class="math inline">\(\int \frac{x^2}{2+4x} dx\)</span> - <span class="math inline">\(\int x^2 \ln x dx\)</span> - <span class="math inline">\(\int_{-2}^2 \frac{1}{x^2 + 25} dx\)</span> - <span class="math inline">\(\int_4^6 \frac{3}{32}x^2(x-4) dx\)</span> - <span class="math inline">\(\int_1^2 e^{-x^2} dx\)</span> (After typing this in and getting a wierd answer, try using N[ ] to get an approximate answer.) - <span class="math inline">\(\int \frac{5}{\sqrt{x^2 + 25}} dx\)</span> - <span class="math inline">\(\int_{-2}^2 \frac{5}{\sqrt{x^2 + 25}} dx\)</span></p>
+<p>Calculate each of the following indefinite integrals using Mathematica. When you are writing answers for indefinite integrals, <strong>don’t for get your “+C”</strong>. Along the way, you should encounter some new functions you’ve never seen before.</p>
+<ul>
+<li><span class="math inline">\(\int \frac{dx}{x^3 + 4x} = \int \frac{1}{x^3 + 4x} dx\)</span></li>
+<li><span class="math inline">\(\int \frac{x^2}{2+4x} dx\)</span></li>
+<li><span class="math inline">\(\int x^2 \ln x dx\)</span></li>
+<li><span class="math inline">\(\int_{-2}^2 \frac{1}{x^2 + 25} dx\)</span></li>
+<li><span class="math inline">\(\int_4^6 \frac{3}{32}x^2(x-4) dx\)</span></li>
+<li><span class="math inline">\(\int_1^2 e^{-x^2} dx\)</span> (After typing this in and getting a wierd answer, try using N[ ] to get an approximate answer.)</li>
+<li><span class="math inline">\(\int \frac{5}{\sqrt{x^2 + 25}} dx\)</span></li>
+<li><span class="math inline">\(\int_{-2}^2 \frac{5}{\sqrt{x^2 + 25}} dx\)</span></li>
+</ul>
 <p><a id="Prep"></a></p>
 </section>
 </section>

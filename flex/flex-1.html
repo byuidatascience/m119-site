@@ -84,9 +84,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-b348d5b559a602027a1f18095d1d555f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-0e17675272a535aa3c3bd6a0e2baa421.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -606,7 +606,17 @@ Key Characteristics of Exponential Function
 <summary>
 Properties of Exponents
 </summary>
-<p>If <span class="math inline">\(a &gt; 0\)</span>, <span class="math inline">\(b &gt;0\)</span>, and <span class="math inline">\(m\)</span> and <span class="math inline">\(n\)</span> are any real number, then - <span class="math inline">\(a^m \cdot a^n = a^{m+n}\)</span> - <span class="math inline">\(\frac{a^m}{a^n} = a^{m-n}\)</span> - <span class="math inline">\((a^m)^n = a^{mn}\)</span> - <span class="math inline">\(\frac{1}{a^n} = a^{-n}\)</span> - <span class="math inline">\(\sqrt[n]{a} = a^{1/n}\)</span> - <span class="math inline">\(\sqrt[n]{a^m} = a^{m/n}\)</span> - <span class="math inline">\(a^m \cdot b^m = (a \cdot b)^m\)</span> - <span class="math inline">\(\frac{a^m}{b^m} = \left(\frac{a}{b}\right)^m\)</span></p>
+<p>If <span class="math inline">\(a &gt; 0\)</span>, <span class="math inline">\(b &gt;0\)</span>, and <span class="math inline">\(m\)</span> and <span class="math inline">\(n\)</span> are any real number, then</p>
+<ul>
+<li><span class="math inline">\(a^m \cdot a^n = a^{m+n}\)</span></li>
+<li><span class="math inline">\(\frac{a^m}{a^n} = a^{m-n}\)</span></li>
+<li><span class="math inline">\((a^m)^n = a^{mn}\)</span></li>
+<li><span class="math inline">\(\frac{1}{a^n} = a^{-n}\)</span></li>
+<li><span class="math inline">\(\sqrt[n]{a} = a^{1/n}\)</span></li>
+<li><span class="math inline">\(\sqrt[n]{a^m} = a^{m/n}\)</span></li>
+<li><span class="math inline">\(a^m \cdot b^m = (a \cdot b)^m\)</span></li>
+<li><span class="math inline">\(\frac{a^m}{b^m} = \left(\frac{a}{b}\right)^m\)</span></li>
+</ul>
 </details>
 <details>
 <summary>
@@ -653,27 +663,78 @@ Key Characteristics of Logarithmic Function
 <summary>
 Properties of Logarithms
 </summary>
-<p>If <span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(b &gt; 0\)</span>, <span class="math inline">\(c &gt; 0\)</span>, <span class="math inline">\(b \neq 1\)</span>, and <span class="math inline">\(n\)</span> is any real number, then - <span class="math inline">\(\log_b b^x = x\)</span> and <span class="math inline">\(b^{\log_b x} = x\)</span> (inverse property) - Special Cases - <span class="math inline">\(\log_b b = \log_b b^1 = 1\)</span> - <span class="math inline">\(\log_b 1 = \log_b b^0 = 0\)</span> - <span class="math inline">\(\log_b(ac) = \log_b(a) + \log_b(c)\)</span> (product property) - <span class="math inline">\(\log_b\left(\frac{a}{c}\right) = \log_b(a) - \log_b(c)\)</span> (quotient property) - <span class="math inline">\(\log_b(a^n) = n\log_b(a)\)</span> (power property)</p>
+<p>If <span class="math inline">\(a&gt;0\)</span>, <span class="math inline">\(b &gt; 0\)</span>, <span class="math inline">\(c &gt; 0\)</span>, <span class="math inline">\(b \neq 1\)</span>, and <span class="math inline">\(n\)</span> is any real number, then</p>
+<ul>
+<li><span class="math inline">\(\log_b b^x = x\)</span> and <span class="math inline">\(b^{\log_b x} = x\)</span> (inverse property)
+<ul>
+<li>Special Cases
+<ul>
+<li><span class="math inline">\(\log_b b = \log_b b^1 = 1\)</span></li>
+<li><span class="math inline">\(\log_b 1 = \log_b b^0 = 0\)</span></li>
+</ul></li>
+</ul></li>
+<li><span class="math inline">\(\log_b(ac) = \log_b(a) + \log_b(c)\)</span> (product property)</li>
+<li><span class="math inline">\(\log_b\left(\frac{a}{c}\right) = \log_b(a) - \log_b(c)\)</span> (quotient property)</li>
+<li><span class="math inline">\(\log_b(a^n) = n\log_b(a)\)</span> (power property)</li>
+</ul>
 </details>
 <p><span class="math inline">\(\huge{\text{Logs turn multiplication into addtion!}}\)</span></p>
 </section>
 <section id="group-meeting" class="level2">
 <h2 class="anchored" data-anchor-id="group-meeting">Group Meeting</h2>
-<p>General Instructions - Give each group member a several minutes to share.</p>
+<p>General Instructions</p>
+<ul>
+<li>Give each group member a several minutes to share.</li>
+</ul>
 <section id="activity---logs-with-prod-and-sum-notation" class="level3">
 <h3 class="anchored" data-anchor-id="activity---logs-with-prod-and-sum-notation">Activity - Logs with <span class="math inline">\(\prod\)</span> and <span class="math inline">\(\sum\)</span> notation</h3>
-<p>Write in expanded form. - <span class="math inline">\(\prod_{m=1}^2(mx + 1)\)</span> - <span class="math inline">\(\prod_{m=1}^3(mx + 1)\)</span> - <span class="math inline">\(\sum_{m=1}^3(mx + 1)\)</span> - <span class="math inline">\(\sum_{m=1}^3\ln(mx + 1)\)</span> - <span class="math inline">\(\sum_{m=1}^3(x_m + 1)\)</span> - <span class="math inline">\(\sum_{m=1}^3\ln(x_m + 1)\)</span></p>
-<p>Rewrite the following expressions using log properties. - <span class="math inline">\(\ln \left(\prod_{m=1}^2(mx + 1)\right)\)</span> - <span class="math inline">\(\ln \left(\prod_{m=1}^7(mx + 1)\right)\)</span> - <span class="math inline">\(\ln \left(\prod_{i=1}^5((y_i - 3)^2) \right)\)</span> - <span class="math inline">\(\ln \left(\prod_{i=1}^n((ax_i+b-y_i)^2) \right)\)</span></p>
+<p>Write in expanded form.</p>
+<ul>
+<li><span class="math inline">\(\prod_{m=1}^2(mx + 1)\)</span></li>
+<li><span class="math inline">\(\prod_{m=1}^3(mx + 1)\)</span></li>
+<li><span class="math inline">\(\sum_{m=1}^3(mx + 1)\)</span></li>
+<li><span class="math inline">\(\sum_{m=1}^3\ln(mx + 1)\)</span></li>
+<li><span class="math inline">\(\sum_{m=1}^3(x_m + 1)\)</span></li>
+<li><span class="math inline">\(\sum_{m=1}^3\ln(x_m + 1)\)</span></li>
+</ul>
+<p>Rewrite the following expressions using log properties.</p>
+<ul>
+<li><span class="math inline">\(\ln \left(\prod_{m=1}^2(mx + 1)\right)\)</span></li>
+<li><span class="math inline">\(\ln \left(\prod_{m=1}^7(mx + 1)\right)\)</span></li>
+<li><span class="math inline">\(\ln \left(\prod_{i=1}^5((y_i - 3)^2) \right)\)</span></li>
+<li><span class="math inline">\(\ln \left(\prod_{i=1}^n((ax_i+b-y_i)^2) \right)\)</span></li>
+</ul>
 <p><span class="math inline">\(\huge{\text{Logs turn multiplication into addtion!}}\)</span></p>
 </section>
 <section id="activity---practice-with-logarithms" class="level3">
 <h3 class="anchored" data-anchor-id="activity---practice-with-logarithms">Activity - Practice with Logarithms</h3>
-<p>Use R to plot the functions <span class="math inline">\(f(x) = 2^x\)</span>, <span class="math inline">\(g(x) = e^x\)</span>, and <span class="math inline">\(h(x) = 10^x\)</span>. Then answer the following questions. - What is the domain of an exponential function? - What is the range of an exponential function? - Give an example of a power function. What is the difference between a power function and an exponential function?</p>
-<p>Use R to plot the function <span class="math inline">\(F(x) = \log_2(x)\)</span>, <span class="math inline">\(G(x) = \ln(x)\)</span>, and <span class="math inline">\(H(x) = \log(x)\)</span>. Then answer the following questions. - What is the domain of a logarithmic function? - What is the range of a logarithmic function?</p>
+<p>Use R to plot the functions <span class="math inline">\(f(x) = 2^x\)</span>, <span class="math inline">\(g(x) = e^x\)</span>, and <span class="math inline">\(h(x) = 10^x\)</span>. Then answer the following questions.</p>
+<ul>
+<li>What is the domain of an exponential function?</li>
+<li>What is the range of an exponential function?</li>
+<li>Give an example of a power function. What is the difference between a power function and an exponential function?</li>
+</ul>
+<p>Use R to plot the function <span class="math inline">\(F(x) = \log_2(x)\)</span>, <span class="math inline">\(G(x) = \ln(x)\)</span>, and <span class="math inline">\(H(x) = \log(x)\)</span>. Then answer the following questions.</p>
+<ul>
+<li>What is the domain of a logarithmic function?</li>
+<li>What is the range of a logarithmic function?</li>
+</ul>
 </section>
 <section id="activity---solving-equations" class="level3">
 <h3 class="anchored" data-anchor-id="activity---solving-equations">Activity - Solving Equations</h3>
-<p>Solve the following equations for <span class="math inline">\(x\)</span>. Write down the exact answer and decimal approximation (round to 4 decimal places). - <span class="math inline">\(\ln(4x-2) = 5\)</span> - <span class="math inline">\(\log(5x-30) = 1\)</span> - <span class="math inline">\(9^x = 49\)</span> - <span class="math inline">\(2^x = 56\)</span> - <span class="math inline">\(-2\log_5(7x) = 2\)</span> - <span class="math inline">\(\log_3(x-3) - 4 = 12\)</span> - <span class="math inline">\(\log_2(x-1) + \log_2(x+5) = 4\)</span> - <span class="math inline">\(e^{x-1}-5 = 5\)</span> - <span class="math inline">\(3(4^{2-5x})-7=8\)</span> - <span class="math inline">\(\ln(x+5) + \ln(x) = \ln(12x)\)</span></p>
+<p>Solve the following equations for <span class="math inline">\(x\)</span>. Write down the exact answer and decimal approximation (round to 4 decimal places).</p>
+<ul>
+<li><span class="math inline">\(\ln(4x-2) = 5\)</span></li>
+<li><span class="math inline">\(\log(5x-30) = 1\)</span></li>
+<li><span class="math inline">\(9^x = 49\)</span></li>
+<li><span class="math inline">\(2^x = 56\)</span></li>
+<li><span class="math inline">\(-2\log_5(7x) = 2\)</span></li>
+<li><span class="math inline">\(\log_3(x-3) - 4 = 12\)</span></li>
+<li><span class="math inline">\(\log_2(x-1) + \log_2(x+5) = 4\)</span></li>
+<li><span class="math inline">\(e^{x-1}-5 = 5\)</span></li>
+<li><span class="math inline">\(3(4^{2-5x})-7=8\)</span></li>
+<li><span class="math inline">\(\ln(x+5) + \ln(x) = \ln(12x)\)</span></li>
+</ul>
 </section>
 </section>
 </section>
