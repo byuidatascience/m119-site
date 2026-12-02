@@ -21,11 +21,11 @@ $$g(x) =
 \end{cases},$$
 determine whether each statement is true or false. Be prepared to share your reasoning with your group.
 
-    - $\int_0^5 g(x)dx = 10$.
-    - $\int_0^5 g(x)dx = \int_0^3 g(x)dx + \int_3^{4.5} g(x)dx + \int_{4.5}^5 g(x)dx$.
-    - $\int_0^5 g(x)dx = \int_{-\infty}^0 g(x)dx + \int_0^5 g(x)dx + \int_5^{\infty} g(x)dx$.
-    - $\int_0^5 g(x)dx = \int_0^3 g(x)dx + \int_1^5 g(x)dx$.
-    - $\int_0^5 g(x)dx = \int_1^3 g(x)dx + \int_4^5 g(x)dx$.
+- $\int_0^5 g(x)dx = 10$
+- $\int_0^5 g(x)dx = \int_0^3 g(x)dx + \int_3^{4.5} g(x)dx + \int_{4.5}^5 g(x)dx$
+- $\int_0^5 g(x)dx = \int_{-\infty}^0 g(x)dx + \int_0^5 g(x)dx + \int_5^{\infty} g(x)dx$
+- $\int_0^5 g(x)dx = \int_0^3 g(x)dx + \int_1^5 g(x)dx$
+- $\int_0^5 g(x)dx = \int_1^3 g(x)dx + \int_4^5 g(x)dx$
 
 ### (2) Antiderivative Practice
 An **antiderivative** is a function that reverses what the derivative did, the result we get when we "undo" a derivative is called an antiderivative.

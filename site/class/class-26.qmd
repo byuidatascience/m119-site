@@ -35,6 +35,7 @@ Pick something from your prep today that you can share with your group in class.
 - State the value of $a_1$ that gives the location of the maximum of loglikelihood (or maximum loglikelihood).
     - Note: This is the same value that give the location of the maximum of the likelihood (or maximum likelihood).
 - Plot the lightbulb data (using the seed 123) along with the fitted model $f_1(t)$ on the same axes, updating the value you obtained for $a_1$. The code below may help you get started.
+    - Note: This is part of the required work for Project 2 Task 3.
 
 ```r
 rm(list=ls())
@@ -48,8 +49,6 @@ a1 <- 0.0002 #Will need to be updated
 plot(ti,yi)
 lines(ti,f1(ti,a1))
 ```
-
-    - Note: This is part of the required work for Project 2 Task 3.
 
 4. Consider the function $f(a) = 100 - \frac{1}{2}(300e^{-2}-400e^{-2}a)^2$. 
 
@@ -73,6 +72,7 @@ lines(ti,f1(ti,a1))
 - State the value of $a_1$ that gives the location of the maximum of loglikelihood (or maximum loglikelihood).
     - Note: This is the same value that give the location of the maximum of the likelihood (or maximum likelihood).
 - Plot the lightbulb data (using the seed 123) along with the fitted model $f_5(t)$ on the same axes, updating the value you obtained for $a_1$. The code below may help you get started.
+    - Note: This is part of the required work for Project 2 Task 3.
 
 ```r
 rm(list=ls())
@@ -86,8 +86,6 @@ a1 <- 0.0002 #Will need to be updated
 plot(ti,yi)
 lines(ti,f5(ti,a1))
 ```
-
-    - Note: This is part of the required work for Project 2 Task 3.
 
 <details>
 <summary>Prep Answers (seed=123 for #3 and #6)</summary>
