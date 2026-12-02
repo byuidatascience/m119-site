@@ -150,7 +150,7 @@ Let's look at a formal definition.
 <summary>Definition: Percentile</summary>
 
 A percentile is a number, $x_p$, that satisfies the equation $P(X \leq x_p) = \frac{p}{100}$. 
-In other words, a percentile is a number $x_p$ that satisfies the equation $F(x_p) = \frac{p}{100})$.
+In other words, a percentile is a number $x_p$ that satisfies the equation $F(x_p) = \frac{p}{100}$.
 
 - A percentile divides ordered values (outcomes of a random variable) into 100 equal groups (per 100).
 - A percentile is a number, $x_p$, such that $p$% of the values (outcomes of a random variable) are at or below this number.
