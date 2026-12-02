@@ -130,8 +130,8 @@ Things I wish I had.
 
 Suppose a class takes a test and there are three scores of 70, five scores of 85, one score of 90, and two scores of 95.  Let's calculate the mean class score, $\bar x$, three different ways to emphasize three ways of thinking about the mean. We'll emphasize the pattern of the calculation, rather than the final answer, so we'll write out each calculation completely first, before simplifying.
 
-1. We can compute the mean by adding 11 numbers together and dividing by the number of scores. This gives $$\bar x=\frac{\sum \text{value}}{\text{number of values}} = \frac{70+70+70+85+85+85+85+85+ 90+95+95}{11}\approx 83.18.$$
-2. We can compute the numerator of the fraction in the previous part by multiplying each score by how many times it occurs, rather than adding it in the sum that many times.  This gives $$\bar x=\frac{\sum (\text{value}\cdot\text{weight})}{\sum \text{weight}} = \frac{70(3)+85(5)+90(1)+95(2)}{3+5+1+2}\approx 83.18.$$
+1. We can compute the mean by adding 11 numbers together and dividing by the number of scores. This gives $$\bar x=\frac{\sum \text{value}}{\text{number of values}} = \frac{70+70+70+85+85+85+85+85+ 90+95+95}{11}\approx 83.18$$
+2. We can compute the numerator of the fraction in the previous part by multiplying each score by how many times it occurs, rather than adding it in the sum that many times.  This gives $$\bar x=\frac{\sum (\text{value}\cdot\text{weight})}{\sum \text{weight}} = \frac{70(3)+85(5)+90(1)+95(2)}{3+5+1+2}\approx 83.18$$
 3. We can compute $\bar x$ by splitting up the fraction in the previous part into the sum of four numbers.  We call this a ``weighted average'' because we are multiplying each score by a weight. Note that the sum of the weights is 1, as each weight is a proportion of the total scores. This gives $$\bar x=\sum (\text{value}\cdot\text{(% of stuff)}) = 70\frac{3}{11}+85\frac{5}{11}+90\frac{1}{11}+95\frac{2}{11}\approx 83.18.$$
 
 ### Exercises {-}
@@ -165,14 +165,14 @@ draw_pmf(x,num)
 
 Remember that we've imagined the $x$-axis as a tray holding these rectangles up. If we placed our finger under the point $x=4.5$, the larger rectangle would cause the tray to tilt to the right. At what point $\bar x$ would we place our finger to balance the system? We call this point the centroid of the system (technically this will only give us the $x$-coordinate of the centroid, but we'll continue to refer to it as the centroid). 
 
-* One way to tackle this problem is to think of the first rectangle as being two 1 by 1 rectangles, and second rectangle as four 1 by 1 rectangles. This means we have 6 total rectangles all with the same area. Note that $n_1=2$ of these rectangles are centered at $x_1=3$, while $n_2 =4$ of the rectangles are located at $x_2=6$.  We can just average together these 6 values, in any of the ways done in the previous section, to obtain $$\bar x = \frac{3+3+6+6+6+6}{6} = \frac{3(2)+6(4)}{6} = 3\left(\frac{2}{6}\right)+6\left(\frac{4}{6}\right)=5.$$
+* One way to tackle this problem is to think of the first rectangle as being two 1 by 1 rectangles, and second rectangle as four 1 by 1 rectangles. This means we have 6 total rectangles all with the same area. Note that $n_1=2$ of these rectangles are centered at $x_1=3$, while $n_2 =4$ of the rectangles are located at $x_2=6$.  We can just average together these 6 values, in any of the ways done in the previous section, to obtain $$\bar x = \frac{3+3+6+6+6+6}{6} = \frac{3(2)+6(4)}{6} = 3\left(\frac{2}{6}\right)+6\left(\frac{4}{6}\right)=5$$
 
 If we place our finger under the $x$-axis at the centroid $\bar x = 5$, then the system is perfectly balanced. Here's a video that walks through this entire computation and visually shows the result using legos. 
 
 * [Watch the walkthrough video on Loom](https://www.loom.com/share/b16f6b4aa3dd4816812780272a35f2c1)
 
 The exercise above can be done with any number of rectangles. In general, the centroid of a bunch of objects with area $A_i$ whose individual centroids are located at $x_i$ is given by 
-$$\bar x = \frac{\sum x_iA_i}{\sum A_i}.$$ We can use this same geometric idea to locate the average exam score, from the opening example. With 4 rectangles centered at $x_1=70$, $x_2 = 85$, $x_3 = 90$, $x_4 = 95$, with areas $A_1 = 3$, $A_2 = 5$, $A_3 = 1$, $A_4 = 2$, the picture below shows the geometric object whose centroid is given by $\bar x \approx 83.18$. 
+$$\bar x = \frac{\sum x_iA_i}{\sum A_i}$$ We can use this same geometric idea to locate the average exam score, from the opening example. With 4 rectangles centered at $x_1=70$, $x_2 = 85$, $x_3 = 90$, $x_4 = 95$, with areas $A_1 = 3$, $A_2 = 5$, $A_3 = 1$, $A_4 = 2$, the picture below shows the geometric object whose centroid is given by $\bar x \approx 83.18$. 
 
 ```{r}
 x <- c(70,85,90,95)
@@ -189,7 +189,7 @@ draw_pmf(x,num)
 ```
 
 If we ignore the $y$-axis, this second image looks almost identical to the first, and has the exact same centroid along the $x$-axis.
-With a total area of $\sum A_i = 1$, the centroid formula simplifies to $$\bar x = \frac{\sum x_i A_i}{\sum A_i} = \frac{\sum x_i A_i}{1} = \sum x_i A_i.$$ 
+With a total area of $\sum A_i = 1$, the centroid formula simplifies to $$\bar x = \frac{\sum x_i A_i}{\sum A_i} = \frac{\sum x_i A_i}{1} = \sum x_i A_i$$ 
 We use the word centroid when referring to a geometric center. In the next section, we'll start calling this the expected value of a random variable, written $\text{E}[X]$ (or $\mu$). 
 
 
@@ -226,11 +226,11 @@ draw_pmf(x,p)
 ```
 Note that in the graph above, we've given each rectangle a width of 1 unit so that areas match probabilities. To connect this theoretical model to something physical, we can think of this graphical representation as a target, made by sewing 4 different length rectangles to the $x$-axis. 
 The centroid of said target is located directly in the center of the graph at $x=1.5$. We can obtain this via the computation 
-$$\bar x = \sum x_i A_i = 0(\frac{1}{8})+1(\frac{3}{8})+2(\frac{3}{8})+3(\frac{1}{8}) = 1.5.$$
+$$\bar x = \sum x_i A_i = 0(\frac{1}{8})+1(\frac{3}{8})+2(\frac{3}{8})+3(\frac{1}{8}) = 1.5$$
 
 We computed the above in the context of a physical target, and the word centroid and symbol $\bar x$ are appropriate in this context.  For a random variable, the vocabulary and notation change, but the computations are the same.
 
-> The **expected value** of a discrete random variable $X$ with outcomes $x_i$ having probability $p_i$ is given by $$\text{E}[X] = \sum x_i p_i.$$
+> The **expected value** of a discrete random variable $X$ with outcomes $x_i$ having probability $p_i$ is given by $$\text{E}[X] = \sum x_i p_i$$
 
 We compute the expected value below for the random variable $X$ representing tossing 3 coins and counting the number of heads.
 
@@ -241,7 +241,7 @@ sum(x*p)
 ```
 
 The expected value of a random variable provides a measure of what would happen if we repeated something many times, and then averaged the results.  If we were to run this experiment 8 million times, then about 1 million times we would have 0 heads, 3 million times we'd have 1 head, 3 million times we'd have 2 heads, and 1 million times we'd have 3 heads.  The mean of these values is 
-$$\bar x = 0(\frac{1000000}{8000000}) + 1(\frac{3000000}{8000000}) + 2(\frac{3000000}{8000000}) + 3(\frac{1000000}{8000000}).$$
+$$\bar x = 0(\frac{1000000}{8000000}) + 1(\frac{3000000}{8000000}) + 2(\frac{3000000}{8000000}) + 3(\frac{1000000}{8000000})$$
 This simplifies to the same computation we had before, resulting in $\bar x = 1.5$  When we write $\text{E}[x]$ instead of $\bar x$, we're referring to a distribution average. We can think of this as a limit of averages as we increase the number of times we repeat an experiment. We use $\bar x$ to represent a sample mean (or mean of the data) and $\text{E}[X]$ to represent the population mean (or mean of the distribution).
 
 Before we move on to the next example, let's pause and notice another key fact about all discrete random variables. 
@@ -328,7 +328,7 @@ tbl <- data.frame(outcome=x, prob = p, CDF = cdf)
 kable(tbl,  align = "c")
 draw_pmf(x,p)
 ```
-From the table above, we quickly see that $F_Y(18) = P(Y\leq 18)= 0.777778$, with exact value $F_Y(18) = \frac{7}{9}$. Because 19 is not a possible product of two dice, we know that $$P(Y\geq 20)=1-P(Y<20) =1-P(Y\leq 18)= 1-\frac79 = 2/9.$$ 
+From the table above, we quickly see that $F_Y(18) = P(Y\leq 18)= 0.777778$, with exact value $F_Y(18) = \frac{7}{9}$. Because 19 is not a possible product of two dice, we know that $$P(Y\geq 20)=1-P(Y<20) =1-P(Y\leq 18)= 1-\frac79 = 2/9$$ 
 
 We now have the details we need to examine the gambling game represented by the random variable $X$, since we now have $P(X=-1) = \frac{7}{9}$ and $P(X=3) = \frac{2}{9}$. 
 
@@ -508,7 +508,7 @@ Each spot on the target has the same probability of being hit as any other. When
     a. Explain why $P(X\leq 2.5) = 1/4$. 
     b. Compute $P(X > 2.5)$. 
 3. Find a value $k$ so that the area of the target that lies under the function $f(x) = kg(x)$ is equal to 1. This is our normalized target function. [Solution: $k=\frac{2}{25} = 0.08$. How does this connect to the first question.]
-4. The fact that $P(X\leq 2.5) = 1/4$ means the cumulative distribution function (CDF) of $X$ has the value $$F(2.5) = P(X\leq 2.5) =  \frac{1}{4}.$$ 
+4. The fact that $P(X\leq 2.5) = 1/4$ means the cumulative distribution function (CDF) of $X$ has the value $$F(2.5) = P(X\leq 2.5) =  \frac{1}{4}$$ 
     a. Verify that  $F(1) = \frac{1}{25}$ and $F(2)=\frac{4}{25}$. 
     b. Compute $F(3)$ and $F(4)$. 
     c. What are $F(5)$ and $F(6)$?
@@ -572,7 +572,7 @@ Let $g(x)=\begin{cases}5x^2 & 0\leq x\leq 2\\ 0 &\text{otherwise}\end{cases}$. C
 
 ## Probability Density Functions
 
-In all three of the preceding examples, we started with a function $g(x)$ and considered the random variable $X$ that arose from selecting the $x$-coordinate of a point randomly chosen from the area under the function $g(x)$.  We then computed the cumulative distribution function $F(x)$ of $X$, as well as created a normalized target function $f(x) = kg(x)$ by selecting a value for $k$ so that the area under $kg(x)$ equaled 1.  In all cases, we found that the derivative of the cumulative distribution function equaled the normalized target function, in other words $$F'(x) = kg(x) = f(x).$$ In all these examples, we started with a given target function and then computed $F(x)$ from it. In practice, we'll start with a given random variable $X$, from which we have the cumulative distribution function $F(x) = P(X\leq x)$. Taking the derivative of the CDF gives us a function $f(x) = F'(x)$ that we can think of as a normalized target function. This leads to the following definition. 
+In all three of the preceding examples, we started with a function $g(x)$ and considered the random variable $X$ that arose from selecting the $x$-coordinate of a point randomly chosen from the area under the function $g(x)$.  We then computed the cumulative distribution function $F(x)$ of $X$, as well as created a normalized target function $f(x) = kg(x)$ by selecting a value for $k$ so that the area under $kg(x)$ equaled 1.  In all cases, we found that the derivative of the cumulative distribution function equaled the normalized target function, in other words $$F'(x) = kg(x) = f(x)$$ In all these examples, we started with a given target function and then computed $F(x)$ from it. In practice, we'll start with a given random variable $X$, from which we have the cumulative distribution function $F(x) = P(X\leq x)$. Taking the derivative of the CDF gives us a function $f(x) = F'(x)$ that we can think of as a normalized target function. This leads to the following definition. 
 
 > The **probability density** function f(x) of a random variable $X$ with cumulative distribution function $F(x)$ is the derivative of $F(x)$. 
 
@@ -790,7 +790,7 @@ From here on out we'll use $f(x)$ to represent any function, not just normalized
 
 ## Riemann Sums
 In the previous section we approximated the area under a function $f(x)$ from $a\leq x \leq b$ by using rectangles. We chose the number $n$ of equal width rectangles which gave the width as $\Delta x = \frac{b-a}{n}$. We then chose the height of each rectangle to be the value of the function at the midpoint $x_i$ of the rectangle. The area of each rectangle is hence $A_i = f(x_i)\Delta x$. Our approximation for the area is then the sum of these values, namely 
-$$\sum_{i=1}^n A_i = \sum_{i=1}^n f(x_i)\Delta x.$$ 
+$$\sum_{i=1}^n A_i = \sum_{i=1}^n f(x_i)\Delta x$$ 
 This sum is an example of a more general concept, namely a Riemann sum.
 
 > Let $f(x)$ be defined on $a\leq x\leq b$. Let $n$ be a positive integer, and divide the interval $[a,b]$ into $n$ subintervals of equal width. From each subinterval choose a point $x_i$. We call $$\sum_{i=1}^n f(x_i)\Delta x$$ a Riemann sum for $f$.
@@ -919,7 +919,7 @@ n&\sum_{i=1}^nf(x_i)\Delta x\\ \hline
 100000& 15.99992
 \end{array}$$
 From this table it appears that 
-$$\lim_{n\to \infty }\sum_{i=1}^nf(x_i)\Delta x = 16.$$
+$$\lim_{n\to \infty }\sum_{i=1}^nf(x_i)\Delta x = 16$$
 By computing a limit of Riemann sums we were able to extract the exact area of $A = 16$. A limit of Riemann sums we call a definite integral. 
 
 > For a fuction $f(x)$ defined on $a\leq x\leq b$, the definite integral of $f$ from $a$ to $b$ is $$\int_a^b f(x) dx = \lim_{n\to \infty }\sum_{i=1}^nf(x_i)\Delta x,$$ provided the limit exists. If the limit exists, we say that $f$ is integrable on $[a,b]$. 
@@ -981,10 +981,10 @@ Verify each of the following with Mathematica.
 
 The last two examples above show that  for a function with various inputs, such as $f(c,x) = cx^2$, specifying which variable is the variable of integration matters. 
 
-Consider now the function $$f(x) = \begin{cases}3x & 0\leq x \leq 2\\ 0 &\text{otherwise}\end{cases}.$$ 
-This function is defined for all real numbers, but is only nonzero for $0\leq x \leq 2$.  To compute $\displaystyle\int_{0}^{5} f(x) dx$, we note that $f(x) = 0$ for $2\leq x\leq 5$, and as such $$\displaystyle\int_{0}^{5} f(x) dx = \displaystyle\int_{0}^{2} f(x) dx = \displaystyle\int_{0}^{2} 3x dx = 6.$$
+Consider now the function $$f(x) = \begin{cases}3x & 0\leq x \leq 2\\ 0 &\text{otherwise}\end{cases}$$ 
+This function is defined for all real numbers, but is only nonzero for $0\leq x \leq 2$.  To compute $\displaystyle\int_{0}^{5} f(x) dx$, we note that $f(x) = 0$ for $2\leq x\leq 5$, and as such $$\displaystyle\int_{0}^{5} f(x) dx = \displaystyle\int_{0}^{2} f(x) dx = \displaystyle\int_{0}^{2} 3x dx = 6$$
 The last step of the computation we performed in Mathematica. In a similar fashion, with infinite limits we obtain the same result
-$$\displaystyle\int_{-\infty}^{\infty} f(x) dx = \displaystyle\int_{0}^{2} f(x) dx = \displaystyle\int_{0}^{2} 3x dx = 6.$$
+$$\displaystyle\int_{-\infty}^{\infty} f(x) dx = \displaystyle\int_{0}^{2} f(x) dx = \displaystyle\int_{0}^{2} 3x dx = 6$$
 
 Consider now the function $$f(x;\lambda) = \lambda e^{-\lambda x} = 
 \begin{cases}\lambda e^{-\lambda x} & x\geq 0\\ 0 & x<0\end{cases},$$ 
@@ -1054,29 +1054,29 @@ With the definite integral defined, we now return our attention to probability a
 
 Note that if a function is zero everywhere except on an interval $a\leq x\leq b$, then the above simplifies to $\displaystyle\int_a^b f(x) dx = 1$. This same principle applies to the next 3 definitions. 
 
-> The **expected value** of a continuous random variable $X$ with probability density function $f(x)$ is $$\text{E}[X] = \int_{-\infty}^{\infty} x f(x) dx.$$ 
+> The **expected value** of a continuous random variable $X$ with probability density function $f(x)$ is $$\text{E}[X] = \int_{-\infty}^{\infty} x f(x) dx$$ 
 
-> The **variance** of a continuous random variable$X$ with probability density function $f(x)$ is $$\text{Var}[X] = \int_{-\infty}^{\infty} (x-\text{E}[X])^2 f(x) dx.$$ 
+> The **variance** of a continuous random variable$X$ with probability density function $f(x)$ is $$\text{Var}[X] = \int_{-\infty}^{\infty} (x-\text{E}[X])^2 f(x) dx$$ 
 
 > The **standard deviation** of a continuous random variable  $X$ with probability density function $f(x)$ is equal to the square root of the variance, so $\sigma_X = \sqrt{\text{Var}[X]}$. 
 
 When the context is clear, we'll drop the subscript an simply use $\sigma$ for the standard deviation.  
 
-Note that for a discrete random variable $X$ where outcome $x_i$ has probability $p_i$, we defined the expected value to be $\text{E}[X] = \sum x_i p_i$. For a continous random variable with probability *density* function $f(x)$, multiplying the density $f(x)$ by a length $dx$ gives a probability. Replacing $\sum$ with $\int_a^b$, then $x_i$ with $x$, and finally $p_i$ with $f(x)dx$ shows how $$\sum x_i p_i \quad\text{becomes}\quad \underbrace{\int_a^b}_{\sum} \underbrace{x}_{x_i}\underbrace{f(x) dx}_{p_i}.$$
+Note that for a discrete random variable $X$ where outcome $x_i$ has probability $p_i$, we defined the expected value to be $\text{E}[X] = \sum x_i p_i$. For a continous random variable with probability *density* function $f(x)$, multiplying the density $f(x)$ by a length $dx$ gives a probability. Replacing $\sum$ with $\int_a^b$, then $x_i$ with $x$, and finally $p_i$ with $f(x)dx$ shows how $$\sum x_i p_i \quad\text{becomes}\quad \underbrace{\int_a^b}_{\sum} \underbrace{x}_{x_i}\underbrace{f(x) dx}_{p_i}$$
 Using this same correspondence, we could obtain formulas for the variance and standard deviation of discrete random variables. You may encounter the expected value, variance, and standard deviation of random variables in future courses. The goal in this section is to just practice using definite integrals to compute them. 
 
 Time to practice. Remember to use Mathematica to compute all definite integrals.  
 
 1. For the function $g(x) = \begin{cases}5-x&0\leq x\leq 5\\0&\text{otherwise}\end{cases}$, we will first find a value $k$ so that $f(x) = kg(x)$ is a probability density function for a random variable $X$. We will then compute the expected value, variance, and standard deviation of $X$.  
-    * A graph of $g(x)$ reveals that $g(x)\geq 0$ (one part of being a PDF). The function $g$ is zero everywhere except for $0\leq x\leq 5$, which means $$\int_{-\infty}^{\infty}g(x)dx = \int_{0}^{5}(5-x)dx = \frac{25}{2}.$$ We let $k = \frac{2}{25}$ and obtain $\displaystyle \int_{0}^{5}\frac{2}{25}(5-x)dx = 1.$ This means $f(x) = kg(x) = \begin{cases}\frac{2}{25}(5-x)&0\leq x\leq 5\\0&\text{otherwise}\end{cases}$ is a probability density function for a random variable $X$.   
-    * The expected value of $X$ is $$\text{E}[X] = \int_{-\infty}^{\infty} x f(x) dx = \int_{0}^{5}x\frac{2}{25}(5-x)dx = \frac{5}{3}\approx 1.66667.$$
-    * The variance of $X$ is $$\text{Var}[X] = \int_{-\infty}^{\infty} (x-\text{E}[X])^2 f(x) dx = \int_{0}^{5}\left(x-\frac{5}{3}\right)^2\frac{2}{25}(5-x)dx = \frac{25}{18}\approx 1.38889.$$
+    * A graph of $g(x)$ reveals that $g(x)\geq 0$ (one part of being a PDF). The function $g$ is zero everywhere except for $0\leq x\leq 5$, which means $$\int_{-\infty}^{\infty}g(x)dx = \int_{0}^{5}(5-x)dx = \frac{25}{2}$$ We let $k = \frac{2}{25}$ and obtain $\displaystyle \int_{0}^{5}\frac{2}{25}(5-x)dx = 1.$ This means $f(x) = kg(x) = \begin{cases}\frac{2}{25}(5-x)&0\leq x\leq 5\\0&\text{otherwise}\end{cases}$ is a probability density function for a random variable $X$.   
+    * The expected value of $X$ is $$\text{E}[X] = \int_{-\infty}^{\infty} x f(x) dx = \int_{0}^{5}x\frac{2}{25}(5-x)dx = \frac{5}{3}\approx 1.66667$$
+    * The variance of $X$ is $$\text{Var}[X] = \int_{-\infty}^{\infty} (x-\text{E}[X])^2 f(x) dx = \int_{0}^{5}\left(x-\frac{5}{3}\right)^2\frac{2}{25}(5-x)dx = \frac{25}{18}\approx 1.38889$$
     * The standard deviation of $X$ is $\sigma_X = \sqrt{\text{Var}[X]} = \sqrt{\frac{25}{18}}\approx 1.17851$
   
 2. For the function $g(x) = \begin{cases}e^{-7x}&0\leq x < \infty\\0&\text{otherwise}\end{cases}$, we will first find a value $k$ so that $f(x) = kg(x)$ is a probability density function for a random variable $X$. We will then compute the expected value, variance, and standard deviation of $X$.  
-    * A graph of $g(x)$ reveals that $g(x)\geq 0$ (one part of being a PDF). The function $g$ is zero everywhere except for $0\leq x<\infty$, which means $$\int_{-\infty}^{\infty}g(x)dx = \int_{0}^{\infty}e^{-7x}dx = \frac{1}{7}.$$ We let $k =7$ and obtain $\displaystyle \int_{0}^{\infty}7e^{-7x}dx = 1.$ This means $f(x) = kg(x) = \begin{cases}7e^{-7x}&0\leq x<\infty\\0&\text{otherwise}\end{cases}$ is a probability density function for a random variable $X$.   
-    * The expected value of $X$ is $$\text{E}[X] = \int_{-\infty}^{\infty} x f(x) dx = \int_{0}^{\infty}x7e^{-7x}dx = \frac{1}{7}.$$
-    * The variance of $X$ is $$\text{Var}[X] = \int_{-\infty}^{\infty} (x-\text{E}[X])^2 f(x) dx = \int_{0}^{\infty}\left(x-\frac{1}{7}\right)^27e^{-7x}dx = \frac{1}{49}.$$
+    * A graph of $g(x)$ reveals that $g(x)\geq 0$ (one part of being a PDF). The function $g$ is zero everywhere except for $0\leq x<\infty$, which means $$\int_{-\infty}^{\infty}g(x)dx = \int_{0}^{\infty}e^{-7x}dx = \frac{1}{7}$$ We let $k =7$ and obtain $\displaystyle \int_{0}^{\infty}7e^{-7x}dx = 1.$ This means $f(x) = kg(x) = \begin{cases}7e^{-7x}&0\leq x<\infty\\0&\text{otherwise}\end{cases}$ is a probability density function for a random variable $X$.   
+    * The expected value of $X$ is $$\text{E}[X] = \int_{-\infty}^{\infty} x f(x) dx = \int_{0}^{\infty}x7e^{-7x}dx = \frac{1}{7}$$
+    * The variance of $X$ is $$\text{Var}[X] = \int_{-\infty}^{\infty} (x-\text{E}[X])^2 f(x) dx = \int_{0}^{\infty}\left(x-\frac{1}{7}\right)^27e^{-7x}dx = \frac{1}{49}$$
     * The standard deviation of $X$ is $\sigma_X = \sqrt{\text{Var}[X]} = \sqrt{\frac{1}{49}} = \frac{1}{7}$. 
     
 ### Exercises {-}

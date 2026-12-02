@@ -200,7 +200,7 @@ Work with your group on the chalkboard to obtain the best fit parameters for thi
 #### Using the Maximum Likelihood Method
 Fit $f$ to the data by maximizing the loglikelihood of the errors assuming the errors are independent and normally distributed.
 Note the likelihood function for the errors of $f$ is 
-$L(a; \mathbf{x},\mathbf{y}) = \prod_{i=1}^n\frac{1}{\sqrt{2\pi}}e^{-\frac{1}{2}(y_i - ae^{x_i})^2}$. 
+$L(a; \mathbf{x},\mathbf{y}) = \prod_{i=1}^n\frac{1}{\sqrt{2\pi}}e^{-\frac{1}{2}(y_i - ae^{x_i})^2}$ 
 And the loglikelihood for the errors of $f$ is 
 $$\ell(a; \mathbf{x},\mathbf{y}) = n\ln(\frac{1}{\sqrt{2\pi}}) + \left( -\frac{1}{2} \right)\sum_{i=1}^{n}(y_i - ae^{x_i})^2$$
 

@@ -108,13 +108,13 @@ Below is a list of properties of Definite Integrals. Read through the properties
 
 #### Properties of the Definite Integral
 - Given $a < c < k < b$, <br>
-$\int_a^b f(x) dx = \int_a^c f(x) dx + \int_c^k f(x) dx + \int_k^b f(x) dx$.
+$\int_a^b f(x) dx = \int_a^c f(x) dx + \int_c^k f(x) dx + \int_k^b f(x) dx$
     - Note this property also holds when the inequality $a < c < k < b$ does not hold as long as $f(x)$ is integrable (can be integrated) for all the necessary intervals.
 
-- $\int_a^b f(x)dx = -\int_b^a f(x)dx$.
+- $\int_a^b f(x)dx = -\int_b^a f(x)dx$
     - One way to think about this property is that if the width for the "infinite" rectangles you are adding up are all negative for the definite integral on the right-hand side of the equation.
 
-- $\int_a^a f(x)dx = 0$.
+- $\int_a^a f(x)dx = 0$
     - Note this is related to the concept that $P(X = c) = 0$ for all values of $c$ when $X$ is a continuous random variable.
 
 - $\int_a^b cf(x)dx = c\int_a^b f(x) dx$
@@ -217,7 +217,7 @@ We can calculating probabilities (using the PDF). Below are several examples.
 - $P(2 < X \leq 3) = \int_2^3 f(x) dx$
 And notice that we can obtain the CDF from the PDF using 
 
-- $F(x) = P(X \leq x) = \int_{-\infty}^x f(x) dx$. 
+- $F(x) = P(X \leq x) = \int_{-\infty}^x f(x) dx$ 
 
 Look above at how we computed $P(a < X \leq b)$. 
 
@@ -295,7 +295,7 @@ Plot[9-x^2,{x,0,3}]
 Integrate[9-x^2,{x,0,3}]
 ```
 
-3.  $k = \frac{1}{18}$.
+3.  $k = \frac{1}{18}$
 
 4.  $\int_{-\infty}^{1} f(x)dx = \int_0^1 \frac{1}{18}(9-x^2)dx = \frac{13}{27} \approx 0.481$
 
