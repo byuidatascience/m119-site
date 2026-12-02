@@ -130,7 +130,7 @@ We're learning new vocabulary in this unit.  What we need is some repeated pract
 ## Group Meeting
 We'll continue practicing using our new vocabulary.
 
-2. Let $X$ represent the random variable obtained by recording the $x$-coordinate of a dart that is randomly thrown at a target that lies under the function $\ds g(x) = \begin{cases}2x&0\leq x\leq 5\\0 &\text{otherwise} \end{cases}$.  
+1. Let $X$ represent the random variable obtained by recording the $x$-coordinate of a dart that is randomly thrown at a target that lies under the function $\ds g(x) = \begin{cases}2x&0\leq x\leq 5\\0 &\text{otherwise} \end{cases}$.  
 <ol type="a">
   <li>Draw the function. </li>
   <li>Find the area under $g$.</li>
@@ -148,7 +148,7 @@ Compare your work with your group. Put agreed upon solutions on the chalkboard s
 
 </details>
 
-3. Let $X$ represent the random variable obtained by recording the $x$-coordinate of a dart that is randomly thrown at a target that lies under the function $\ds g(x) = \begin{cases}x^2&0\leq x\leq 5\\0 &\text{otherwise} \end{cases}$.  
+2. Let $X$ represent the random variable obtained by recording the $x$-coordinate of a dart that is randomly thrown at a target that lies under the function $\ds g(x) = \begin{cases}x^2&0\leq x\leq 5\\0 &\text{otherwise} \end{cases}$.  
 <ol type="a">
   <li>Draw the function. </li>
   <li>Find the area under $g$. Use this [Centroid Locations table](https://faculty.utrgv.edu/constantine.tarawneh/Fluid%20Mechanics/Centroid%20Locations.pdf).</li>
