@@ -161,10 +161,10 @@ sqrt(var(tmp))
 1. $f_1(x; n,p) = \frac{n!}{x!(n-x)!}p^x(1-p)^{ (n-x) }$ with $x = 0, 1, 2, 3, ... , n$ where $n$ is a positive integer and $0 \leq p \leq 1$.
     - This function is a called Binomial Distribution. It contains probability information about a Binomial random variable.
     - In R we use the rbinom() function to simulate this random variable. 
-1. $f_2(x; p) = p(1-p)^{ (x-1) }$ with $x = 1, 2, 3, ... $ where $0 \leq p \leq 1$.
+1. $f_2(x; p) = p(1-p)^{ (x-1) }$ with $x = 1, 2, 3, ...$ where $0 \leq p \leq 1$.
     - This function is called a Geometric Distribution. It contains probability information about a Geometric random variable.
     - In R we use the rgeom() function +1 to simulate this random variable.
-1. $f_3(x; \lambda) = e^{-\lambda}\frac{\lambda^x}{x!}$ with $x = 0, 1, 2, 3, ... $ where $\lambda > 0$.
+1. $f_3(x; \lambda) = e^{-\lambda}\frac{\lambda^x}{x!}$ with $x = 0, 1, 2, 3, ...$ where $\lambda > 0$.
     - This function is called a Poisson Distribution. It contains probability information about a Poisson random variable.
     - In R we use the rpois() function to simulate this random variable.
 
