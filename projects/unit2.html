@@ -628,10 +628,10 @@ window.Quarto = {
 <section id="maximum-likelihood-method-for-f_2" class="level3">
 <h3 class="anchored" data-anchor-id="maximum-likelihood-method-for-f_2">Maximum Likelihood Method for <span class="math inline">\(f_2\)</span></h3>
 <p>Consider the model <span class="math inline">\(f_2(t; a_1, a_2) = 100 + a_1t + a_2t^2\)</span>. The function <span class="math inline">\(f_2\)</span> models the brightness of a lightbulb, measured as a percent of the original intensity of the lightbulb, given the number of hours the lightbulb has been on, <span class="math inline">\(t\)</span>. We will fit <span class="math inline">\(f_2\)</span> to the list of 44 measurements, <span class="math inline">\((t_i, y_i)\)</span>, obtained from the data4led package using the seed 123.</p>
-<p>Assuming the residuals (or errors) are independent and normally distributed (with mean 0 and standard deviation 1), the loglikelihood function for these errors is <span class="math display">\[\ell_2(a_1,a_2; \mathbf{t},\mathbf{y}) = 44\ln\left(\frac{1}{\sqrt{2\pi}}\right) + \sum_{i=1}^{44} \left(-\frac{1}{2}(y_i - 100 - a_1t_i - a_2t_i^2)^2\right).\]</span> We want to find the maximum of <span class="math inline">\(\ell_2\)</span>. The first partials of <span class="math inline">\(\ell_2\)</span> are</p>
+<p>Assuming the residuals (or errors) are independent and normally distributed (with mean 0 and standard deviation 1), the loglikelihood function for these errors is <span class="math display">\[\ell_2(a_1,a_2; \mathbf{t},\mathbf{y}) = 44\ln\left(\frac{1}{\sqrt{2\pi}}\right) + \sum_{i=1}^{44} \left(-\frac{1}{2}(y_i - 100 - a_1t_i - a_2t_i^2)^2\right)\]</span> We want to find the maximum of <span class="math inline">\(\ell_2\)</span>. The first partials of <span class="math inline">\(\ell_2\)</span> are</p>
 <ul>
 <li><span class="math inline">\(\frac{\partial\ell_2}{\partial a_1} = \left(\sum_{i=1}^{44} (y_i - 100)t_i\right) - \left(\sum_{i=1}^{44}t_i^2\right)a_1 - \left(\sum_{i=1}^{44}t_i^3\right)a_2\)</span> and</li>
-<li><span class="math inline">\(\frac{\partial\ell_2}{\partial a_2} = \left(\sum_{i=1}^{44} (y_i - 100)t_i^2\right) - \left(\sum_{i=1}^{44}t_i^3\right)a_1 - \left(\sum_{i=1}^{44}t_i^4\right)a_2\)</span>.</li>
+<li><span class="math inline">\(\frac{\partial\ell_2}{\partial a_2} = \left(\sum_{i=1}^{44} (y_i - 100)t_i^2\right) - \left(\sum_{i=1}^{44}t_i^3\right)a_1 - \left(\sum_{i=1}^{44}t_i^4\right)a_2\)</span></li>
 </ul>
 <p>To find the critical points of <span class="math inline">\(\ell_2\)</span>, we set each partial derivative above equal to zero and then solve <span class="math display">\[\left\{
 \begin{array}{ll}
@@ -725,7 +725,7 @@ b_2 - c_{21}a_1 - c_{22}a_2 &amp;= 0,
 </section>
 <section id="maximum-likelihood-method-for-f_6" class="level3">
 <h3 class="anchored" data-anchor-id="maximum-likelihood-method-for-f_6">Maximum Likelihood Method for <span class="math inline">\(f_6\)</span></h3>
-<p>Consider <span class="math inline">\(f_6(t; a_1, a_2) = 100 + a_1t + a_2(1 - e^{-0.0003t})\)</span>. The loglikelihood function is <span class="math display">\[\ell_6(a_1,a_2; \mathbf{t},\mathbf{y}) = 44\ln\left(\frac{1}{\sqrt{2\pi}}\right) - \frac{1}{2}\sum_{i=1}^{44} (y_i - 100 - a_1t_i - a_2(1 - e^{-0.0003t_i}))^2.\]</span> We apply the maximum likelihood method using the data from our seed.</p>
+<p>Consider <span class="math inline">\(f_6(t; a_1, a_2) = 100 + a_1t + a_2(1 - e^{-0.0003t})\)</span>. The loglikelihood function is <span class="math display">\[\ell_6(a_1,a_2; \mathbf{t},\mathbf{y}) = 44\ln\left(\frac{1}{\sqrt{2\pi}}\right) - \frac{1}{2}\sum_{i=1}^{44} (y_i - 100 - a_1t_i - a_2(1 - e^{-0.0003t_i}))^2\]</span> We apply the maximum likelihood method using the data from our seed.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>

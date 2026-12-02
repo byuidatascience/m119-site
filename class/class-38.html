@@ -949,15 +949,15 @@ Answer
 <section id="properties-of-the-definite-integral" class="level4">
 <h4 class="anchored" data-anchor-id="properties-of-the-definite-integral">Properties of the Definite Integral</h4>
 <ul>
-<li><p>Given <span class="math inline">\(a &lt; c &lt; k &lt; b\)</span>, <br> <span class="math inline">\(\int_a^b f(x) dx = \int_a^c f(x) dx + \int_c^k f(x) dx + \int_k^b f(x) dx\)</span>.</p>
+<li><p>Given <span class="math inline">\(a &lt; c &lt; k &lt; b\)</span>, <br> <span class="math inline">\(\int_a^b f(x) dx = \int_a^c f(x) dx + \int_c^k f(x) dx + \int_k^b f(x) dx\)</span></p>
 <ul>
 <li>Note this property also holds when the inequality <span class="math inline">\(a &lt; c &lt; k &lt; b\)</span> does not hold as long as <span class="math inline">\(f(x)\)</span> is integrable (can be integrated) for all the necessary intervals.</li>
 </ul></li>
-<li><p><span class="math inline">\(\int_a^b f(x)dx = -\int_b^a f(x)dx\)</span>.</p>
+<li><p><span class="math inline">\(\int_a^b f(x)dx = -\int_b^a f(x)dx\)</span></p>
 <ul>
 <li>One way to think about this property is that if the width for the “infinite” rectangles you are adding up are all negative for the definite integral on the right-hand side of the equation.</li>
 </ul></li>
-<li><p><span class="math inline">\(\int_a^a f(x)dx = 0\)</span>.</p>
+<li><p><span class="math inline">\(\int_a^a f(x)dx = 0\)</span></p>
 <ul>
 <li>Note this is related to the concept that <span class="math inline">\(P(X = c) = 0\)</span> for all values of <span class="math inline">\(c\)</span> when <span class="math inline">\(X\)</span> is a continuous random variable.</li>
 </ul></li>
@@ -1065,7 +1065,7 @@ Probability Density Function (PDF)
 <li><p><span class="math inline">\(P(X \leq 2) = \int_{-\infty}^2 f(x) dx\)</span></p></li>
 <li><p><span class="math inline">\(P(X &gt; 3) = \int_{3}^{\infty} f(x) dx\)</span></p></li>
 <li><p><span class="math inline">\(P(2 &lt; X \leq 3) = \int_2^3 f(x) dx\)</span> And notice that we can obtain the CDF from the PDF using</p></li>
-<li><p><span class="math inline">\(F(x) = P(X \leq x) = \int_{-\infty}^x f(x) dx\)</span>.</p></li>
+<li><p><span class="math inline">\(F(x) = P(X \leq x) = \int_{-\infty}^x f(x) dx\)</span></p></li>
 </ul>
 <p>Look above at how we computed <span class="math inline">\(P(a &lt; X \leq b)\)</span>.</p>
 <ul>
@@ -1133,7 +1133,7 @@ Answers
 </ol>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span><span class="dv">9</span><span class="sc">-</span><span class="fu">x</span><span class="sc">^</span><span class="dv">2</span><span class="op">,{</span><span class="fu">x</span><span class="op">,</span><span class="dv">0</span><span class="op">,</span><span class="dv">3</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <ol start="3" type="1">
-<li><p><span class="math inline">\(k = \frac{1}{18}\)</span>.</p></li>
+<li><p><span class="math inline">\(k = \frac{1}{18}\)</span></p></li>
 <li><p><span class="math inline">\(\int_{-\infty}^{1} f(x)dx = \int_0^1 \frac{1}{18}(9-x^2)dx = \frac{13}{27} \approx 0.481\)</span></p></li>
 </ol>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Integrate</span><span class="op">[</span>(<span class="dv">1</span><span class="sc">/</span><span class="dv">18</span>)<span class="sc">*</span>(<span class="dv">9</span><span class="sc">-</span><span class="fu">x</span><span class="sc">^</span><span class="dv">2</span>)<span class="op">,{</span><span class="fu">x</span><span class="op">,</span><span class="dv">0</span><span class="op">,</span><span class="dv">1</span><span class="op">}]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>

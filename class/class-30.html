@@ -1060,7 +1060,7 @@ b_2 - c_{21}b - c_{22}m &amp;= 0,
 <li><span class="math inline">\(c_{11} = 50\)</span>,</li>
 <li><span class="math inline">\(c_{12} = c_{21} = \sum_{i=1}^{50} x_i\)</span>,</li>
 <li><span class="math inline">\(b_2 = \sum_{i=1}^{50} x_iy_i\)</span>, and</li>
-<li><span class="math inline">\(c_{22} = \sum_{i=1}^{50} x_i^2\)</span>.</li>
+<li><span class="math inline">\(c_{22} = \sum_{i=1}^{50} x_i^2\)</span></li>
 </ul>
 <p>From previous work we know the solution to this system of equations is <span class="math inline">\(m = \frac{c_{11}b_2 - c_{12}b_1}{c_{11}c_{22} - c_{12}^2}\)</span> and <span class="math inline">\(b = \frac{b_1 - c_{12}m}{c_{11}}\)</span>.</p>
 <p>When we substitute in the formulas for the constants <span class="math inline">\(c_{11}\)</span>, <span class="math inline">\(c_{12}\)</span>, <span class="math inline">\(c_{22}\)</span>, <span class="math inline">\(b_1\)</span>, and <span class="math inline">\(b_2\)</span> we see</p>
@@ -1137,7 +1137,7 @@ Check Your Answer
 <summary>
 Check Your Answer
 </summary>
-<p>Using <code>best_b</code> and <code>best_m</code> from the [Optimize] step, the fitted model is <span class="math display">\[h(x) = -2.1215 - 0.5262x.\]</span> The plotting code above draws this line through the data (it needs <code>best_b</code> and <code>best_m</code> to already exist). To make a prediction, evaluate the model, for example at <span class="math inline">\(x = 10\)</span>:</p>
+<p>Using <code>best_b</code> and <code>best_m</code> from the [Optimize] step, the fitted model is <span class="math display">\[h(x) = -2.1215 - 0.5262x\]</span> The plotting code above draws this line through the data (it needs <code>best_b</code> and <code>best_m</code> to already exist). To make a prediction, evaluate the model, for example at <span class="math inline">\(x = 10\)</span>:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(best_b, best_m)</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co"># -2.1215004 -0.5262325</span></span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="fu">h</span>(<span class="dv">10</span>)</span>

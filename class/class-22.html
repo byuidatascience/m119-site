@@ -933,7 +933,7 @@ Definition: Partial Derivative
 <summary>
 Solution
 </summary>
-<p>Let <span class="math inline">\(f(u) = e^u\)</span> and <span class="math inline">\(u(x) = 3x^2\)</span>. Then <span class="math inline">\(\frac{df}{du} = e^u\)</span> and <span class="math inline">\(\frac{du}{dx} = 6x\)</span>, so <span class="math display">\[\frac{dg}{dx} = \frac{df}{du}\frac{du}{dx} = e^{3x^2}\cdot 6x = 6x e^{3x^2}.\]</span></p>
+<p>Let <span class="math inline">\(f(u) = e^u\)</span> and <span class="math inline">\(u(x) = 3x^2\)</span>. Then <span class="math inline">\(\frac{df}{du} = e^u\)</span> and <span class="math inline">\(\frac{du}{dx} = 6x\)</span>, so <span class="math display">\[\frac{dg}{dx} = \frac{df}{du}\frac{du}{dx} = e^{3x^2}\cdot 6x = 6x e^{3x^2}\]</span></p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">D</span>(<span class="fu">quote</span>(<span class="fu">exp</span>(<span class="dv">3</span><span class="sc">*</span>x<span class="sc">^</span><span class="dv">2</span>)), <span class="st">"x"</span>)</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co"># exp(3 * x^2) * (3 * (2 * x))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
@@ -979,9 +979,9 @@ Solution
 <p>The composite functions are</p>
 <ul>
 <li><p><span class="math inline">\(f(g(x)) = e^{3(x^4 - 1)}\)</span> and</p></li>
-<li><p><span class="math inline">\(g(f(x)) =  (e^{3x})^4 - 1\)</span>. The derivatives of <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span> are <span class="math inline">\(f'(x) = 3e^{3x}\)</span> and <span class="math inline">\(g'(x) = 4x^3\)</span>. The chain rule then gives us</p></li>
-<li><p><span class="math inline">\(\ds\frac{d}{dx}[f(g(x))] = f'(g(x))g'(x) = 3e^{3(g(x))}4x^3 = 3e^{3(x^4 - 1)}4x^3.\)</span></p></li>
-<li><p><span class="math inline">\(\ds\frac{d}{dx}[g(f(x))] = g'(f(x))f'(x) = 4(f(x))^33e^{3x} = 4(e^{3x})^33e^{3x}.\)</span></p></li>
+<li><p><span class="math inline">\(g(f(x)) =  (e^{3x})^4 - 1\)</span> The derivatives of <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span> are <span class="math inline">\(f'(x) = 3e^{3x}\)</span> and <span class="math inline">\(g'(x) = 4x^3\)</span>. The chain rule then gives us</p></li>
+<li><p><span class="math inline">\(\ds\frac{d}{dx}[f(g(x))] = f'(g(x))g'(x) = 3e^{3(g(x))}4x^3 = 3e^{3(x^4 - 1)}4x^3\)</span></p></li>
+<li><p><span class="math inline">\(\ds\frac{d}{dx}[g(f(x))] = g'(f(x))f'(x) = 4(f(x))^33e^{3x} = 4(e^{3x})^33e^{3x}\)</span></p></li>
 </ul>
 </details>
 </section>

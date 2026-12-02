@@ -962,9 +962,9 @@ Solve <span class="math inline">\(F(p_{95}) = 0.95\)</span> for <span class="mat
 Solution
 </summary>
 <ol type="a">
-<li><p>The area under <span class="math inline">\(g\)</span> is <span class="math inline">\(\ds \int_0^\infty e^{-x/2} dx = 2\)</span>, so <span class="math inline">\(k = \frac{1}{2}\)</span> and <span class="math inline">\(f(x) = \begin{cases}\frac{1}{2}e^{-x/2} &amp; x \geq 0\\ 0 &amp; \text{otherwise}\end{cases}\)</span>.</p></li>
-<li><p><span class="math inline">\(\ds E[X] = \int_0^\infty x \left(\tfrac{1}{2}e^{-x/2}\right) dx = 2\)</span> and <span class="math inline">\(\ds Var[X] = \int_0^\infty (x-2)^2 \left(\tfrac{1}{2}e^{-x/2}\right) dx = 4\)</span>.</p></li>
-<li><p><span class="math inline">\(\ds P(X\leq 1) = \int_0^1 \tfrac{1}{2}e^{-x/2} dx = 1 - e^{-1/2} \approx 0.3935\)</span> and <span class="math inline">\(\ds P(X\leq 2) = \int_0^2 \tfrac{1}{2}e^{-x/2} dx = 1 - e^{-1} \approx 0.6321\)</span>.</p></li>
+<li><p>The area under <span class="math inline">\(g\)</span> is <span class="math inline">\(\ds \int_0^\infty e^{-x/2} dx = 2\)</span>, so <span class="math inline">\(k = \frac{1}{2}\)</span> and <span class="math inline">\(f(x) = \begin{cases}\frac{1}{2}e^{-x/2} &amp; x \geq 0\\ 0 &amp; \text{otherwise}\end{cases}\)</span></p></li>
+<li><p><span class="math inline">\(\ds E[X] = \int_0^\infty x \left(\tfrac{1}{2}e^{-x/2}\right) dx = 2\)</span> and <span class="math inline">\(\ds Var[X] = \int_0^\infty (x-2)^2 \left(\tfrac{1}{2}e^{-x/2}\right) dx = 4\)</span></p></li>
+<li><p><span class="math inline">\(\ds P(X\leq 1) = \int_0^1 \tfrac{1}{2}e^{-x/2} dx = 1 - e^{-1/2} \approx 0.3935\)</span> and <span class="math inline">\(\ds P(X\leq 2) = \int_0^2 \tfrac{1}{2}e^{-x/2} dx = 1 - e^{-1} \approx 0.6321\)</span></p></li>
 <li><p><span class="math inline">\(\ds F(x) = \int_0^x \tfrac{1}{2}e^{-t/2} dt = 1 - e^{-x/2}\)</span> for <span class="math inline">\(x \geq 0\)</span> (and <span class="math inline">\(F(x) = 0\)</span> for <span class="math inline">\(x &lt; 0\)</span>).</p></li>
 <li><p><span class="math inline">\(\ds P(X = 2) = \int_2^2 \tfrac{1}{2}e^{-x/2} dx = 0\)</span>. For a continuous random variable, the probability of any single value is 0.</p></li>
 <li><p><span class="math inline">\(F'(x) = -e^{-x/2}\cdot\left(-\tfrac{1}{2}\right) = \tfrac{1}{2}e^{-x/2} = f(x)\)</span>. The derivative of the CDF is the PDF.</p></li>
@@ -1021,7 +1021,7 @@ Solution
 <li><p><span class="math inline">\(\displaystyle\int_0^\infty e^{-\lambda x}\,dx = \frac{1}{\lambda}\)</span>, so <span class="math inline">\(k = \lambda\)</span> and <span class="math inline">\(f(x) = \lambda e^{-\lambda x}\)</span> for <span class="math inline">\(x \geq 0\)</span> (and <span class="math inline">\(0\)</span> otherwise).</p></li>
 <li><p><span class="math inline">\(\displaystyle E[X] = \int_0^\infty x\,\lambda e^{-\lambda x}\,dx = \frac{1}{\lambda}\)</span> and <span class="math inline">\(\displaystyle \text{Var}[X] = \int_0^\infty \left(x - \tfrac{1}{\lambda}\right)^2 \lambda e^{-\lambda x}\,dx = \frac{1}{\lambda^2}\)</span>.</p></li>
 <li><p><span class="math inline">\(\displaystyle F(x) = \int_0^x \lambda e^{-\lambda t}\,dt = 1 - e^{-\lambda x}\)</span> for <span class="math inline">\(x \geq 0\)</span> (and <span class="math inline">\(F(x) = 0\)</span> for <span class="math inline">\(x &lt; 0\)</span>).</p></li>
-<li><p><span class="math inline">\(F'(x) = -e^{-\lambda x}\cdot(-\lambda) = \lambda e^{-\lambda x} = f(x)\)</span>.</p></li>
+<li><p><span class="math inline">\(F'(x) = -e^{-\lambda x}\cdot(-\lambda) = \lambda e^{-\lambda x} = f(x)\)</span></p></li>
 </ol>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode mathematica code-with-copy"><code class="sourceCode mathematica"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="va">$Assumptions</span> <span class="ex">=</span> <span class="sc">\</span><span class="op">[</span>Lambda<span class="op">]</span> &gt; <span class="dv">0</span>;</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">g</span> <span class="ex">=</span> <span class="fu">Exp</span><span class="op">[</span><span class="sc">-\</span><span class="op">[</span>Lambda<span class="op">]</span> <span class="fu">x</span><span class="op">]</span>;</span>
@@ -1255,15 +1255,15 @@ Definite Integral
 </ul>
 </details>
 <ul>
-<li><p>Given <span class="math inline">\(a &lt; c &lt; k &lt; b\)</span>, <br> <span class="math inline">\(\int_a^b f(x) dx = \int_a^c f(x) dx + \int_c^k f(x) dx + \int_k^b f(x) dx\)</span>.</p>
+<li><p>Given <span class="math inline">\(a &lt; c &lt; k &lt; b\)</span>, <br> <span class="math inline">\(\int_a^b f(x) dx = \int_a^c f(x) dx + \int_c^k f(x) dx + \int_k^b f(x) dx\)</span></p>
 <ul>
 <li>Note this property also holds when the inequality <span class="math inline">\(a &lt; c &lt; k &lt; b\)</span> does not hold as long as <span class="math inline">\(f(x)\)</span> is integrable (can be integrated) for all the necessary intervals.</li>
 </ul></li>
-<li><p><span class="math inline">\(\int_a^b f(x)dx = -\int_b^a f(x)dx\)</span>.</p>
+<li><p><span class="math inline">\(\int_a^b f(x)dx = -\int_b^a f(x)dx\)</span></p>
 <ul>
 <li>One way to think about this property is that if the width for the “infinite” rectangles you are adding up are all negative for the definite integral on the right-hand side of the equation.</li>
 </ul></li>
-<li><p><span class="math inline">\(\int_a^a f(x)dx = 0\)</span>.</p>
+<li><p><span class="math inline">\(\int_a^a f(x)dx = 0\)</span></p>
 <ul>
 <li>Note this is related to the concept that <span class="math inline">\(P(X = c) = 0\)</span> for all values of <span class="math inline">\(c\)</span> when <span class="math inline">\(X\)</span> is a continuous random variable.</li>
 </ul></li>

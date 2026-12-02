@@ -931,7 +931,7 @@ Solutions
 <li><span class="math inline">\(r_i = y_i - \left(100 - 3\sqrt{x_i+4}\right) = y_i - 100 + 3\sqrt{x_i+4}\)</span></li>
 <li><span class="math inline">\(r_i = y_i - \left(-0.0002x_i^2 + 100\right) = y_i + 0.0002x_i^2 - 100\)</span></li>
 </ol></li>
-<li><strong>Independent</strong> lets us <strong>multiply</strong> the individual probabilities to get the likelihood, <span class="math inline">\(L = \prod_{i=1}^{n} p(r_i)\)</span>. Taking the log turns the product into a sum: <span class="math display">\[\ell = \ln\left(\prod_{i=1}^{n} p(r_i)\right) = \sum_{i=1}^{n} \ln p(r_i) = \sum_{i=1}^{n}\left(-\frac{1}{2}\ln(2\pi) - \frac{r_i^2}{2}\right) = -\frac{n}{2}\ln(2\pi) - \frac{1}{2}\sum_{i=1}^{n} r_i^2.\]</span></li>
+<li><strong>Independent</strong> lets us <strong>multiply</strong> the individual probabilities to get the likelihood, <span class="math inline">\(L = \prod_{i=1}^{n} p(r_i)\)</span>. Taking the log turns the product into a sum: <span class="math display">\[\ell = \ln\left(\prod_{i=1}^{n} p(r_i)\right) = \sum_{i=1}^{n} \ln p(r_i) = \sum_{i=1}^{n}\left(-\frac{1}{2}\ln(2\pi) - \frac{r_i^2}{2}\right) = -\frac{n}{2}\ln(2\pi) - \frac{1}{2}\sum_{i=1}^{n} r_i^2\]</span></li>
 </ol>
 <p>A quick check in R with three made-up residuals (<code>dnorm</code> is <span class="math inline">\(p(r)\)</span>):</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>r <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">0.5</span>, <span class="sc">-</span><span class="fl">1.2</span>, <span class="dv">2</span>)</span>
