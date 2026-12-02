@@ -106,7 +106,7 @@ Consider $D = f_{xx}(x_0,y_0)f_{yy}(x_0,y_0) - (f_{xy}(x_0,y_0))^2$.
 <details>
 <summary>Solution</summary>
 
-We compute (letting $x=a_1$ and $y=a_2)$
+We compute (letting $x=a_1$ and $y=a_2$)
 $$
 \begin{aligned}
 D &= f_{xx}(3, -4)\, f_{yy}(3, -4) - (f_{xy}(3, -4))^2 \\
