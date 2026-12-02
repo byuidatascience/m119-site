@@ -84,9 +84,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-0e17675272a535aa3c3bd6a0e2baa421.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-373ef6cc854e041bcbec860871f57e25.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-b348d5b559a602027a1f18095d1d555f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-ea5cf2a5e90c3ae677599e21642e315d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -556,7 +556,7 @@ window.Quarto = {
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(data4led)</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>dist <span class="ot">&lt;-</span> <span class="fu">led_time</span>(<span class="dv">2100</span>)</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(dist<span class="sc">$</span>percent_intensity,<span class="at">probability =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Consider the function $ f_2(x; h,a,b) = (x-h)<sup>{a-1}e</sup>{-b(x-h)} $ where <span class="math inline">\(x \geq h\)</span>. Read this <a href="../projects/m119-docs/ExampleProject_Task1.html" target="_blank">cohesive analysis</a> describing how the parameters <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span> and <span class="math inline">\(h\)</span> change the behavior of the function <span class="math inline">\(f_2\)</span>.</p>
+<p>Consider the function <span class="math inline">\(f_2(x; h,a,b) = \frac{b^a}{\Gamma(a)}(x-h)^{a-1}e^{-b(x-h)}\)</span> where <span class="math inline">\(x \geq h\)</span>. Read this <a href="../projects/m119-docs/ExampleProject_Task1.html" target="_blank">cohesive analysis</a> describing how the parameters <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span> and <span class="math inline">\(h\)</span> change the behavior of the function <span class="math inline">\(f_2\)</span>.</p>
 <p>Starting with the parameter values <span class="math inline">\(a = 10\)</span>, <span class="math inline">\(b=4.8\)</span>, and <span class="math inline">\(h=101\)</span> use what you learned from the cohesive analysis to adapt the following code to find a visual fit of the function <span class="math inline">\(f_2\)</span> to the data (visualized with the histogram).</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>f2 <span class="ot">&lt;-</span> <span class="cf">function</span>(x,<span class="at">h=</span><span class="dv">0</span>,<span class="at">a=</span><span class="dv">1</span>,<span class="at">b=</span><span class="dv">5</span>){</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Make sure a &gt; 0 and b &gt; 0.</span></span>
@@ -588,10 +588,10 @@ window.Quarto = {
 <summary>
 Intermediate Value Theorem (IVT)
 </summary>
-<p>If <span class="math inline">\(f(x)\)</span> is a continuous function on a closed interval $ [a, b] $, where <span class="math inline">\(f(a) \neq f(b)\)</span>, and <span class="math inline">\(y_0\)</span> is any <span class="math inline">\(y\)</span>-value strictly between <span class="math inline">\(f(a)\)</span> and <span class="math inline">\(f(b)\)</span>, then <span class="math inline">\(y_0 = f(x_0)\)</span> for some <span class="math inline">\(x\)</span>-value, <span class="math inline">\(x_0\)</span>, in $ [a, b] $.</p>
+<p>If <span class="math inline">\(f(x)\)</span> is a continuous function on a closed interval <span class="math inline">\([a, b]\)</span>, where <span class="math inline">\(f(a) \neq f(b)\)</span>, and <span class="math inline">\(y_0\)</span> is any <span class="math inline">\(y\)</span>-value strictly between <span class="math inline">\(f(a)\)</span> and <span class="math inline">\(f(b)\)</span>, then <span class="math inline">\(y_0 = f(x_0)\)</span> for some <span class="math inline">\(x\)</span>-value, <span class="math inline">\(x_0\)</span>, in <span class="math inline">\([a, b]\)</span>.</p>
 <p>Note: While there is a rigorous mathematical definition for what it means to be a continuous function, for our purposes the following concept with suffice, a function is continuous on an interval if the graph of that function can be traced with a pencil without lifting the pencil from the page.</p>
 </details>
-<p>Consider the function <span class="math inline">\(f(x) = (-13 + 2x)e^{-0.05x}\)</span> and the interval $ [ 3, 50 ] $.</p>
+<p>Consider the function <span class="math inline">\(f(x) = (-13 + 2x)e^{-0.05x}\)</span> and the interval <span class="math inline">\([ 3, 50 ]\)</span>.</p>
 <ul>
 <li>What does the IVT say about this function over this interval?</li>
 </ul>
@@ -613,7 +613,7 @@ Expand for a plot of the function.
 <span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a><span class="fu">abline</span>(<span class="at">h=</span><span class="fu">f</span>(<span class="dv">50</span>),<span class="at">col=</span><span class="st">'blue'</span>,<span class="at">lty=</span><span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <ul>
-<li>We currently have <span class="math inline">\(f(x) = (-13 + 2x)e^{-0.05x}\)</span> with $ [a, b] = [ 3, 50 ] $, which means <span class="math inline">\(a = 3\)</span> and <span class="math inline">\(b = 50\)</span>.<br>
+<li>We currently have <span class="math inline">\(f(x) = (-13 + 2x)e^{-0.05x}\)</span> with <span class="math inline">\([a, b] = [ 3, 50 ]\)</span>, which means <span class="math inline">\(a = 3\)</span> and <span class="math inline">\(b = 50\)</span>.<br>
 </li>
 <li>We can compute know <span class="math inline">\(f(a) = f(3) \approx -6.024956\)</span> and <span class="math inline">\(f(b) = f(50) \approx 7.141395\)</span>. Note that <span class="math inline">\(f(3) \neq f(50)\)</span>.</li>
 <li>We can pick <span class="math inline">\(y_0 = 0\)</span> because we know <span class="math inline">\(f(a)&lt;0&lt;f(b)\)</span> (as <span class="math inline">\(-6.024956 &lt; 0 &lt; 7.141395\)</span>).</li>
