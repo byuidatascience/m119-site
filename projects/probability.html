@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Ben Woodruff with special thanks to Katrina Johnson">
-<meta name="dcterms.date" content="2026-12-21">
+<meta name="dcterms.date" content="2026-12-22">
 
 <title>Rectangles, Targets, and Sums – Math 119 — Applied Calculus for Data Analysis</title>
 <style>
@@ -81,9 +81,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-78713c9f152948e34570b9578a7b4be1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
@@ -595,7 +595,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">December 21, 2026</p>
+      <p class="date">December 22, 2026</p>
     </div>
   </div>
   
@@ -1581,8 +1581,8 @@ Not sure if needed anymore.  Or this can be wrapped up into an exercise. Leave h
 <span id="cb32-4"><a href="#cb32-4" aria-hidden="true" tabindex="-1"></a>x[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code> [1] 3.7753144 1.4739473 0.8997098 1.4321447 1.5729180 4.9100860 0.6705268
- [8] 4.4454980 4.5694959 3.3622280</code></pre>
+<pre><code> [1] 1.0734573 2.7313944 2.4338185 4.5209640 1.2899248 2.0456915 3.8687508
+ [8] 0.5477396 0.6572944 2.6965063</code></pre>
 </div>
 <details open="" class="code-fold">
 <summary>Code</summary>
@@ -1590,7 +1590,7 @@ Not sure if needed anymore.  Or this can be wrapped up into an exercise. Leave h
 <span id="cb34-2"><a href="#cb34-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 2.480795</code></pre>
+<pre><code>[1] 2.501059</code></pre>
 </div>
 </div>
 <div class="cell">
@@ -1602,7 +1602,7 @@ Not sure if needed anymore.  Or this can be wrapped up into an exercise. Leave h
 <span id="cb36-4"><a href="#cb36-4" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(x)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 2.498896</code></pre>
+<pre><code>[1] 2.501025</code></pre>
 </div>
 </div>
 <p>We computed the mean <span class="math inline">\(x\)</span>-value in several samples. As the sample size increases, the mean approaches a limit, which we call the expected value of the random variable, and denote using <span class="math inline">\(\text{E}[X]\)</span> (or <span class="math inline">\(\mu\)</span>). The expected value gives us a way of discussing a theoretical mean when the possible outcomes is infinite.</p>
